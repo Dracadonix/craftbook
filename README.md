@@ -1,53 +1,83 @@
 # Craftbook
 
-A website for discovering, learning, organizing and tracking creative hobbies: fiber arts, cooking and baking, building and making, models and LEGO, and more.
+A free, ad-free website for finding creative projects (recipes, electronics builds, crafts) and keeping track of the ones you want to make. No accounts: whatever you save stays in your own browser.
 
-**Status:** Phase 1 (foundation). The site runs, has an admin, the starting hobby categories and the base design. Accounts, the project catalog, the scraper and personal workspaces come in later phases.
+Everything runs on GitHub, for free:
+
+- **The scraper** (`scraper/`) runs on **GitHub Actions** once a week. It visits a short list of approved sources, politely, and saves each project's title, short summary, creator, link, ingredients/materials, tools, time and difficulty into JSON files in `data/`.
+- **New data arrives as a pull request.** Merging it is the approval step; nothing reaches the website before that.
+- **The website** (`docs/`) is plain HTML, CSS and JavaScript served by **GitHub Pages**. It reads `docs/data/catalog.json` and does search and filtering in your browser.
+- **My projects** (statuses, notes, dates, materials checklist) are stored in your browser's local storage. Use *Download backup* / *Load backup* to move them between devices.
+
+## Where the projects come from
+
+| Source | What we keep | Why it's allowed |
+|---|---|---|
+| [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents) | Recipe title, first paragraph, servings, time, difficulty, ingredient and equipment lists, categories, link | Openly licensed (CC BY-SA) with credit; only public `/wiki/` pages are read |
+| [Adafruit Learning System](https://learn.adafruit.com/) | Guide title, short summary, author, link, image link | robots.txt allows all; Adafruit publishes a public JSON list of guides |
+
+Method steps, full patterns, PDFs and image files are never copied. Each entry links to the original. The full source settings and the notes on why each is allowed are in `data/sources.json`.
+
+**Adding a source:** check the site's robots.txt and terms of use first. If the site puts Schema.org (JSON-LD) data on its project pages, copy the `example-jsonld-site` block in `data/sources.json`, fill in its sitemap and URL pattern, write what you checked in `permission_notes`, and set `"enabled": true`. Otherwise it needs a small parser class in `scraper/sources/`.
 
 ## Run it on your computer (Windows)
 
-You need **Python 3.12 or newer** and **Git**.
+You need **Python 3.12 or newer** and **Git**. (Using Miniconda? `conda create -n craftbook python=3.12`, then `conda activate craftbook`.)
 
 1. Get the code (one time):
    ```
    git clone https://github.com/Dracadonix/craftbook.git
    cd craftbook
    ```
-2. Create a private Python environment for Craftbook and install its libraries (one time):
+   Already cloned it? Run `git pull` instead.
+2. Install the scraper's libraries (one time):
    ```
    python -m venv .venv
    .venv\Scripts\activate
    pip install -r requirements.txt
    ```
    On macOS or Linux, the middle line is `source .venv/bin/activate`.
-   Using Miniconda? `conda create -n craftbook python=3.12`, then `conda activate craftbook`, then the `pip install` line.
-3. Copy the settings template: `copy .env.example .env` (macOS/Linux: `cp .env.example .env`).
-4. Create the database: `python manage.py migrate`
-5. Create your admin login: `python manage.py createsuperuser`
-6. Start the site: `python manage.py runserver`
-
-Then open:
-- http://127.0.0.1:8000/ for the home page
-- http://127.0.0.1:8000/style-guide/ for the design system
-- http://127.0.0.1:8000/admin/ for the admin (log in with step 5's account)
-
-Press `Ctrl+C` in the terminal to stop the server. Next time, you only need to activate the environment (step 2's middle line) and run step 6.
+3. Look at the website:
+   ```
+   python -m http.server -d docs
+   ```
+   Open http://127.0.0.1:8000 and press `Ctrl+C` in the terminal to stop. (Opening `docs/index.html` directly won't load the projects; browsers block that.)
 
 ## Run the tests
 
 ```
-python manage.py test
+python -m unittest discover -s tests -t .
 ```
 
-## Project layout
+The tests use saved copies of web pages in `tests/fixtures/`, so they never contact real sites.
 
-| Folder | What's in it |
+## Run the scraper yourself (optional)
+
+GitHub does this every Monday, but you can also run it on your own computer:
+
+```
+python -m scraper run                 # every enabled source
+python -m scraper run --source adafruit-learn
+python -m scraper status              # counts and the last run's errors
+```
+
+It takes a while on purpose: it waits a couple of seconds between requests.
+
+## On GitHub
+
+- **Actions tab → Collect projects → Run workflow** starts a collection run by hand.
+- The run's summary shows how many entries were new, updated or failed.
+- The data pull request it opens shows exactly what changed. Merge it to publish. To block an entry forever, add its `id` to `data/rejected.json`.
+
+## Project files
+
+| Path | What it is |
 |---|---|
-| `config/` | Settings (`local`, `test`, `production`) and the site's URL list |
-| `core/` | Home page and style guide |
-| `accounts/` | User accounts, profiles and per-hobby experience and guidance settings |
-| `catalog/` | Hobby categories and hobbies (projects come in Phase 3) |
-| `templates/` | HTML page templates |
-| `static/` | CSS and JavaScript |
+| `data/` | Everything collected (the reusable data store) |
+| `docs/` | The website |
+| `scraper/` | The collector |
+| `tests/` | Automated tests |
+| `.github/workflows/` | The weekly collection job and the test job |
+| `CLAUDE.md` | Standing instructions for Claude sessions working on this project |
 
-See `CLAUDE.md` for the project rules.
+The earlier Django version of Craftbook is kept in the git history at commit `ad7f32f`.

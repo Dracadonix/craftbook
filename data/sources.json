@@ -1,0 +1,64 @@
+{
+  "_about": "Approved sources. Only sources listed here with \"enabled\": true are ever contacted. Before enabling a new one, check its robots.txt and terms of use and write what you found in \"permission_notes\".",
+  "user_agent": "CraftbookBot/0.1 (personal hobby catalog; metadata and links only; +https://github.com/Dracadonix/craftbook)",
+  "sources": [
+    {
+      "key": "wikibooks-cookbook",
+      "name": "Wikibooks Cookbook",
+      "parser": "mediawiki_category",
+      "enabled": true,
+      "homepage": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents",
+      "license": "CC BY-SA 4.0 (Wikibooks text license)",
+      "permission_notes": "Wikibooks text is openly licensed (CC BY-SA) and may be reused with attribution. Only the public /wiki/ pages are read, which robots.txt allows. The scraper still checks robots.txt before every request.",
+      "delay_seconds": 2.0,
+      "max_requests_per_run": 700,
+      "settings": {
+        "base_url": "https://en.wikibooks.org",
+        "category_pages": ["/wiki/Category:Recipes"],
+        "title_prefix": "Cookbook:",
+        "max_listing_pages": 40,
+        "max_detail_pages": 600,
+        "default_hobby": "cooking",
+        "allowed_hobbies": ["cooking", "baking", "breadmaking", "cake-decorating", "food-preservation"],
+        "project_type": "recipe",
+        "creator": {"name": "Wikibooks contributors", "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"}
+      }
+    },
+    {
+      "key": "adafruit-learn",
+      "name": "Adafruit Learning System",
+      "parser": "adafruit_guides",
+      "enabled": true,
+      "homepage": "https://learn.adafruit.com/",
+      "license": "Adafruit owns the guides. Craftbook stores only the title, short summary, author, link and image link.",
+      "permission_notes": "robots.txt allows everything (User-agent: * with no Disallow) and lists a sitemap. Adafruit publishes a public JSON list of guides at /api/guides.json, so the whole list is one request. Guide text and images are not copied.",
+      "delay_seconds": 2.0,
+      "max_requests_per_run": 3,
+      "settings": {
+        "api_url": "https://learn.adafruit.com/api/guides.json",
+        "count": 6000,
+        "default_hobby": "electronics",
+        "allowed_hobbies": ["electronics"],
+        "project_type": "guide"
+      }
+    },
+    {
+      "key": "example-jsonld-site",
+      "name": "Example: any site with Schema.org data",
+      "parser": "jsonld_sitemap",
+      "enabled": false,
+      "homepage": "https://example.com/",
+      "license": "Check the site's terms first.",
+      "permission_notes": "Template only. Copy this block for a new site, fill in its sitemap and project URL pattern, check robots.txt and terms, then set enabled to true.",
+      "delay_seconds": 5.0,
+      "max_requests_per_run": 100,
+      "settings": {
+        "sitemap_url": "https://example.com/sitemap.xml",
+        "url_pattern": "^https://example\\.com/projects/",
+        "max_pages": 50,
+        "default_hobby": "diy",
+        "project_type": "project"
+      }
+    }
+  ]
+}

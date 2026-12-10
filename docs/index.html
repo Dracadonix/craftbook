@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Craftbook</title>
+  <meta name="description" content="Find craft, cooking and making projects from openly published sources, and keep track of your own.">
+  <link rel="stylesheet" href="css/craftbook.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#discover">Craftbook</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <span class="nav-toggle__bars" aria-hidden="true"></span> Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#discover" data-view-link="discover">Discover</a></li>
+          <li><a href="#saved" data-view-link="saved">My projects <span class="count-pill" id="saved-count"></span></a></li>
+          <li><a href="#about" data-view-link="about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" tabindex="-1">
+
+    <!-- Discover -------------------------------------------------------- -->
+    <section class="container section" id="view-discover" data-view="discover" aria-labelledby="discover-title">
+      <h1 id="discover-title">Discover projects</h1>
+      <p class="lead">Recipes, guides and projects from openly published sources. Every entry links to its original creator.</p>
+
+      <form class="filters" id="filters" role="search" aria-label="Search and filter projects">
+        <div class="field field--search">
+          <label for="q">Search</label>
+          <input id="q" name="q" type="search" placeholder="Try “bread”, “LED” or “apple”" autocomplete="off">
+        </div>
+        <div class="filters__row">
+          <div class="field">
+            <label for="f-category">Category</label>
+            <select id="f-category" name="category"><option value="">All categories</option></select>
+          </div>
+          <div class="field">
+            <label for="f-hobby">Hobby</label>
+            <select id="f-hobby" name="hobby"><option value="">All hobbies</option></select>
+          </div>
+          <div class="field">
+            <label for="f-source">Source</label>
+            <select id="f-source" name="source"><option value="">All sources</option></select>
+          </div>
+          <div class="field">
+            <label for="f-sort">Sort</label>
+            <select id="f-sort" name="sort">
+              <option value="relevance">Best match</option>
+              <option value="title">Title A–Z</option>
+              <option value="newest">Newest added</option>
+            </select>
+          </div>
+        </div>
+        <div class="field field--check">
+          <input id="f-materials" name="materials" type="checkbox">
+          <label for="f-materials">Only show entries with a materials or ingredients list</label>
+        </div>
+        <button class="button button--quiet" type="reset">Clear filters</button>
+      </form>
+
+      <p class="results-status" id="results-status" role="status" aria-live="polite">Loading projects…</p>
+      <ul class="card-grid card-list" id="results"></ul>
+      <div class="button-row more-row">
+        <button class="button button--secondary" type="button" id="show-more" hidden>Show more</button>
+      </div>
+    </section>
+
+    <!-- My projects ----------------------------------------------------- -->
+    <section class="container section" id="view-saved" data-view="saved" aria-labelledby="saved-title" hidden>
+      <h1 id="saved-title">My projects</h1>
+      <p class="lead">Projects you save are kept only in this browser on this device. Use the backup buttons to move them to another device.</p>
+      <div class="field">
+        <label for="saved-status-filter">Show</label>
+        <select id="saved-status-filter"><option value="">All statuses</option></select>
+      </div>
+      <p id="saved-empty" class="notice notice--info" hidden>Nothing saved yet. Press “Save” on any project in Discover.</p>
+      <ul class="saved-list" id="saved-list"></ul>
+
+      <h2>Backup</h2>
+      <p>Download a file with your saved projects and notes, or load one you downloaded before (on this or another device).</p>
+      <div class="button-row">
+        <button class="button button--secondary" type="button" id="export-saved">Download backup</button>
+        <label class="button button--secondary file-button">Load backup<input type="file" id="import-saved" accept="application/json,.json"></label>
+      </div>
+      <p id="backup-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <!-- About ------------------------------------------------------------ -->
+    <section class="container container--narrow section" id="view-about" data-view="about" aria-labelledby="about-title" hidden>
+      <h1 id="about-title">About Craftbook</h1>
+      <p>Craftbook is a free, ad-free catalog of creative projects. It has no accounts: whatever you save stays in your own browser.</p>
+      <h2>Where the projects come from</h2>
+      <p>A small program collects titles, short summaries, creators and links from a short list of approved sources that allow it. It respects each site’s robots.txt, goes slowly, and never copies full instructions, patterns or photos. To make a project, follow the link to the original creator.</p>
+      <ul id="about-sources"></ul>
+      <p class="muted" id="about-updated"></p>
+      <h2>Something wrong?</h2>
+      <p>If an entry shouldn’t be here, open an issue on the project’s GitHub page and it will be removed.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Craftbook links to the original creators of every project. Summaries are credited to their sources.</p>
+    </div>
+  </footer>
+
+  <template id="card-template">
+    <li class="card project-card">
+      <p class="card__kicker"></p>
+      <h2 class="card__title h3"><a class="card__link" rel="noopener" target="_blank"></a></h2>
+      <p class="card__meta"></p>
+      <p class="card__desc"></p>
+      <ul class="tag-list"></ul>
+      <details class="card__details">
+        <summary>Materials and tools</summary>
+        <div class="card__details-body"></div>
+      </details>
+      <div class="button-row card__actions">
+        <button class="button button--secondary save-button" type="button" aria-pressed="false">Save</button>
+      </div>
+    </li>
+  </template>
+</body>
+</html>

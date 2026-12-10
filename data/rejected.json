@@ -1,0 +1,4 @@
+{
+  "_about": "Project ids you never want in Craftbook. The scraper skips these forever. Add an id with a short reason.",
+  "rejected": {}
+}

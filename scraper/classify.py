@@ -1,0 +1,73 @@
+"""
+Guess a hobby for an entry from its title, tags and the source's default.
+
+These are plain keyword rules, checked in order; the first match wins.
+Edit KEYWORD_RULES to improve the guesses. Hobby and category names come
+from data/categories.json.
+"""
+import json
+import re
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+
+# (hobby slug, keywords). Order matters: more specific hobbies first.
+KEYWORD_RULES = [
+    ("cake-decorating", ["frosting", "icing", "fondant", "buttercream", "cake decorating", "royal icing"]),
+    ("food-preservation", ["pickle", "pickled", "pickling", "preserve", "preserves", "canning", "jam", "jelly",
+                           "chutney", "fermented", "sauerkraut", "kimchi", "dehydrat", "cured", "confit"]),
+    ("breadmaking", ["bread", "sourdough", "loaf", "baguette", "brioche", "focaccia", "bagel", "flatbread",
+                     "naan", "pita", "rolls", "challah", "ciabatta", "yeast"]),
+    ("baking", ["cake", "cookie", "biscuit", "muffin", "pastry", "pie", "tart", "brownie", "scone",
+                "cupcake", "baked", "baking", "dessert", "cheesecake", "pudding", "meringue"]),
+    ("crochet", ["crochet", "amigurumi"]),
+    ("knitting", ["knit", "knitting"]),
+    ("cross-stitch", ["cross-stitch", "cross stitch"]),
+    ("embroidery", ["embroider"]),
+    ("sewing", ["sewing", "sew ", "quilt", "fabric pattern"]),
+    ("weaving", ["weaving", "loom"]),
+    ("jewelry", ["jewelry", "jewellery", "necklace", "bracelet", "earring", "pendant"]),
+    ("woodworking", ["woodwork", "lathe", "joinery", "dovetail", "plywood"]),
+    ("lego-mocs", ["lego moc", "moc "]),
+    ("lego", ["lego"]),
+    ("miniatures", ["miniature", "dollhouse"]),
+    ("dioramas", ["diorama"]),
+    ("pottery", ["pottery", "potter's wheel", "wheel-thrown"]),
+    ("ceramics", ["ceramic", "glaze", "kiln"]),
+    ("paper-crafts", ["origami", "papercraft", "paper craft", "cardmaking", "quilling"]),
+    ("painting", ["painting", "watercolor", "acrylic paint"]),
+    ("drawing", ["drawing", "sketching"]),
+]
+
+
+def load_categories(data_dir=DATA_DIR):
+    with open(Path(data_dir) / "categories.json", encoding="utf-8") as fh:
+        data = json.load(fh)
+    return {hobby["slug"]: category["slug"] for category in data["categories"] for hobby in category["hobbies"]}
+
+
+def _matches(keyword, text):
+    if keyword.endswith(" ") or "-" in keyword or "'" in keyword:
+        return keyword.strip() in text
+    return re.search(r"\b" + re.escape(keyword), text) is not None
+
+
+def guess_hobby(text, default, allowed=None):
+    """Return the first hobby whose keywords appear in `text`, else `default`."""
+    lowered = " " + (text or "").lower() + " "
+    for hobby, keywords in KEYWORD_RULES:
+        if allowed is not None and hobby not in allowed:
+            continue
+        if any(_matches(k, lowered) for k in keywords):
+            return hobby
+    return default
+
+
+def classify(item, default_hobby, allowed=None, hobby_to_category=None):
+    """Fill in item['hobby'] and item['category'] (unless the parser already set them)."""
+    hobby_to_category = hobby_to_category or load_categories()
+    if not item.get("hobby"):
+        text = " ".join([item.get("title") or ""] + item.get("tags", []))
+        item["hobby"] = guess_hobby(text, default_hobby, allowed)
+    item["category"] = hobby_to_category.get(item["hobby"], item.get("category"))
+    return item
