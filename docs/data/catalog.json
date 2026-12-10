@@ -35,6 +35,31 @@
    "name": "Example: any site with Schema.org data",
    "homepage": "https://example.com/",
    "license": "Check the site's terms first."
+  },
+  "freesewing": {
+   "name": "FreeSewing",
+   "homepage": "https://freesewing.eu/designs/",
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially."
+  },
+  "valhalla-fiber-patterns": {
+   "name": "Valhalla's fiber craft patterns",
+   "homepage": "https://fiber-patterns.trueelena.org/",
+   "license": "CC BY-SA 4.0 (Elena Grandi)"
+  },
+  "valhalla-sewing-patterns": {
+   "name": "Valhalla's sewing patterns",
+   "homepage": "https://sewing-patterns.trueelena.org/",
+   "license": "CC BY-SA 4.0 (Elena Grandi)"
+  },
+  "wikibooks-cooking-techniques": {
+   "name": "Wikibooks Cookbook techniques",
+   "homepage": "https://en.wikibooks.org/wiki/Category:Cooking_techniques",
+   "license": "CC BY-SA 4.0 (Wikibooks text license)"
+  },
+  "wikibooks-craft-guides": {
+   "name": "Wikibooks craft books",
+   "homepage": "https://en.wikibooks.org/wiki/Shelf:Arts_and_crafts",
+   "license": "CC BY-SA 4.0 (Wikibooks text license)"
   }
  },
  "categories": [
