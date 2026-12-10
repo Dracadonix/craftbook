@@ -1,0 +1,159 @@
+{
+ "source": "valhalla-fiber-patterns",
+ "source_name": "Valhalla's fiber craft patterns",
+ "homepage": "https://fiber-patterns.trueelena.org/",
+ "license": "CC BY-SA 4.0 (Elena Grandi)",
+ "count": 5,
+ "items": [
+  {
+   "id": "5f8898a3c527",
+   "title": "1862 Garters",
+   "description": "A pattern from Valhalla's fiber craft patterns, in “Legs”.",
+   "url": "https://fiber-patterns.trueelena.org/legs/1862_garters/index.html",
+   "source": "valhalla-fiber-patterns",
+   "source_name": "Valhalla's fiber craft patterns",
+   "creator": {
+    "name": "Elena Grandi",
+    "url": "https://fiber-patterns.trueelena.org/"
+   },
+   "category": "fiber-arts",
+   "hobby": "knitting",
+   "project_type": "pattern",
+   "difficulty": null,
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Legs"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "CC BY-SA 4.0 (Elena Grandi)",
+   "first_seen": "2026-12-10T09:19:06Z",
+   "last_checked": "2026-12-10T09:19:06Z"
+  },
+  {
+   "id": "c229815128a4",
+   "title": "Braided Twine Soles",
+   "description": "A pattern from Valhalla's fiber craft patterns, in “Feet”.",
+   "url": "https://fiber-patterns.trueelena.org/feet/braided_twine_soles/index.html",
+   "source": "valhalla-fiber-patterns",
+   "source_name": "Valhalla's fiber craft patterns",
+   "creator": {
+    "name": "Elena Grandi",
+    "url": "https://fiber-patterns.trueelena.org/"
+   },
+   "category": "fiber-arts",
+   "hobby": "crochet",
+   "project_type": "pattern",
+   "difficulty": null,
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Feet"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "CC BY-SA 4.0 (Elena Grandi)",
+   "first_seen": "2026-12-10T09:19:06Z",
+   "last_checked": "2026-12-10T09:19:06Z"
+  },
+  {
+   "id": "6980f4022300",
+   "title": "Confcall Safe Lace Shawl",
+   "description": "A pattern from Valhalla's fiber craft patterns, in “Shoulders”.",
+   "url": "https://fiber-patterns.trueelena.org/shoulders/confcall_safe_lace_shawl/index.html",
+   "source": "valhalla-fiber-patterns",
+   "source_name": "Valhalla's fiber craft patterns",
+   "creator": {
+    "name": "Elena Grandi",
+    "url": "https://fiber-patterns.trueelena.org/"
+   },
+   "category": "fiber-arts",
+   "hobby": "knitting",
+   "project_type": "pattern",
+   "difficulty": null,
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Shoulders"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "CC BY-SA 4.0 (Elena Grandi)",
+   "first_seen": "2026-12-10T09:19:06Z",
+   "last_checked": "2026-12-10T09:19:06Z"
+  },
+  {
+   "id": "b9ff8a67bebf",
+   "title": "Crescent Shawl",
+   "description": "A pattern from Valhalla's fiber craft patterns, in “Shoulders”.",
+   "url": "https://fiber-patterns.trueelena.org/shoulders/crescent_shawl/index.html",
+   "source": "valhalla-fiber-patterns",
+   "source_name": "Valhalla's fiber craft patterns",
+   "creator": {
+    "name": "Elena Grandi",
+    "url": "https://fiber-patterns.trueelena.org/"
+   },
+   "category": "fiber-arts",
+   "hobby": "knitting",
+   "project_type": "pattern",
+   "difficulty": null,
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Shoulders"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "CC BY-SA 4.0 (Elena Grandi)",
+   "first_seen": "2026-12-10T09:19:06Z",
+   "last_checked": "2026-12-10T09:19:06Z"
+  },
+  {
+   "id": "9e3895f4ceb0",
+   "title": "List of abbreviations",
+   "description": "A guide from Valhalla's fiber craft patterns, in “Techniques”.",
+   "url": "https://fiber-patterns.trueelena.org/techniques/abbreviations.html",
+   "source": "valhalla-fiber-patterns",
+   "source_name": "Valhalla's fiber craft patterns",
+   "creator": {
+    "name": "Elena Grandi",
+    "url": "https://fiber-patterns.trueelena.org/"
+   },
+   "category": "fiber-arts",
+   "hobby": "knitting",
+   "project_type": "guide",
+   "difficulty": null,
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Techniques"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "CC BY-SA 4.0 (Elena Grandi)",
+   "first_seen": "2026-12-10T09:19:06Z",
+   "last_checked": "2026-12-10T09:19:06Z"
+  }
+ ]
+}

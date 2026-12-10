@@ -1,0 +1,2100 @@
+{
+ "source": "freesewing",
+ "source_name": "FreeSewing",
+ "homepage": "https://freesewing.eu/designs/",
+ "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+ "count": 60,
+ "items": [
+  {
+   "id": "508f5715e9a6",
+   "title": "Aaron: A-shirt or tank top",
+   "description": "A FreeSewing pattern for a A-shirt or tank top",
+   "url": "https://freesewing.eu/designs/aaron",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "stretch",
+    "knit binding",
+    "curved seam"
+   ],
+   "tags": [
+    "tops",
+    "underwear"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "62620efda8f8",
+   "title": "Albert: Apron",
+   "description": "A FreeSewing pattern for an apron",
+   "url": "https://freesewing.eu/designs/albert",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "knit binding",
+    "curved seam",
+    "pocket"
+   ],
+   "tags": [
+    "accessories"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "da08665a693d",
+   "title": "Bee: Bikini top",
+   "description": "A FreeSewing pattern for a bikini top",
+   "url": "https://freesewing.eu/designs/bee",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "PrudenceRabbit",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "stretch",
+    "curved seam",
+    "precision"
+   ],
+   "tags": [
+    "tops",
+    "swimwear"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "c793d6da7c77",
+   "title": "Bella: Womenswear bodice block",
+   "description": "A FreeSewing pattern for a womenswear bodice block",
+   "url": "https://freesewing.eu/designs/bella",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Bella Incognito, Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "dart",
+    "block"
+   ],
+   "tags": [
+    "blocks",
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "792d5970f0fc",
+   "title": "Benjamin: Bow tie",
+   "description": "A FreeSewing pattern for a bow tie",
+   "url": "https://freesewing.eu/designs/benjamin",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "precision",
+    "interfacing"
+   ],
+   "tags": [
+    "accessories"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "7a8a67fe15a2",
+   "title": "Bent: Menswear body block with a two-part sleeve",
+   "description": "A FreeSewing pattern for a menswear body block with a two-part sleeve",
+   "url": "https://freesewing.eu/designs/bent",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "curved seam",
+    "set sleeve"
+   ],
+   "tags": [
+    "blocks",
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "3e29edd86905",
+   "title": "Bibi: Knit top body block",
+   "description": "A FreeSewing pattern for a knit top body block",
+   "url": "https://freesewing.eu/designs/bibi",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Jonathan Haas",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "hem",
+    "flat sleeve"
+   ],
+   "tags": [
+    "blocks",
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "c49d23b7905b",
+   "title": "Bob: Bib",
+   "description": "A FreeSewing pattern for a bib",
+   "url": "https://freesewing.eu/designs/bob",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "bias tape",
+    "curved seam",
+    "snap"
+   ],
+   "tags": [
+    "accessories",
+    "infants"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "eb81bd0e0174",
+   "title": "Bonny",
+   "description": "A FreeSewing pattern that turns measurements into a body outline",
+   "url": "https://freesewing.eu/designs/bonny",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Jonathan Haas",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "1/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "871037cb6cb7",
+   "title": "Breanna: Basic body block for womenswear",
+   "description": "A FreeSewing pattern for a basic body block for womenswear",
+   "url": "https://freesewing.eu/designs/breanna",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "block",
+    "dart"
+   ],
+   "tags": [
+    "blocks",
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "73c2478bb96c",
+   "title": "Brian: Basic body block for menswear",
+   "description": "A FreeSewing pattern for a basic body block for menswear",
+   "url": "https://freesewing.eu/designs/brian",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "block",
+    "flat sleeve"
+   ],
+   "tags": [
+    "blocks",
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "316b6cc4bf2a",
+   "title": "Bruce: Boxer briefs",
+   "description": "A FreeSewing pattern for boxer briefs",
+   "url": "https://freesewing.eu/designs/bruce",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "stretch",
+    "hem",
+    "curved seam",
+    "elastic"
+   ],
+   "tags": [
+    "bottoms",
+    "underwear"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "592d1cce6b83",
+   "title": "Carlita: Sherlock Holmes cosplay; Or just a nice long coat",
+   "description": "A FreeSewing pattern for Sherlock Holmes cosplay; Or just a nice long coat",
+   "url": "https://freesewing.eu/designs/carlita",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Anneke Caramin, Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "5/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "pocket",
+    "curved seam",
+    "precision",
+    "set sleeve",
+    "welt pocket",
+    "lining",
+    "princess seam",
+    "interfacing",
+    "button"
+   ],
+   "tags": [
+    "tops",
+    "coats"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "835456421717",
+   "title": "Carlton: Sherlock Holmes cosplay; Or just a nice long coat",
+   "description": "A FreeSewing pattern for Sherlock Holmes cosplay; Or just a nice long coat",
+   "url": "https://freesewing.eu/designs/carlton",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Anneke Caramin, Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "5/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "pocket",
+    "curved seam",
+    "precision",
+    "set sleeve",
+    "welt pocket",
+    "lining",
+    "interfacing",
+    "button"
+   ],
+   "tags": [
+    "tops",
+    "coats"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "ffd3389911d9",
+   "title": "Cathrin: Underbust corset / waist trainer",
+   "description": "A FreeSewing pattern for a underbust corset / waist trainer",
+   "url": "https://freesewing.eu/designs/cathrin",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Cathrin Åhlén, Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "4/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "boning",
+    "precision",
+    "curved seam",
+    "interfacing"
+   ],
+   "tags": [
+    "tops",
+    "underwear"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "6abde7f6a802",
+   "title": "Charlie: Chino trousers",
+   "description": "A FreeSewing pattern for chino trousers",
+   "url": "https://freesewing.eu/designs/charlie",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "welt pocket",
+    "curved seam",
+    "interfacing",
+    "fly",
+    "zipper",
+    "button",
+    "dart",
+    "hem",
+    "seam pocket"
+   ],
+   "tags": [
+    "bottoms",
+    "trousers"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "f5468f76abab",
+   "title": "Cornelius: Cycling breeches, based on the Keystone drafting system",
+   "description": "A FreeSewing pattern for cycling breeches, based on the Keystone drafting system",
+   "url": "https://freesewing.eu/designs/cornelius",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "fly",
+    "zipper",
+    "button",
+    "pocket"
+   ],
+   "tags": [
+    "bottoms",
+    "trousers"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "d652fd107363",
+   "title": "Diana: Top with a draped neck",
+   "description": "A FreeSewing pattern for a top with a draped neck",
+   "url": "https://freesewing.eu/designs/diana",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Erica Alcusa Sáez",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "flat sleeve",
+    "hem"
+   ],
+   "tags": [
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "d838aff009b6",
+   "title": "Florence: Face mask",
+   "description": "A FreeSewing pattern for a face mask",
+   "url": "https://freesewing.eu/designs/florence",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "1/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam"
+   ],
+   "tags": [
+    "accessories"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "a1a0356295e0",
+   "title": "Florent: Flat cap",
+   "description": "A FreeSewing pattern for a flat cap",
+   "url": "https://freesewing.eu/designs/florent",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Quentin Felix",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam"
+   ],
+   "tags": [
+    "accessories",
+    "hats"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "89a427738f44",
+   "title": "Gozer: Ghost costume",
+   "description": "A FreeSewing pattern for a ghost costume",
+   "url": "https://freesewing.eu/designs/gozer",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "1/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem"
+   ],
+   "tags": [
+    "costumes"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "b396010dba07",
+   "title": "Hi: Shark plush toy",
+   "description": "A FreeSewing pattern for a shark plush toy",
+   "url": "https://freesewing.eu/designs/hi",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "4/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "dart"
+   ],
+   "tags": [
+    "accessories",
+    "toys"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "d22b6fe62047",
+   "title": "Holmes: Sherlock Holmes hat",
+   "description": "A FreeSewing pattern for a Sherlock Holmes hat",
+   "url": "https://freesewing.eu/designs/holmes",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Erica Alcusa Sáez",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "lining"
+   ],
+   "tags": [
+    "accessories",
+    "hats"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "2a71b6ad3452",
+   "title": "Hortensia: Handbag",
+   "description": "A FreeSewing pattern for a handbag",
+   "url": "https://freesewing.eu/designs/hortensia",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Stoffsuchti, Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "precision",
+    "lining",
+    "zipper"
+   ],
+   "tags": [
+    "accessories",
+    "bags"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "c271823c253e",
+   "title": "Huey: Zip-up hoodie",
+   "description": "A FreeSewing pattern for a zip-up hoodie",
+   "url": "https://freesewing.eu/designs/huey",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "pocket",
+    "zipper",
+    "ribbing",
+    "flat sleeve"
+   ],
+   "tags": [
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "ce1df520c6ef",
+   "title": "Hugo: Hooded jumper with raglan sleeves",
+   "description": "A FreeSewing pattern for a hooded jumper with raglan sleeves",
+   "url": "https://freesewing.eu/designs/hugo",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "pocket",
+    "ribbing",
+    "raglan sleeve"
+   ],
+   "tags": [
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "b1f255b00c61",
+   "title": "Jaeger: Sport coat style jacket",
+   "description": "A FreeSewing pattern for a sport coat style jacket",
+   "url": "https://freesewing.eu/designs/jaeger",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "5/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "pocket",
+    "curved seam",
+    "precision",
+    "set sleeve",
+    "welt pocket",
+    "lining",
+    "interfacing",
+    "button"
+   ],
+   "tags": [
+    "tops",
+    "coats"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "da2996e996e8",
+   "title": "Jane: 1790s shift",
+   "description": "A FreeSewing pattern for a 1790s shift",
+   "url": "https://freesewing.eu/designs/jane",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "SeaZeeZee",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem"
+   ],
+   "tags": [
+    "tops",
+    "historical",
+    "underwear"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "7f9a9a126aad",
+   "title": "Lily: Basic leggings",
+   "description": "A FreeSewing pattern for basic leggings",
+   "url": "https://freesewing.eu/designs/lily",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Anna Puk",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "elastic",
+    "curved seam",
+    "hem"
+   ],
+   "tags": [
+    "bottoms"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "0f1bd354fe28",
+   "title": "Lucy: Historical tie-on pocket",
+   "description": "A FreeSewing pattern for a historical tie-on pocket",
+   "url": "https://freesewing.eu/designs/lucy",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "SeaZeeZee",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam"
+   ],
+   "tags": [
+    "accessories",
+    "historical",
+    "bags"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "73e12c235077",
+   "title": "Lumina: Leggings",
+   "description": "A FreeSewing pattern for leggings",
+   "url": "https://freesewing.eu/designs/lumina",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "stretch",
+    "curved seam",
+    "elastic"
+   ],
+   "tags": [
+    "bottoms",
+    "trousers"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "ded29af61771",
+   "title": "Lumira: Leggings",
+   "description": "A FreeSewing pattern for leggings",
+   "url": "https://freesewing.eu/designs/lumira",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "stretch",
+    "curved seam",
+    "elastic"
+   ],
+   "tags": [
+    "bottoms",
+    "trousers"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "009734585a8d",
+   "title": "Lunetius: Lacerna, a historical Roman cloak",
+   "description": "A FreeSewing pattern for a lacerna, a historical Roman cloak",
+   "url": "https://freesewing.eu/designs/lunetius",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Rika Tamaike",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "1/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem"
+   ],
+   "tags": [
+    "tops",
+    "coats",
+    "historical"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "6aed9bc74abe",
+   "title": "Magde: Bike messenger bag",
+   "description": "A FreeSewing pattern for a bike messenger bag",
+   "url": "https://freesewing.eu/designs/magde",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "clegganator259",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "accessories",
+    "bags"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "a02c7b7e4e1c",
+   "title": "Noble: Princess seam bodice block",
+   "description": "A FreeSewing pattern for a princess seam bodice block",
+   "url": "https://freesewing.eu/designs/noble",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "block",
+    "curved seam",
+    "precision",
+    "princess seam"
+   ],
+   "tags": [
+    "blocks",
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "4bab0a4b6e81",
+   "title": "Octoplushy: Octopus plushy toy",
+   "description": "A FreeSewing pattern for an octopus plushy toy",
+   "url": "https://freesewing.eu/designs/octoplushy",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "4/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "precision"
+   ],
+   "tags": [
+    "accessories",
+    "toys"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "435ab8ab3f4c",
+   "title": "Onyx: One-piece garments",
+   "description": "A FreeSewing pattern for one-piece garments",
+   "url": "https://freesewing.eu/designs/onyx",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Thrunic",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "4/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "curved seam",
+    "stretch",
+    "lining",
+    "zipper",
+    "ribbing"
+   ],
+   "tags": [
+    "swimwear",
+    "pajamas",
+    "one piece"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "88578fb97ccf",
+   "title": "Opal: Overalls",
+   "description": "A FreeSewing pattern for overalls",
+   "url": "https://freesewing.eu/designs/opal",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Thrunic",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "flat felled seam",
+    "hem",
+    "curved seam",
+    "button",
+    "pocket"
+   ],
+   "tags": [
+    "overalls",
+    "one piece"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "21d1b32fc1ac",
+   "title": "Otis: Baby romper",
+   "description": "A FreeSewing pattern for a baby romper",
+   "url": "https://freesewing.eu/designs/otis",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "71c62de48cc6",
+   "title": "Paco: Summer pants",
+   "description": "A FreeSewing pattern for summer pants",
+   "url": "https://freesewing.eu/designs/paco",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "elastic",
+    "curved seam",
+    "pocket",
+    "welt pocket",
+    "hem"
+   ],
+   "tags": [
+    "bottoms",
+    "trousers"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "3aee496812f5",
+   "title": "Penelope: Pencil skirt",
+   "description": "A FreeSewing pattern for a pencil skirt",
+   "url": "https://freesewing.eu/designs/penelope",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "curved seam",
+    "precision",
+    "zipper"
+   ],
+   "tags": [
+    "bottoms",
+    "skirts"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "abc509fd9d66",
+   "title": "Sandy: Circle skirt",
+   "description": "A FreeSewing pattern for a circle skirt",
+   "url": "https://freesewing.eu/designs/sandy",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Erica Alcusa Sáez",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "button",
+    "hem"
+   ],
+   "tags": [
+    "bottoms",
+    "skirts"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "88e520af7bc0",
+   "title": "Shelly: Raglan shirt, perfect for swimshirts",
+   "description": "A FreeSewing pattern for a raglan shirt, perfect for swimshirts",
+   "url": "https://freesewing.eu/designs/shelly",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Thrunic",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "stretch",
+    "curved seam",
+    "raglan sleeve"
+   ],
+   "tags": [
+    "tops",
+    "swimwear"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "a6256291be29",
+   "title": "Shin: Swim trunks",
+   "description": "A FreeSewing pattern for swim trunks",
+   "url": "https://freesewing.eu/designs/shin",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "stretch",
+    "curved seam",
+    "elastic"
+   ],
+   "tags": [
+    "bottoms",
+    "swimwear"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "7ad6376c1104",
+   "title": "Simon: Button down shirt",
+   "description": "A FreeSewing pattern for a button down shirt",
+   "url": "https://freesewing.eu/designs/simon",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "4/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "button",
+    "interfacing",
+    "curved seam",
+    "flat felled seam",
+    "flat sleeve"
+   ],
+   "tags": [
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "03d7ccdd5d91",
+   "title": "Simone: Button down shirt (Simone = Simon for people with breasts)",
+   "description": "A FreeSewing pattern for a button down shirt (Simone = Simon for people with breasts)",
+   "url": "https://freesewing.eu/designs/simone",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "4/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem",
+    "button",
+    "interfacing",
+    "curved seam",
+    "flat felled seam",
+    "flat sleeve"
+   ],
+   "tags": [
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "864fed9a925f",
+   "title": "Skully: Skully, our logo, a plushy toy",
+   "description": "A FreeSewing pattern for skully, our logo, a plushy toy",
+   "url": "https://freesewing.eu/designs/skully",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "4/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "precision"
+   ],
+   "tags": [
+    "accessories",
+    "toys"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "4b56a248cf3b",
+   "title": "Sven: Straightforward sweater",
+   "description": "A FreeSewing pattern for a straightforward sweater",
+   "url": "https://freesewing.eu/designs/sven",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "flat sleeve",
+    "ribbing"
+   ],
+   "tags": [
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "07db7c0c62e1",
+   "title": "Tamiko: Zero-waste top",
+   "description": "A FreeSewing pattern for a zero-waste top",
+   "url": "https://freesewing.eu/designs/tamiko",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "1/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam"
+   ],
+   "tags": [
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "98cb6a8d5a1f",
+   "title": "Teagan: T-shirt",
+   "description": "A FreeSewing pattern for a T-shirt",
+   "url": "https://freesewing.eu/designs/teagan",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "hem",
+    "flat sleeve",
+    "knit band"
+   ],
+   "tags": [
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "55f7cfa9bd16",
+   "title": "Tiberius: Tunica, a historical Roman tunic",
+   "description": "A FreeSewing pattern for a tunica, a historical Roman tunic",
+   "url": "https://freesewing.eu/designs/tiberius",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Rika Tamaike",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "1/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "tops",
+    "historical"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "e77372453d76",
+   "title": "Titan: Unisex trouser block",
+   "description": "A FreeSewing pattern for a unisex trouser block",
+   "url": "https://freesewing.eu/designs/titan",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Debra Bean, Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "blocks",
+    "bottoms"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "1ea1de3d9b7e",
+   "title": "Trayvon: Tie",
+   "description": "A FreeSewing pattern for a tie",
+   "url": "https://freesewing.eu/designs/trayvon",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "precision",
+    "lining"
+   ],
+   "tags": [
+    "accessories"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "84d3531630b4",
+   "title": "Tristan: Fitted top with prince(ss) seams",
+   "description": "A FreeSewing pattern for a fitted top with prince(ss) seams",
+   "url": "https://freesewing.eu/designs/tristan",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Natalia Sayang",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "precision"
+   ],
+   "tags": [
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "011b74920c02",
+   "title": "Uma: Basic, highly-customizable underwear pattern",
+   "description": "A FreeSewing pattern for a basic, highly-customizable underwear pattern",
+   "url": "https://freesewing.eu/designs/uma",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "elastic",
+    "curved seam"
+   ],
+   "tags": [
+    "bottoms",
+    "underwear"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "8dbd70870a63",
+   "title": "Umbra: Basic, highly-customizable underwear pattern",
+   "description": "A FreeSewing pattern for a basic, highly-customizable underwear pattern",
+   "url": "https://freesewing.eu/designs/umbra",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock, Jonathan Haas",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "elastic",
+    "curved seam"
+   ],
+   "tags": [
+    "bottoms",
+    "underwear"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "a4dc446c09fc",
+   "title": "Wahid: Classic fitted waistcoat",
+   "description": "A FreeSewing pattern for a classic fitted waistcoat",
+   "url": "https://freesewing.eu/designs/wahid",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Joost De Cock",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "4/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "hem",
+    "interfacing",
+    "lining",
+    "welt pocket",
+    "button"
+   ],
+   "tags": [
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "bd7c96f8c128",
+   "title": "Walburga: Wappenrock (tabard/surcoat), a historical European/medieval (ish) garment",
+   "description": "A FreeSewing pattern for a wappenrock (tabard/surcoat), a historical European/medieval (ish) garment",
+   "url": "https://freesewing.eu/designs/walburga",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Rika Tamaike",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "1/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "hem"
+   ],
+   "tags": [
+    "bottoms",
+    "historical"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "8e762ba5f65b",
+   "title": "Waralee: Wrap pants",
+   "description": "A FreeSewing pattern for wrap pants",
+   "url": "https://freesewing.eu/designs/waralee",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Wouter Van Wageningen",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "2/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "hem",
+    "welt pocket"
+   ],
+   "tags": [
+    "bottoms",
+    "trousers"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  },
+  {
+   "id": "b97dc74dfc54",
+   "title": "Yuri: Fancy zipless sweater based on the Huey hoodie",
+   "description": "A FreeSewing pattern for a fancy zipless sweater based on the Huey hoodie",
+   "url": "https://freesewing.eu/designs/yuri",
+   "source": "freesewing",
+   "source_name": "FreeSewing",
+   "creator": {
+    "name": "Biou",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "sewing",
+   "project_type": "pattern",
+   "difficulty": "3/5",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [
+    "curved seam",
+    "flat sleeve",
+    "hem",
+    "button"
+   ],
+   "tags": [
+    "tops"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": null,
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+   "first_seen": "2026-12-10T09:19:03Z",
+   "last_checked": "2026-12-10T09:19:03Z"
+  }
+ ]
+}
