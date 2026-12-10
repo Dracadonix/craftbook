@@ -356,3 +356,7 @@ a:hover { color: var(--color-accent-hover); }
 .safety-note h2 { margin: 0 0 var(--space-1); color: inherit; }
 .safety-note p { margin: 0; }
 .card__safety { font-size: 0.9rem; color: var(--color-ink-soft); margin: var(--space-2) 0 0; }
+.recall-list { list-style: none; padding: 0; display: grid; gap: var(--space-4); }
+.recall-card p { max-width: 70ch; }
+.recall-alert { background: var(--color-error-bg); color: var(--color-error); font-weight: 700; padding: var(--space-2) var(--space-3); border-radius: var(--radius); }
+.vehicle-link { font-weight: 600; }
