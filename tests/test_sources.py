@@ -76,3 +76,19 @@ class JsonLdSitemapTests(unittest.TestCase):
         self.assertNotIn("https://example.com/about", session.page_calls())
         self.assertEqual(len(source.errors), 1)
         self.assertIn("no Schema.org", source.errors[0]["error"])
+
+
+class AdafruitTests(unittest.TestCase):
+    def test_guides(self):
+        from scraper.sources.adafruit import AdafruitGuides
+        config = source_config("adafruit-learn")
+        url = f"{config['settings']['api_url']}?count={config['settings']['count']}"
+        session = FakeSession({url: FakeResponse(200, fixture("adafruit_guides.json"))})
+        source = AdafruitGuides(config, fetcher_for(session))
+        items = source.collect()
+        self.assertEqual([i["title"] for i in items], ["TTL Serial Camera", "NeoPixel Cake Topper"])
+        camera, topper = items
+        self.assertEqual(camera["creator"], {"name": "lady ada", "url": "https://learn.adafruit.com/u/adafruit2"})
+        self.assertEqual(topper["url"], "https://learn.adafruit.com/neopixel-cake-topper")
+        self.assertEqual(topper["tags"], ["CircuitPython", "NeoPixel"])
+        self.assertEqual(len(source.errors), 1)  # the guide with no title

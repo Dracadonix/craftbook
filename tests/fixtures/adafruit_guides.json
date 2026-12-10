@@ -1,0 +1,5 @@
+{"guides_count":3,"guides_total_count":3427,"guides":[
+{"guide":{"id":14,"title":"TTL Serial Camera","tagline":"Snap, Snap!","description":"A tiny camera module for microcontroller projects, with motion detection.","guide_url":"https://learn.adafruit.com/ttl-serial-camera","image_url":"https://cdn-learn.adafruit.com/guides/images/000/000/014/medium640/397.jpg","author":{"name":"lady ada","username":"adafruit2"}}},
+{"guide":{"id":15,"title":"NeoPixel Cake Topper","tagline":"Light up a birthday with CircuitPython","description":"","guide_url":"https://learn.adafruit.com/neopixel-cake-topper/","image_url":null,"author":{"name":"Example Maker","username":"examplemaker"}}},
+{"guide":{"id":16,"title":"","guide_url":"https://learn.adafruit.com/broken"}}
+]}
