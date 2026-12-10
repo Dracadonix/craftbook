@@ -1,7 +1,76 @@
-{"responseHeader":{"status":0},"response":{"numFound":5,"start":0,"docs":[
-{"identifier":"artofknitting00test","title":"The Art of Knitting","creator":["Example, Ann"],"year":"1892","subject":["Knitting","Patterns"],"description":"An old book of knitting.","language":["eng"],"mediatype":"texts"},
-{"identifier":"moderncrochet2001","title":"Modern Crochet","year":"2001","subject":["Crochet"],"language":"English"},
-{"identifier":"cc0crochet","title":"Free Crochet Book","year":"2015","subject":"Crocheting","licenseurl":"http://creativecommons.org/publicdomain/zero/1.0/"},
-{"identifier":"tricotfrancais","title":"Le Tricot","year":"1900","subject":["Knitting"],"language":"fre"},
-{"identifier":"notitle","year":"1900"}
-]}}
+{
+ "responseHeader": {
+  "status": 0
+ },
+ "response": {
+  "numFound": 5,
+  "start": 0,
+  "docs": [
+   {
+    "identifier": "artofknitting00test",
+    "title": "The Art of Knitting",
+    "creator": [
+     "Example, Ann"
+    ],
+    "year": "1892",
+    "subject": [
+     "Knitting",
+     "Patterns"
+    ],
+    "description": "An old book of knitting.",
+    "language": [
+     "eng"
+    ],
+    "mediatype": "texts"
+   },
+   {
+    "identifier": "moderncrochet2001",
+    "title": "Modern Crochet",
+    "year": "2001",
+    "subject": [
+     "Crochet"
+    ],
+    "language": "English"
+   },
+   {
+    "identifier": "cc0crochet",
+    "title": "Free Crochet Book",
+    "year": "1950",
+    "subject": "Crocheting",
+    "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   {
+    "identifier": "tricotfrancais",
+    "title": "Le Tricot",
+    "year": "1900",
+    "subject": [
+     "Knitting"
+    ],
+    "language": "fre"
+   },
+   {
+    "identifier": "notitle",
+    "year": "1900"
+   },
+   {
+    "identifier": "jennyspinningsong",
+    "title": "Jenny stop your spinning wheel",
+    "year": "1856",
+    "subject": [
+     "sheet music",
+     "Songs with piano"
+    ],
+    "language": "eng"
+   },
+   {
+    "identifier": "porches1930",
+    "title": "Concerning porches",
+    "year": "1930",
+    "subject": [
+     "Porches Decoration"
+    ],
+    "language": "eng"
+   }
+  ]
+ }
+}

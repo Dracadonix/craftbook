@@ -2,6 +2,7 @@ import unittest
 from urllib.parse import parse_qs, urlsplit
 
 from scraper.fetch import PoliteFetcher
+from scraper.classify import is_excluded
 from scraper.sources.internet_archive import InternetArchive, build_query, is_public_domain
 from tests.helpers import FakeResponse, fixture, source_config
 
@@ -29,7 +30,11 @@ class InternetArchiveTests(unittest.TestCase):
     def test_public_domain_check(self):
         self.assertTrue(is_public_domain({"year": "1892"}, 1930))
         self.assertFalse(is_public_domain({"year": "2001"}, 1930))
-        self.assertTrue(is_public_domain({"year": "2015", "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/"}, 1930))
+        marked = "https://creativecommons.org/publicdomain/mark/1.0/"
+        self.assertTrue(is_public_domain({"year": "1950", "licenseurl": marked}, 1930))
+        # an uploader's mark on a recent book isn't trusted
+        self.assertFalse(is_public_domain({"year": "2015", "licenseurl": marked}, 1930))
+        self.assertFalse(is_public_domain({"licenseurl": marked}, 1930))
         self.assertFalse(is_public_domain({}, 1930))
 
     def test_collect_keeps_only_public_domain_english_items(self):
@@ -38,6 +43,12 @@ class InternetArchiveTests(unittest.TestCase):
         session = AnySearchSession()
         fetcher = PoliteFetcher("TestBot", 0, 50, http_cache={}, session=session, sleep=lambda s: None)
         items = InternetArchive(config, fetcher).collect()
+        # "Concerning porches" names no craft or cooking topic, so the parser drops it
+        self.assertNotIn("Concerning porches", [i["title"] for i in items])
+        # sheet music is dropped by the source's exclude_patterns (applied by the runner)
+        exclude = config["settings"]["exclude_patterns"]
+        self.assertTrue(any(is_excluded(i, exclude) for i in items if i["title"].startswith("Jenny")))
+        items = [i for i in items if not is_excluded(i, exclude)]
         by_title = {i["title"]: i for i in items}
         self.assertEqual(set(by_title), {"The Art of Knitting", "Free Crochet Book"})
         knit = by_title["The Art of Knitting"]

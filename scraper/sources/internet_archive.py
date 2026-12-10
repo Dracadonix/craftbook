@@ -6,8 +6,14 @@ catalog metadata as JSON. Only items that are free of copyright are kept:
 - published in or before `max_year` (US public domain: works published
   95+ years ago), or
 - marked by the uploader with a public-domain licence URL (Public Domain
-  Mark or CC0).
-Lending-library items are excluded. Only metadata and the link are stored.
+  Mark or CC0) AND published in or before `licence_max_year` (default 1963).
+  Uploaders sometimes mark recent, clearly copyrighted books as public domain,
+  so the mark alone isn't trusted. (US books from 1931-1963 are public domain
+  unless their copyright was renewed, which most craft booklets never were.)
+Each item must also name a craft or cooking topic in its title or subjects,
+and a source's `exclude_patterns` drop sheet music, patents, government
+papers and the like. Lending-library items are excluded. Only metadata and the
+link are stored.
 """
 from urllib.parse import urlencode
 
@@ -33,12 +39,14 @@ def build_query(terms, max_year):
             "AND -collection:inlibrary AND -collection:printdisabled AND -collection:lendinglibrary")
 
 
-def is_public_domain(doc, max_year):
-    licence = " ".join(_list(doc.get("licenseurl"))).lower()
-    if "publicdomain" in licence:
-        return True
+def is_public_domain(doc, max_year, licence_max_year=1963):
     year = str(_list(doc.get("year"))[0] if doc.get("year") else (doc.get("date") or ""))[:4]
-    return year.isdigit() and int(year) <= int(max_year)
+    if not year.isdigit():
+        return False
+    if int(year) <= int(max_year):
+        return True
+    licence = " ".join(_list(doc.get("licenseurl"))).lower()
+    return "publicdomain" in licence and int(year) <= int(licence_max_year)
 
 
 @register
@@ -77,7 +85,7 @@ class InternetArchive(BaseSource):
             identifier, title = doc.get("identifier"), doc.get("title")
             if not identifier or not title:
                 continue
-            if not is_public_domain(doc, max_year):
+            if not is_public_domain(doc, max_year, self.settings.get("licence_max_year", 1963)):
                 continue  # never keep anything that may still be under copyright
             languages = {str(l).lower() for l in _list(doc.get("language"))}
             if languages and not languages & ENGLISH:
@@ -95,7 +103,10 @@ class InternetArchive(BaseSource):
                 image_url=f"https://archive.org/services/img/{identifier}",
                 license="Public domain",
             )
-            # The query's hobby is the fallback; the title and subjects can be more specific.
-            item["hobby"] = guess_hobby(" ".join([item["title"]] + item["tags"]), hobby)
+            # The title or subjects must name a craft or cooking topic; that also picks the hobby.
+            topic = guess_hobby(" ".join([item["title"]] + item["tags"]), None)
+            if topic is None:
+                continue
+            item["hobby"] = topic
             out.append(item)
         return out
