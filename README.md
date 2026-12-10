@@ -17,6 +17,7 @@ Craftbook covers two areas: **fiber arts** (crochet, knitting, embroidery, cross
 | Source | What we keep | Why it's allowed |
 |---|---|---|
 | [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents) | Recipe title, first paragraph, servings, time, difficulty, ingredient and equipment lists, categories, link | Openly licensed (CC BY-SA) with credit; only public `/wiki/` pages are read |
+| [DROPS Design](https://www.garnstudio.com/) | Free knitting and crochet patterns: name, number, picture link, yarn and needles/hooks, sizes, DROPS's one-line description, categories, link | DROPS's copyright note allows sharing a pattern online with its picture, materials, name and number; the full pattern is never copied |
 | [Project Gutenberg](https://www.gutenberg.org/) | Public-domain books on knitting, crochet, lace, needlework, sewing, weaving and cooking: title, author, subjects, link | Gutenberg publishes its catalog for download and says the catalog data is public domain; only that one weekly file is downloaded |
 
 Method steps, full patterns, PDFs and image files are never copied. Each entry links to the original. The full source settings and the notes on why each is allowed are in `data/sources.json`.
