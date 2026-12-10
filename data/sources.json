@@ -97,10 +97,10 @@
       "key": "drops-design",
       "name": "DROPS Design",
       "parser": "drops_patterns",
-      "enabled": true,
+      "enabled": false,
       "homepage": "https://www.garnstudio.com/",
       "license": "\u00a9 DROPS Design A/S. DROPS allows sharing a pattern online with its original picture, materials, name and number; the full pattern may not be reproduced.",
-      "permission_notes": "Checked 2026-12-10. robots.txt only blocks /dropsadmin/, /fpdf/, /phpmailer/ and a few *_open.php pages. The copyright note on every pattern says: 'You can share DROPS patterns online, using the pattern original picture, materials, name and number. But you are NOT ALLOWED to reproduce the complete pattern digitally in any way.' We store name, number, materials, sizes, picture link, DROPS's one-line description and categories, plus the link. Instructions, tension and diagrams are never stored. Photos are linked, never copied or edited.",
+      "permission_notes": "Checked 2026-12-10. robots.txt only blocks /dropsadmin/, /fpdf/, /phpmailer/ and a few *_open.php pages. The copyright note on every pattern says: 'You can share DROPS patterns online, using the pattern original picture, materials, name and number. But you are NOT ALLOWED to reproduce the complete pattern digitally in any way.' We store name, number, materials, sizes, picture link, DROPS's one-line description and categories, plus the link. Instructions, tension and diagrams are never stored. Photos are linked, never copied or edited. 2026-12-10: the first live run got HTTP 403 Forbidden on the first listing page, so the source is disabled (we don't retry a site that turns us away).",
       "delay_seconds": 5.0,
       "max_requests_per_run": 500,
       "settings": {
@@ -123,7 +123,7 @@
       "enabled": true,
       "homepage": "https://archive.org/",
       "license": "Public domain only: published in or before 1930, or marked public domain by the uploader.",
-      "permission_notes": "Checked 2026-12-10. robots.txt only disallows /control/ and /report/. advancedsearch.php is the Archive's public search API. Lime asked for items that aren't under copyright only, so the query and parser keep items published in or before 1930 (US public domain) or with a public-domain licence URL, and skip lending-library collections. Only catalog metadata, the item link and the Archive's own thumbnail link are stored.",
+      "permission_notes": "Checked 2026-12-10. robots.txt only disallows /control/ and /report/. advancedsearch.php is the Archive's public search API. Lime asked for items that aren't under copyright only, so the query and parser keep items published in or before 1930 (US public domain) or with a public-domain licence URL, and skip lending-library collections. Only catalog metadata, the item link and the Archive's own thumbnail link are stored. 2026-12-10: the first run showed uploaders sometimes mark recent copyrighted books as public domain, so a public-domain mark only counts for books from 1963 or earlier; off-topic items (sheet music, patents, government papers) are excluded.",
       "delay_seconds": 3.0,
       "max_requests_per_run": 80,
       "settings": {
@@ -213,6 +213,31 @@
               "food -- preservation"
             ]
           }
+        ],
+        "licence_max_year": 1963,
+        "exclude_patterns": [
+          "\\bsheet music\\b",
+          "\\bsongs? with\\b",
+          "\\bmusic\\b",
+          "\\bscientific american\\b",
+          "\\b(trade|tool|mail[- ]order|sales) catalogs?\\b",
+          "\\bpatents?\\b",
+          "\\bparliament of india\\b",
+          "\\blok sabha\\b",
+          "\\brajya sabha\\b",
+          "\\blegislative assembly\\b",
+          "\\bgovernment documents\\b",
+          "\\bdata\\.gov\\.in\\b",
+          "\\bstandardsbis\\b",
+          "\\bpublic\\.resource\\.org\\b",
+          "\\bfan ?fiction\\b",
+          "\\bwind tunnel\\b",
+          "\\bphotographs\\b",
+          "\\bnasa\\b",
+          "\\bntrs\\b",
+          "\\bnaca\\b",
+          "\\w \\bv\\. \\w",
+          "\\bco\\. v\\."
         ]
       }
     },
