@@ -63,3 +63,15 @@ def classify(item, default_hobby, allowed=None, hobby_to_category=None):
         item["hobby"] = guess_hobby(text, default_hobby, allowed)
     item["category"] = hobby_to_category.get(item["hobby"], item.get("category"))
     return item
+
+
+def is_excluded(item, patterns):
+    """
+    True when an entry's title, summary or tags match one of a source's
+    `exclude_patterns` (regular expressions, case ignored). Used to leave out
+    kinds of project the site doesn't want, e.g. 3D printing.
+    """
+    if not patterns:
+        return False
+    text = " ".join([item.get("title") or "", item.get("description") or "", " ".join(item.get("tags") or [])])
+    return any(re.search(p, text, re.IGNORECASE) for p in patterns)
