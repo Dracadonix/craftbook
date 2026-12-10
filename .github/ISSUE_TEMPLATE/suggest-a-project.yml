@@ -1,0 +1,61 @@
+name: Suggest a project
+description: Share a link to a free pattern, recipe or guide for Craftbook to list.
+title: "Suggestion: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping Craftbook grow! Please share **a link** to the original page, not the pattern or recipe itself.
+        Someone checks every suggestion before it appears on the site.
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The address of the original page (must start with https:// or http://).
+      placeholder: https://example.com/my-free-hat-pattern
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Project name
+      placeholder: Cozy ribbed hat
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Designer or author
+      description: Who made it? Leave blank if you don't know.
+  - type: dropdown
+    id: hobby
+    attributes:
+      label: Hobby
+      options:
+        - Knitting
+        - Crochet
+        - Embroidery
+        - Cross-stitch
+        - Sewing
+        - Weaving
+        - Lacemaking
+        - Cooking
+        - Baking
+        - Breadmaking
+        - Cake decorating
+        - Food preservation
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Short description
+      description: One or two sentences in your own words (no copied instructions).
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: The page is free to view, and I only shared a link, not the pattern or recipe itself.
+          required: true

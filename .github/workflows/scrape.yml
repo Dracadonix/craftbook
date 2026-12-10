@@ -14,10 +14,13 @@ on:
     paths:                   # also run when the scraper or its source list changes
       - "scraper/**"
       - "data/sources.json"
+  issues:
+    types: [labeled]         # a suggestion was approved
 
 permissions:
   contents: write
   pull-requests: write
+  issues: read
 
 concurrency:
   group: collect-projects
@@ -25,6 +28,8 @@ concurrency:
 
 jobs:
   collect:
+    # For issue events, only run when the label added was "approved" on a suggestion.
+    if: github.event_name != 'issues' || (github.event.label.name == 'approved' && contains(github.event.issue.labels.*.name, 'suggestion'))
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -46,8 +51,16 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Tests must pass before collecting
         run: python -m unittest discover -s tests -t .
+      - name: Download approved community suggestions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build
+          gh api "repos/${GITHUB_REPOSITORY}/issues?labels=suggestion,approved&state=all&per_page=100" > build/suggestions.json \
+            || echo "[]" > build/suggestions.json
       - name: Collect metadata
-        run: python -m scraper run
+        # An approved suggestion only needs the suggestions source, not a full run.
+        run: python -m scraper run ${{ github.event_name == 'issues' && '--source community-suggestions' || '' }}
       - name: Summary
         run: python -m scraper status | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Propose the new data as a pull request
