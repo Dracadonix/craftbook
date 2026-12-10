@@ -1,0 +1,8 @@
+{
+ "source": "community-suggestions",
+ "source_name": "Community suggestions",
+ "homepage": "https://github.com/Dracadonix/craftbook/issues?q=label%3Asuggestion",
+ "license": "Links suggested by visitors through the project's GitHub issue form. Craftbook stores only the link, name, designer, hobby and the visitor's own short description.",
+ "count": 0,
+ "items": []
+}
