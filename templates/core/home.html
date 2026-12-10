@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <div class="container container--narrow">
+    <h1>Your creative hobbies, all on one shelf.</h1>
+    <p class="lead">Find projects worth making, learn at the pace that suits you, and keep track of everything you're working on, from any device.</p>
+    <p class="muted">Accounts, the project catalog and your personal workspace are coming in the next phases.</p>
+  </div>
+</section>
+
+<section id="hobbies" class="section" aria-labelledby="hobbies-heading">
+  <div class="container">
+    <h2 id="hobbies-heading">Hobbies on Craftbook</h2>
+    {% if categories %}
+      <div class="card-grid">
+        {% for category in categories %}
+          <article class="card" id="category-{{ category.slug }}">
+            <h3 class="card__title">{{ category.name }}</h3>
+            {% if category.description %}<p>{{ category.description }}</p>{% endif %}
+            <ul class="tag-list" aria-label="{{ category.name }} hobbies">
+              {% for hobby in category.hobbies.all %}
+                <li class="tag" id="hobby-{{ hobby.slug }}">{{ hobby.name }}</li>
+              {% empty %}
+                <li class="muted">No hobbies here yet.</li>
+              {% endfor %}
+            </ul>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="muted">No hobby categories have been added yet.</p>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}
