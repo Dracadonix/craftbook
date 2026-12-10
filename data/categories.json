@@ -1,5 +1,5 @@
 {
-  "_about": "Hobby categories. Craftbook covers fiber arts and cooking/baking (Lime's choice, 2026-12-10). Add or rename hobbies here; the scraper and the site both read this file.",
+  "_about": "Hobby categories: fiber arts, cooking/baking, and electronics (Adafruit guides). Add or rename hobbies here; the scraper and the site both read this file.",
   "categories": [
     {
       "slug": "fiber-arts",
@@ -58,6 +58,16 @@
         {
           "slug": "food-preservation",
           "name": "Food preservation"
+        }
+      ]
+    },
+    {
+      "slug": "building-and-making",
+      "name": "Building and making",
+      "hobbies": [
+        {
+          "slug": "electronics",
+          "name": "Electronics"
         }
       ]
     }
