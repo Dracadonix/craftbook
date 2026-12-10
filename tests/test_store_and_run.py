@@ -114,6 +114,15 @@ class BuildTests(unittest.TestCase):
         self.assertEqual([i["id"] for i in json.loads((out / "catalog.json").read_text())["items"]], ["r"])
         self.assertEqual(len(store.load_items("adafruit-learn")), 3)  # still saved in data/
 
+    def test_force_project_type(self):
+        config = source_config("adafruit-learn")
+        data_dir = temp_data_dir([config])
+        store = DataStore(data_dir)
+        store.save_items(config, {"r": item("r", "LED Mittens", source="adafruit-learn", project_type="guide")})
+        out = data_dir / "site"
+        build_site_data(store, out)
+        self.assertEqual(json.loads((out / "catalog.json").read_text())["items"][0]["project_type"], "project")
+
     def test_run_skips_excluded_new_entries(self):
         config = source_config("adafruit-learn")
         data_dir = temp_data_dir([config])

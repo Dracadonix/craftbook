@@ -293,7 +293,7 @@ a:hover { color: var(--color-accent-hover); }
 .filters .field { margin-bottom: var(--space-3); }
 .filters__row { display: grid; gap: 0 var(--space-3); grid-template-columns: 1fr; }
 @media (min-width: 36rem) { .filters__row { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 64rem) { .filters__row { grid-template-columns: repeat(5, 1fr); } }
+@media (min-width: 64rem) { .filters__row { grid-template-columns: repeat(6, 1fr); } }
 
 .results-status { font-weight: 600; max-width: none; }
 .card-list { list-style: none; margin: 0; padding: 0; }
