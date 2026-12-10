@@ -56,10 +56,30 @@
 
   /* ---------------- Views ---------------- */
 
+  /* "Guides" is the Discover view with the Type filter set to guides. */
+  var DISCOVER_TEXT = null, wasGuides = false;
   function showView() {
     var name = (location.hash || "#discover").slice(1);
+    var guides = name === "guides";
+    if (guides) name = "discover";
     if (!document.querySelector('[data-view="' + name + '"]')) name = "discover";
     document.querySelectorAll("[data-view]").forEach(function (v) { v.hidden = v.dataset.view !== name; });
+    if (name === "discover") {
+      var h1 = $("#discover-title"), lead = $("#view-discover .lead");
+      if (!DISCOVER_TEXT) DISCOVER_TEXT = [h1.textContent, lead.textContent];
+      h1.textContent = guides ? "Guides" : DISCOVER_TEXT[0];
+      lead.textContent = guides
+        ? "How-to guides and learning books: techniques, tips and references for each craft. Every entry links to its original source."
+        : DISCOVER_TEXT[1];
+      var typeSelect = $("#f-type");
+      if (catalog && typeSelect) {
+        if (guides) typeSelect.value = "guide";
+        else if (typeSelect.value === "guide" && wasGuides) typeSelect.value = "";
+        shown = PAGE_SIZE; render();
+      }
+      wasGuides = guides;
+      name = guides ? "guides" : "discover";
+    }
     document.querySelectorAll("[data-view-link]").forEach(function (a) {
       if (a.dataset.viewLink === name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
@@ -97,6 +117,7 @@
     updateHobbyOptions();
     setupCuisineOptions();
     setupAllergenOptions();
+    setupTypeOptions();
 
     var form = $("#filters");
     var timer;
@@ -154,6 +175,19 @@
     select.closest(".field").hidden = !Object.keys(regionCounts).length;
   }
 
+  /* Type: recipes, patterns, books, guides, projects. */
+  var TYPE_SINGULAR = { recipe: "Recipe", pattern: "Pattern", book: "Book", guide: "Guide", project: "Project" };
+  var TYPE_NAMES = { recipe: "Recipes", pattern: "Patterns", book: "Books", guide: "Guides", project: "Projects" };
+  function setupTypeOptions() {
+    var counts = {};
+    catalog.items.forEach(function (i) { if (i.project_type) counts[i.project_type] = (counts[i.project_type] || 0) + 1; });
+    var select = $("#f-type");
+    Object.keys(TYPE_NAMES).forEach(function (t) {
+      if (counts[t] || t === "guide") select.appendChild(new Option(TYPE_NAMES[t] + " (" + (counts[t] || 0).toLocaleString() + ")", t));
+    });
+    if (location.hash === "#guides") select.value = "guide";
+  }
+
   /* Allergens: tick the ones to avoid. */
   var allergenNames = {};
   function setupAllergenOptions() {
@@ -188,7 +222,7 @@
     var q = $("#q").value.trim().toLowerCase();
     var words = q ? q.split(/\s+/) : [];
     var cat = $("#f-category").value, hobby = $("#f-hobby").value, source = $("#f-source").value;
-    var cuisine = $("#f-cuisine").value;
+    var cuisine = $("#f-cuisine").value, type = $("#f-type").value;
     var needMaterials = $("#f-materials").checked;
     var avoid = avoidedAllergens();
     var sort = $("#f-sort").value;
@@ -196,6 +230,7 @@
       if (cat && i.category !== cat) return false;
       if (hobby && i.hobby !== hobby) return false;
       if (source && i.source !== source) return false;
+      if (type && i.project_type !== type) return false;
       if (cuisine) {
         if (!i.cuisine) return false;
         if (cuisine.indexOf("r:") === 0 ? i.cuisine.region !== cuisine.slice(2) : i.cuisine.name !== cuisine.slice(2)) return false;
@@ -228,7 +263,7 @@
   function buildCard(item) {
     var node = $("#card-template").content.firstElementChild.cloneNode(true);
     var category = categoryNames[item.category] || "";
-    $(".card__kicker", node).textContent = [hobbyNames[item.hobby], category].filter(Boolean).join(" · ");
+    $(".card__kicker", node).textContent = [hobbyNames[item.hobby], TYPE_SINGULAR[item.project_type] || category].filter(Boolean).join(" · ");
     var link = $(".card__link", node);
     link.textContent = item.title;
     var url = safeUrl(item.url);
@@ -299,6 +334,9 @@
     $("#results-status").textContent = lastResults.length === total
       ? total.toLocaleString() + " projects"
       : lastResults.length.toLocaleString() + " of " + total.toLocaleString() + " projects match";
+    if (!lastResults.length && $("#f-type").value === "guide" && !catalog.items.some(function (i) { return i.project_type === "guide"; })) {
+      $("#results-status").textContent = "No guides yet. The first ones arrive with the next data update.";
+    }
     $("#show-more").hidden = lastResults.length <= shown;
     updateElsewhere();
   }

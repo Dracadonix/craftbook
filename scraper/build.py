@@ -29,6 +29,12 @@ def build_site_data(store=None, out_dir=SITE_DATA_DIR):
     # Entries matching a source's "exclude_patterns" stay in data/ but are not shown on the site.
     exclude = {s["key"]: s.get("settings", {}).get("exclude_patterns") for s in store.sources_config()["sources"]}
     items = [i for i in items if not is_excluded(i, exclude.get(i["source"]))]
+    # A source can relabel all its entries' type (e.g. Adafruit's build guides are "projects",
+    # so the site's "Guides" section is kept for learning guides).
+    force_type = {s["key"]: s.get("settings", {}).get("force_project_type") for s in store.sources_config()["sources"]}
+    for item in items:
+        if force_type.get(item["source"]):
+            item["project_type"] = force_type[item["source"]]
     items.sort(key=lambda i: (i.get("first_seen") or "", i["title"].lower()), reverse=True)
     categories = read_json(store.dir / "categories.json", {"categories": []})["categories"]
     regions = load_cuisines(store.dir)

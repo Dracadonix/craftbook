@@ -258,7 +258,7 @@
         "allowed_hobbies": [
           "electronics"
         ],
-        "project_type": "guide",
+        "project_type": "project",
         "exclude_patterns": [
           "\\b3d[- ]?print",
           "\\b3d[- ]?model",
@@ -268,7 +268,8 @@
           "\\bprintables\\b",
           "\\bresin print",
           "\\boctoprint\\b"
-        ]
+        ],
+        "force_project_type": "project"
       }
     },
     {
