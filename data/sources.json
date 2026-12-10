@@ -93,6 +93,29 @@
       }
     },
     {
+      "key": "drops-design",
+      "name": "DROPS Design",
+      "parser": "drops_patterns",
+      "enabled": true,
+      "homepage": "https://www.garnstudio.com/",
+      "license": "\u00a9 DROPS Design A/S. DROPS allows sharing a pattern online with its original picture, materials, name and number; the full pattern may not be reproduced.",
+      "permission_notes": "Checked 2026-12-10. robots.txt only blocks /dropsadmin/, /fpdf/, /phpmailer/ and a few *_open.php pages. The copyright note on every pattern says: 'You can share DROPS patterns online, using the pattern original picture, materials, name and number. But you are NOT ALLOWED to reproduce the complete pattern digitally in any way.' We store name, number, materials, sizes, picture link, DROPS's one-line description and categories, plus the link. Instructions, tension and diagrams are never stored. Photos are linked, never copied or edited.",
+      "delay_seconds": 5.0,
+      "max_requests_per_run": 500,
+      "settings": {
+        "listing_path": "/search.php?action=browse&lang=en",
+        "cid": 19,
+        "max_listing_pages": 200,
+        "max_detail_pages": 300,
+        "default_hobby": "knitting",
+        "allowed_hobbies": [
+          "knitting",
+          "crochet"
+        ],
+        "project_type": "pattern"
+      }
+    },
+    {
       "key": "example-jsonld-site",
       "name": "Example: any site with Schema.org data",
       "parser": "jsonld_sitemap",
