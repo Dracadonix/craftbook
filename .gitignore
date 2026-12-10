@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local data and secrets: never commit these
+.env
+db.sqlite3
+media/
+staticfiles/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
