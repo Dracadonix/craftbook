@@ -1,0 +1,66 @@
+{
+  "aaron": {
+    "code": "Joost De Cock",
+    "description": "A FreeSewing pattern for a A-shirt or tank top",
+    "design": "Joost De Cock",
+    "difficulty": 2,
+    "tags": [
+      "tops",
+      "underwear"
+    ],
+    "techniques": [
+      "hem",
+      "stretch",
+      "knit-binding",
+      "curved-seam"
+    ]
+  },
+  "bella": {
+    "code": "Joost De Cock",
+    "description": "A FreeSewing pattern for a womenswear bodice block",
+    "design": [
+      "Bella Incognito",
+      "Joost De Cock"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "blocks",
+      "tops"
+    ],
+    "techniques": [
+      "dart",
+      "block"
+    ]
+  },
+  "bonny": {
+    "code": "Jonathan Haas",
+    "description": "A FreeSewing pattern that turns measurements into a body outline",
+    "design": "Jonathan Haas",
+    "difficulty": 1,
+    "tags": [],
+    "techniques": []
+  },
+  "examples": {
+    "code": "Joost De Cock",
+    "description": "A FreeSewing pattern holding examples for our documentation"
+  },
+  "onyx": {
+    "code": "Thrunic",
+    "description": "A FreeSewing pattern for one-piece garments",
+    "design": "Thrunic",
+    "difficulty": 4,
+    "tags": [
+      "swimwear",
+      "pajamas",
+      "onePiece"
+    ],
+    "techniques": [
+      "hem",
+      "curved-seam"
+    ]
+  },
+  "plugintest": {
+    "code": "Joost De Cock",
+    "description": "A FreeSewing pattern to test (y)our plugins"
+  }
+}

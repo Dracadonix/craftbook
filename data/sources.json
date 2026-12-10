@@ -317,6 +317,159 @@
         "default_hobby": "sewing",
         "project_type": "project"
       }
+    },
+    {
+      "key": "freesewing",
+      "name": "FreeSewing",
+      "parser": "freesewing_designs",
+      "enabled": true,
+      "homepage": "https://freesewing.eu/designs/",
+      "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially.",
+      "permission_notes": "Checked 2026-12-10. FreeSewing is an open-source project; its code and design catalogue are MIT licensed and its FAQ says the patterns may be used commercially. We read one file, config/software/designs.json, from FreeSewing's public source repository on raw.githubusercontent.com (no robots.txt there, so no rules) and link each design to its page on freesewing.eu (no robots.txt either). The newer Codeberg copy sits behind an anti-bot check, so we don't use it. We store the designer, one-line description, difficulty (1-5), tags and techniques. No pattern pieces or sewing instructions.",
+      "delay_seconds": 2.0,
+      "max_requests_per_run": 3,
+      "settings": {
+        "designs_url": "https://raw.githubusercontent.com/freesewing/freesewing/develop/config/software/designs.json",
+        "design_page": "https://freesewing.eu/designs/{key}/",
+        "default_hobby": "sewing",
+        "project_type": "pattern"
+      }
+    },
+    {
+      "key": "valhalla-fiber-patterns",
+      "name": "Valhalla's fiber craft patterns",
+      "parser": "sphinx_searchindex",
+      "enabled": true,
+      "homepage": "https://fiber-patterns.trueelena.org/",
+      "license": "CC BY-SA 4.0 (Elena Grandi)",
+      "permission_notes": "Checked 2026-12-10. Every page says the patterns are licensed CC BY-SA 4.0 (\"#FreeSoftWear\"). robots.txt blocks a long list of AI crawlers and AI agents only; it has no rule for other robots, so CraftbookBot (a plain catalogue, no AI) is allowed. We fetch only searchindex.js (one request) for titles and sections, and link to each pattern. Small collection: 4 patterns plus an abbreviations guide.",
+      "delay_seconds": 3.0,
+      "max_requests_per_run": 3,
+      "settings": {
+        "base_url": "https://fiber-patterns.trueelena.org",
+        "default_hobby": "knitting",
+        "hobby_terms": [
+          [
+            "crochet",
+            [
+              "crochet"
+            ]
+          ],
+          [
+            "knitting",
+            [
+              "knit",
+              "k2t",
+              "purl",
+              "stockinett"
+            ]
+          ]
+        ],
+        "guide_paths": [
+          "techniques"
+        ],
+        "creator": {
+          "name": "Elena Grandi",
+          "url": "https://fiber-patterns.trueelena.org/"
+        }
+      }
+    },
+    {
+      "key": "valhalla-sewing-patterns",
+      "name": "Valhalla's sewing patterns",
+      "parser": "sphinx_searchindex",
+      "enabled": true,
+      "homepage": "https://sewing-patterns.trueelena.org/",
+      "license": "CC BY-SA 4.0 (Elena Grandi)",
+      "permission_notes": "Checked 2026-12-10. Companion site to Valhalla's fiber craft patterns, same CC BY-SA 4.0 licence and the same robots.txt (blocks AI crawlers and agents only). One request to searchindex.js; about 45 patterns plus sewing tips and drafting-method guides.",
+      "delay_seconds": 3.0,
+      "max_requests_per_run": 3,
+      "settings": {
+        "base_url": "https://sewing-patterns.trueelena.org",
+        "default_hobby": "sewing",
+        "guide_paths": [
+          "tips_tricks",
+          "drafting_methods"
+        ],
+        "skip_docs": [
+          "bibliography/index"
+        ],
+        "creator": {
+          "name": "Elena Grandi",
+          "url": "https://sewing-patterns.trueelena.org/"
+        }
+      }
+    },
+    {
+      "key": "wikibooks-cooking-techniques",
+      "name": "Wikibooks Cookbook techniques",
+      "parser": "mediawiki_category",
+      "enabled": true,
+      "homepage": "https://en.wikibooks.org/wiki/Category:Cooking_techniques",
+      "license": "CC BY-SA 4.0 (Wikibooks text license)",
+      "permission_notes": "Checked 2026-12-10. Same site, licence and robots.txt rules as the Wikibooks Cookbook source. Category:Cooking_techniques lists about 81 how-to pages (braising, knife skills, canning...). Saved as guides; method text is never stored, only the opening summary.",
+      "delay_seconds": 2.0,
+      "max_requests_per_run": 100,
+      "settings": {
+        "base_url": "https://en.wikibooks.org",
+        "category_pages": [
+          "/wiki/Category:Cooking_techniques"
+        ],
+        "title_prefix": "Cookbook:",
+        "max_listing_pages": 5,
+        "max_detail_pages": 90,
+        "default_hobby": "cooking",
+        "allowed_hobbies": [
+          "cooking",
+          "baking",
+          "breadmaking",
+          "cake-decorating",
+          "food-preservation"
+        ],
+        "project_type": "guide",
+        "creator": {
+          "name": "Wikibooks contributors",
+          "url": "https://en.wikibooks.org/wiki/Cookbook:Cooking_Techniques"
+        }
+      }
+    },
+    {
+      "key": "wikibooks-craft-guides",
+      "name": "Wikibooks craft books",
+      "parser": "mediawiki_category",
+      "enabled": true,
+      "homepage": "https://en.wikibooks.org/wiki/Shelf:Arts_and_crafts",
+      "license": "CC BY-SA 4.0 (Wikibooks text license)",
+      "permission_notes": "Checked 2026-12-10. Same site, licence and robots.txt rules as the Wikibooks Cookbook source. Reads the chapter lists of three books on the Arts and crafts shelf: Introduction to Crochet (13 pages), Machine Knitting (14) and Sewing (7). Saved as guides; only each chapter's opening summary is stored.",
+      "delay_seconds": 2.0,
+      "max_requests_per_run": 50,
+      "settings": {
+        "base_url": "https://en.wikibooks.org",
+        "category_pages": [
+          "/wiki/Category:Book:Introduction_to_Crochet",
+          "/wiki/Category:Book:Machine_Knitting",
+          "/wiki/Category:Book:Sewing"
+        ],
+        "title_prefix": "",
+        "subpage_separator": ": ",
+        "max_listing_pages": 6,
+        "max_detail_pages": 40,
+        "default_hobby": "sewing",
+        "allowed_hobbies": [
+          "crochet",
+          "knitting",
+          "sewing",
+          "embroidery"
+        ],
+        "exclude_patterns": [
+          "print(able)? version"
+        ],
+        "project_type": "guide",
+        "creator": {
+          "name": "Wikibooks contributors",
+          "url": "https://en.wikibooks.org/wiki/Shelf:Arts_and_crafts"
+        }
+      }
     }
   ]
 }

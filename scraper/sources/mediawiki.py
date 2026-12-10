@@ -158,9 +158,13 @@ class MediaWikiCategory(BaseSource):
         except StopSource:
             return []
         items = {}
+        separator = self.settings.get("subpage_separator")  # e.g. ": " shows "Book/Chapter" as "Book: Chapter"
         for title, url, tags in listing:
+            shown = title.removeprefix(prefix)
+            if separator:
+                shown = shown.replace("/", separator)
             item = make_item(
-                self.config, title=title.removeprefix(prefix), url=url,
+                self.config, title=shown, url=url,
                 creator=self.settings.get("creator"), project_type=self.settings.get("project_type"),
                 tags=tags,
             )
