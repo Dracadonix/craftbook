@@ -1,5 +1,5 @@
 {
-  "_about": "Hobby categories: fiber arts, cooking/baking, and electronics (Adafruit guides). Add or rename hobbies here; the scraper and the site both read this file.",
+  "_about": "Hobby categories: fiber arts, cooking/baking and electronics (Craftbook), plus car and motorcycle repair (Fixitbook). A category with \"section\": \"fixitbook\" is shown on the Fixitbook page (docs/fixitbook.html) instead of Craftbook. Add or rename hobbies here; the scraper and the site both read this file.",
   "categories": [
     {
       "slug": "fiber-arts",
@@ -68,6 +68,21 @@
         {
           "slug": "electronics",
           "name": "Electronics"
+        }
+      ]
+    },
+    {
+      "slug": "vehicle-repair",
+      "name": "Car and motorcycle repair",
+      "section": "fixitbook",
+      "hobbies": [
+        {
+          "slug": "car-repair",
+          "name": "Cars and trucks"
+        },
+        {
+          "slug": "motorcycle-repair",
+          "name": "Motorcycles"
         }
       ]
     }

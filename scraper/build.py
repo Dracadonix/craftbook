@@ -2,6 +2,7 @@
 Builds the files the website reads (docs/data/) from the saved data (data/).
 
 The website only ever reads these generated files; it never contacts any other site.
+catalog.json is Craftbook; fixitbook.json is Fixitbook (car and motorcycle repair).
 """
 from pathlib import Path
 
@@ -17,6 +18,7 @@ SITE_FIELDS = ["id", "title", "description", "url", "source", "creator", "catego
                "project_type", "difficulty", "estimated_time", "servings", "materials", "tools",
                "techniques", "tags", "image_url", "first_seen", "cuisine", "allergens"]
 FOOD_CATEGORY = "cooking-and-baking"
+SECTIONS = {"craftbook": "catalog.json", "fixitbook": "fixitbook.json"}
 
 
 def build_site_data(store=None, out_dir=SITE_DATA_DIR):
@@ -46,12 +48,19 @@ def build_site_data(store=None, out_dir=SITE_DATA_DIR):
         item["cuisine"] = matcher.match(item) if food else None
         item["allergens"] = allergen_matcher.match(item) if food and allergens else None
     out_dir = Path(out_dir)
-    write_json(out_dir / "catalog.json", {
-        "count": len(items),
-        "sources": sources,
-        "categories": categories,
-        "allergens": [{"key": a["key"], "name": a["name"]} for a in allergens],
-        "cuisines": [{"name": r["name"], "cuisines": [c["name"] for c in r["cuisines"]]} for r in regions],
-        "items": [{k: item.get(k) for k in SITE_FIELDS} for item in items],
-    })
+    # Each part of the site gets its own file: Craftbook reads catalog.json, Fixitbook
+    # (car and motorcycle repair) reads fixitbook.json. A category's "section" decides.
+    section_of = {c["slug"]: c.get("section", "craftbook") for c in categories}
+    for section, filename in SECTIONS.items():
+        cats = [c for c in categories if c.get("section", "craftbook") == section]
+        part = [i for i in items if section_of.get(i.get("category"), "craftbook") == section]
+        food = section == "craftbook"
+        write_json(out_dir / filename, {
+            "count": len(part),
+            "sources": sources,
+            "categories": cats,
+            "allergens": [{"key": a["key"], "name": a["name"]} for a in allergens] if food else [],
+            "cuisines": [{"name": r["name"], "cuisines": [c["name"] for c in r["cuisines"]]} for r in regions] if food else [],
+            "items": [{k: item.get(k) for k in SITE_FIELDS} for item in part],
+        })
     return len(items)

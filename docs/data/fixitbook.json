@@ -1,0 +1,95 @@
+{
+ "count": 0,
+ "sources": {
+  "wikibooks-cookbook": {
+   "name": "Wikibooks Cookbook",
+   "homepage": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents",
+   "license": "CC BY-SA 4.0 (Wikibooks text license)"
+  },
+  "gutenberg-crafts-cooking": {
+   "name": "Project Gutenberg",
+   "homepage": "https://www.gutenberg.org/",
+   "license": "Public domain in the USA. Catalog data is public domain."
+  },
+  "drops-design": {
+   "name": "DROPS Design",
+   "homepage": "https://www.garnstudio.com/",
+   "license": "© DROPS Design A/S. DROPS allows sharing a pattern online with its original picture, materials, name and number; the full pattern may not be reproduced."
+  },
+  "internet-archive": {
+   "name": "Internet Archive",
+   "homepage": "https://archive.org/",
+   "license": "Public domain only: published in or before 1930, or marked public domain by the uploader."
+  },
+  "adafruit-learn": {
+   "name": "Adafruit Learning System",
+   "homepage": "https://learn.adafruit.com/",
+   "license": "Adafruit owns the guides. Craftbook stores only the title, short summary, author, link and image link."
+  },
+  "community-suggestions": {
+   "name": "Community suggestions",
+   "homepage": "https://github.com/Dracadonix/craftbook/issues?q=label%3Asuggestion",
+   "license": "Links suggested by visitors through the project's GitHub issue form. Craftbook stores only the link, name, designer, hobby and the visitor's own short description."
+  },
+  "example-jsonld-site": {
+   "name": "Example: any site with Schema.org data",
+   "homepage": "https://example.com/",
+   "license": "Check the site's terms first."
+  },
+  "freesewing": {
+   "name": "FreeSewing",
+   "homepage": "https://freesewing.eu/designs/",
+   "license": "Open source (MIT licence); FreeSewing says its patterns may be used for any purpose, including commercially."
+  },
+  "valhalla-fiber-patterns": {
+   "name": "Valhalla's fiber craft patterns",
+   "homepage": "https://fiber-patterns.trueelena.org/",
+   "license": "CC BY-SA 4.0 (Elena Grandi)"
+  },
+  "valhalla-sewing-patterns": {
+   "name": "Valhalla's sewing patterns",
+   "homepage": "https://sewing-patterns.trueelena.org/",
+   "license": "CC BY-SA 4.0 (Elena Grandi)"
+  },
+  "wikibooks-cooking-techniques": {
+   "name": "Wikibooks Cookbook techniques",
+   "homepage": "https://en.wikibooks.org/wiki/Category:Cooking_techniques",
+   "license": "CC BY-SA 4.0 (Wikibooks text license)"
+  },
+  "wikibooks-craft-guides": {
+   "name": "Wikibooks craft books",
+   "homepage": "https://en.wikibooks.org/wiki/Shelf:Arts_and_crafts",
+   "license": "CC BY-SA 4.0 (Wikibooks text license)"
+  },
+  "ifixit-vehicles": {
+   "name": "iFixit",
+   "homepage": "https://www.ifixit.com/Device/Car_and_Truck",
+   "license": "CC BY-NC-SA 3.0 (iFixit content licence, https://creativecommons.org/licenses/by-nc-sa/3.0/)"
+  },
+  "internet-archive-repair": {
+   "name": "Internet Archive",
+   "homepage": "https://archive.org/",
+   "license": "Public domain only: published in or before 1930, or marked public domain by the uploader (books from 1963 or earlier)."
+  }
+ },
+ "categories": [
+  {
+   "slug": "vehicle-repair",
+   "name": "Car and motorcycle repair",
+   "section": "fixitbook",
+   "hobbies": [
+    {
+     "slug": "car-repair",
+     "name": "Cars and trucks"
+    },
+    {
+     "slug": "motorcycle-repair",
+     "name": "Motorcycles"
+    }
+   ]
+  }
+ ],
+ "allergens": [],
+ "cuisines": [],
+ "items": []
+}

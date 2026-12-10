@@ -1,0 +1,231 @@
+{
+ "Car and Truck": {
+  "wiki_title": "Car and Truck",
+  "ancestors": [
+   "Root"
+  ],
+  "children": [
+   "Honda",
+   "Ford"
+  ],
+  "guides": [
+   {
+    "dataType": "guide",
+    "guideid": 173718,
+    "locale": "en",
+    "revisionid": 1,
+    "modified_date": 1723733189,
+    "prereq_modified_date": 0,
+    "url": "https://www.ifixit.com/Guide/Car+Window+Cleaning+Hack/173718",
+    "type": "technique",
+    "category": "Car and Truck",
+    "subject": "",
+    "title": "Car Window Cleaning Hack",
+    "summary": "",
+    "difficulty": "Very easy",
+    "time_required_max": 600,
+    "public": true,
+    "userid": 4344636,
+    "username": "Chaya Milchtein",
+    "flags": [],
+    "image": {
+     "id": 1,
+     "guid": "1AeFTpb5RGWUbrob",
+     "mini": "https://guide-images.cdn.ifixit.com/igi/1AeFTpb5RGWUbrob.mini",
+     "standard": "https://guide-images.cdn.ifixit.com/igi/1AeFTpb5RGWUbrob.standard",
+     "medium": "https://guide-images.cdn.ifixit.com/igi/1AeFTpb5RGWUbrob.medium"
+    }
+   }
+  ]
+ },
+ "Honda": {
+  "wiki_title": "Honda",
+  "ancestors": [
+   "Car and Truck",
+   "Root"
+  ],
+  "children": [
+   "Honda Civic"
+  ],
+  "guides": []
+ },
+ "Honda Civic": {
+  "wiki_title": "Honda Civic",
+  "ancestors": [
+   "Honda",
+   "Car and Truck",
+   "Root"
+  ],
+  "children": [
+   "2006-2011 Honda Civic"
+  ],
+  "guides": [
+   {
+    "dataType": "guide",
+    "guideid": 174813,
+    "locale": "en",
+    "revisionid": 1,
+    "modified_date": 1723733189,
+    "prereq_modified_date": 0,
+    "url": "https://www.ifixit.com/Guide/2023+Honda+Civic+Side+Mirror+Replacement/174813",
+    "type": "replacement",
+    "category": "Honda Civic",
+    "subject": "",
+    "title": "2023 Honda Civic Side Mirror Replacement",
+    "summary": "In this guide, we'll walk you through how to...",
+    "difficulty": "Moderate",
+    "time_required_max": 2100,
+    "public": true,
+    "userid": 4387720,
+    "username": "yifan shi",
+    "flags": [],
+    "image": {
+     "id": 1,
+     "guid": "bmdXu1A5QZgjCDtj",
+     "mini": "https://guide-images.cdn.ifixit.com/igi/bmdXu1A5QZgjCDtj.mini",
+     "standard": "https://guide-images.cdn.ifixit.com/igi/bmdXu1A5QZgjCDtj.standard",
+     "medium": "https://guide-images.cdn.ifixit.com/igi/bmdXu1A5QZgjCDtj.medium"
+    }
+   },
+   {
+    "dataType": "guide",
+    "guideid": 999001,
+    "locale": "de",
+    "revisionid": 1,
+    "modified_date": 1723733189,
+    "prereq_modified_date": 0,
+    "url": "https://www.ifixit.com/Guide/Honda+Civic+Spiegel+austauschen/999001",
+    "type": "replacement",
+    "category": "Honda Civic",
+    "subject": "",
+    "title": "Honda Civic Spiegel austauschen",
+    "summary": "",
+    "difficulty": "Moderate",
+    "time_required_max": 0,
+    "public": true,
+    "userid": 4387720,
+    "username": "yifan shi",
+    "flags": [],
+    "image": null
+   },
+   {
+    "dataType": "guide",
+    "guideid": 999002,
+    "locale": "en",
+    "revisionid": 1,
+    "modified_date": 1723733189,
+    "prereq_modified_date": 0,
+    "url": "https://www.ifixit.com/Guide/Private+draft/999002",
+    "type": "replacement",
+    "category": "Honda Civic",
+    "subject": "",
+    "title": "Private draft",
+    "summary": "",
+    "difficulty": "Moderate",
+    "time_required_max": 0,
+    "public": false,
+    "userid": 4387720,
+    "username": "yifan shi",
+    "flags": [],
+    "image": null
+   }
+  ]
+ },
+ "2006-2011 Honda Civic": {
+  "wiki_title": "2006-2011 Honda Civic",
+  "ancestors": [
+   "Honda Civic",
+   "Honda",
+   "Car and Truck",
+   "Root"
+  ],
+  "children": [],
+  "guides": [
+   {
+    "dataType": "guide",
+    "guideid": 50001,
+    "locale": "en",
+    "revisionid": 1,
+    "modified_date": 1723733189,
+    "prereq_modified_date": 0,
+    "url": "https://www.ifixit.com/Guide/2006-2011+Honda+Civic+Brake+Pads+Replacement/50001",
+    "type": "replacement",
+    "category": "2006-2011 Honda Civic",
+    "subject": "",
+    "title": "2006-2011 Honda Civic Brake Pads Replacement",
+    "summary": "Replace worn front brake pads.",
+    "difficulty": "Moderate",
+    "time_required_max": 5400,
+    "public": true,
+    "userid": 4387720,
+    "username": "yifan shi",
+    "flags": [],
+    "image": null
+   },
+   {
+    "dataType": "guide",
+    "guideid": 174813,
+    "locale": "en",
+    "revisionid": 1,
+    "modified_date": 1723733189,
+    "prereq_modified_date": 0,
+    "url": "https://www.ifixit.com/Guide/2023+Honda+Civic+Side+Mirror+Replacement/174813",
+    "type": "replacement",
+    "category": "Honda Civic",
+    "subject": "",
+    "title": "2023 Honda Civic Side Mirror Replacement",
+    "summary": "",
+    "difficulty": "Moderate",
+    "time_required_max": 0,
+    "public": true,
+    "userid": 4387720,
+    "username": "yifan shi",
+    "flags": [],
+    "image": null
+   }
+  ]
+ },
+ "Motorcycle": {
+  "wiki_title": "Motorcycle",
+  "ancestors": [
+   "Vehicle",
+   "Root"
+  ],
+  "children": [
+   "Honda Motorcycle"
+  ],
+  "guides": []
+ },
+ "Honda Motorcycle": {
+  "wiki_title": "Honda Motorcycle",
+  "ancestors": [
+   "Motorcycle",
+   "Vehicle",
+   "Root"
+  ],
+  "children": [],
+  "guides": [
+   {
+    "dataType": "guide",
+    "guideid": 50385,
+    "locale": "en",
+    "revisionid": 1,
+    "modified_date": 1723733189,
+    "prereq_modified_date": 0,
+    "url": "https://www.ifixit.com/Guide/How+to+Replace+the+Front+Brake+Pads+on+a+1994+Honda+VFR+750/50385",
+    "type": "replacement",
+    "category": "Honda Motorcycle",
+    "subject": "",
+    "title": "How to Replace the Front Brake Pads on a 1994 Honda VFR 750",
+    "summary": "Brakes are one of the most important components...",
+    "difficulty": "Moderate",
+    "time_required_max": 0,
+    "public": true,
+    "userid": 111,
+    "username": "Some Rider",
+    "flags": [],
+    "image": null
+   }
+  ]
+ }
+}

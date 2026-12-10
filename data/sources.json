@@ -99,7 +99,7 @@
       "parser": "drops_patterns",
       "enabled": false,
       "homepage": "https://www.garnstudio.com/",
-      "license": "\u00a9 DROPS Design A/S. DROPS allows sharing a pattern online with its original picture, materials, name and number; the full pattern may not be reproduced.",
+      "license": "© DROPS Design A/S. DROPS allows sharing a pattern online with its original picture, materials, name and number; the full pattern may not be reproduced.",
       "permission_notes": "Checked 2026-12-10. robots.txt only blocks /dropsadmin/, /fpdf/, /phpmailer/ and a few *_open.php pages. The copyright note on every pattern says: 'You can share DROPS patterns online, using the pattern original picture, materials, name and number. But you are NOT ALLOWED to reproduce the complete pattern digitally in any way.' We store name, number, materials, sizes, picture link, DROPS's one-line description and categories, plus the link. Instructions, tension and diagrams are never stored. Photos are linked, never copied or edited. 2026-12-10: the first live run got HTTP 403 Forbidden on the first listing page, so the source is disabled (we don't retry a site that turns us away).",
       "delay_seconds": 5.0,
       "max_requests_per_run": 500,
@@ -470,6 +470,141 @@
           "name": "Wikibooks contributors",
           "url": "https://en.wikibooks.org/wiki/Shelf:Arts_and_crafts"
         }
+      }
+    },
+    {
+      "key": "ifixit-vehicles",
+      "name": "iFixit",
+      "parser": "ifixit_categories",
+      "enabled": true,
+      "homepage": "https://www.ifixit.com/Device/Car_and_Truck",
+      "license": "CC BY-NC-SA 3.0 (iFixit content licence, https://creativecommons.org/licenses/by-nc-sa/3.0/)",
+      "permission_notes": "Checked 2026-12-10. robots.txt blocks /api/* for everyone EXCEPT /api/2.0/categories*, /api/2.0/guides* and /api/2.0/wikis*, which it explicitly allows; our bot name isn't in any of its blocked groups. iFixit's licensing page says all content is CC BY-NC-SA 3.0 (credit, link to the licence, non-commercial, no implied endorsement; AI training is forbidden, which we never do). Their terms forbid putting 'unreasonable or disproportionately large strain' on the site, so we go slowly (2 s between requests) and only read the category tree once plus one request per car/motorcycle category, about 1,500 a week. Only title, iFixit's short summary, difficulty, time, author, guide type, model and an image link are stored; guide steps are never fetched. Fixitbook: repair content involves safety, so the site always sends people to the original guide.",
+      "delay_seconds": 2.0,
+      "max_requests_per_run": 1800,
+      "settings": {
+        "roots": [
+          {
+            "category": "Car and Truck",
+            "hobby": "car-repair"
+          },
+          {
+            "category": "Motorcycle",
+            "hobby": "motorcycle-repair"
+          }
+        ],
+        "locale": "en",
+        "project_type": "guide",
+        "default_hobby": "car-repair",
+        "allowed_hobbies": [
+          "car-repair",
+          "motorcycle-repair"
+        ]
+      }
+    },
+    {
+      "key": "internet-archive-repair",
+      "name": "Internet Archive",
+      "parser": "internet_archive_search",
+      "enabled": true,
+      "homepage": "https://archive.org/",
+      "license": "Public domain only: published in or before 1930, or marked public domain by the uploader (books from 1963 or earlier).",
+      "permission_notes": "Checked 2026-12-10, same rules as the craft 'internet-archive' source (robots.txt only disallows /control/ and /report/; advancedsearch.php is the public search API; public domain only; lending library skipped). For Fixitbook: old car and motorcycle repair books and shop manuals. The title or subjects must also contain a repair word (repair, troubles, maintenance, manual ...), because a test search on 2026-12-10 also returned vehicle registers, songs and catalogues.",
+      "delay_seconds": 3.0,
+      "max_requests_per_run": 20,
+      "settings": {
+        "max_year": 1930,
+        "rows": 300,
+        "max_pages_per_query": 3,
+        "project_type": "book",
+        "default_hobby": "car-repair",
+        "allowed_hobbies": [
+          "car-repair",
+          "motorcycle-repair"
+        ],
+        "queries": [
+          {
+            "hobby": "car-repair",
+            "terms": [
+              "automobiles maintenance and repair",
+              "automobile repair",
+              "automobile repairing",
+              "automobile troubles",
+              "motor car repair",
+              "automobile mechanics",
+              "automobile engineering"
+            ],
+            "require": [
+              "repair",
+              "trouble",
+              "maintenance",
+              "\\bcare\\b",
+              "upkeep",
+              "overhaul",
+              "instruction",
+              "manual",
+              "hand-?book",
+              "mechanic",
+              "adjust",
+              "\\bfaults?\\b"
+            ]
+          },
+          {
+            "hobby": "motorcycle-repair",
+            "terms": [
+              "motorcycles maintenance and repair",
+              "motorcycle repair",
+              "motorcycles",
+              "motor cycles",
+              "motorcycle"
+            ],
+            "require": [
+              "repair",
+              "trouble",
+              "maintenance",
+              "\\bcare\\b",
+              "upkeep",
+              "overhaul",
+              "instruction",
+              "manual",
+              "hand-?book",
+              "mechanic",
+              "adjust",
+              "\\bfaults?\\b"
+            ]
+          }
+        ],
+        "exclude_patterns": [
+          "\\bsheet music\\b",
+          "\\bsongs? with\\b",
+          "\\bmusic\\b",
+          "\\bscientific american\\b",
+          "\\b(trade|tool|mail[- ]order|sales) catalogs?\\b",
+          "\\bpatents?\\b",
+          "\\bparliament of india\\b",
+          "\\blok sabha\\b",
+          "\\brajya sabha\\b",
+          "\\blegislative assembly\\b",
+          "\\bgovernment documents\\b",
+          "\\bdata\\.gov\\.in\\b",
+          "\\bstandardsbis\\b",
+          "\\bpublic\\.resource\\.org\\b",
+          "\\bfan ?fiction\\b",
+          "\\bwind tunnel\\b",
+          "\\bphotographs\\b",
+          "\\bnasa\\b",
+          "\\bntrs\\b",
+          "\\bnaca\\b",
+          "\\w \\bv\\. \\w",
+          "\\bco\\. v\\.",
+          "\\bregisters?\\b",
+          "\\bcatalogue\\b",
+          "\\bauto court\\b",
+          "\\btourist\\b",
+          "\\bbibliography\\b",
+          "\\bfiction\\b",
+          "\\bchums\\b"
+        ]
       }
     }
   ]

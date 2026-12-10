@@ -61,3 +61,22 @@ class InternetArchiveTests(unittest.TestCase):
         searches = [u for u in session.calls if "advancedsearch" in u]
         self.assertEqual(len(searches), 2)
         self.assertEqual(parse_qs(urlsplit(searches[0]).query)["output"], ["json"])
+
+
+class RepairManualTests(unittest.TestCase):
+    def test_repair_queries_need_a_repair_word_and_use_the_query_hobby(self):
+        config = source_config("internet-archive-repair")
+        fetcher = PoliteFetcher("TestBot", 0, 5, http_cache={}, session=AnySearchSession(), sleep=lambda s: None)
+        source = InternetArchive(config, fetcher)
+        require = config["settings"]["queries"][0]["require"]
+        docs = [
+            {"identifier": "autotroubles1911", "title": "Automobile troubles and how to remedy them", "year": "1911",
+             "subject": ["Automobiles", "Automobiles -- Maintenance and repair"], "language": "eng"},
+            {"identifier": "ctregister1915", "title": "Connecticut motor vehicle register", "year": "1915",
+             "subject": ["Automobiles -- Connecticut -- Registers"]},
+            {"identifier": "bmwmanual2006", "title": "BMW F 650 CS Motorcycle Service Manual", "year": "2006"},
+        ]
+        items = source.parse(docs, "car-repair", 1930, require)
+        self.assertEqual([i["title"] for i in items], ["Automobile troubles and how to remedy them"])
+        self.assertEqual(items[0]["hobby"], "car-repair")
+        self.assertEqual(items[0]["license"], "Public domain")

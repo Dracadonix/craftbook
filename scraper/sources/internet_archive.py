@@ -10,11 +10,14 @@ catalog metadata as JSON. Only items that are free of copyright are kept:
   Uploaders sometimes mark recent, clearly copyrighted books as public domain,
   so the mark alone isn't trusted. (US books from 1931-1963 are public domain
   unless their copyright was renewed, which most craft booklets never were.)
-Each item must also name a craft or cooking topic in its title or subjects,
+Each item must also name a craft or cooking topic in its title or subjects
+(or, for a query with a "require" list, match one of those patterns: used by
+Fixitbook's repair-manual queries, whose hobby comes from the query),
 and a source's `exclude_patterns` drop sheet music, patents, government
 papers and the like. Lending-library items are excluded. Only metadata and the
 link are stored.
 """
+import re
 from urllib.parse import urlencode
 
 from ..classify import guess_hobby
@@ -71,7 +74,7 @@ class InternetArchive(BaseSource):
                     except (ValueError, KeyError) as exc:
                         self.error(url, f"unexpected answer: {exc}")
                         break
-                    for item in self.parse(docs, query.get("hobby"), max_year):
+                    for item in self.parse(docs, query.get("hobby"), max_year, query.get("require")):
                         items.setdefault(item["id"], item)
                     if len(docs) < rows:
                         break
@@ -79,7 +82,7 @@ class InternetArchive(BaseSource):
             pass
         return list(items.values())
 
-    def parse(self, docs, hobby, max_year):
+    def parse(self, docs, hobby, max_year, require=None):
         out = []
         for doc in docs:
             identifier, title = doc.get("identifier"), doc.get("title")
@@ -103,8 +106,16 @@ class InternetArchive(BaseSource):
                 image_url=f"https://archive.org/services/img/{identifier}",
                 license="Public domain",
             )
+            text = " ".join([item["title"]] + item["tags"])
+            if require:
+                # Repair-manual queries: the title or subjects must match one of the query's
+                # patterns (e.g. "repair", "troubles"), and the query names the hobby.
+                if hobby and any(re.search(p, text, re.IGNORECASE) for p in require):
+                    item["hobby"] = hobby
+                    out.append(item)
+                continue
             # The title or subjects must name a craft or cooking topic; that also picks the hobby.
-            topic = guess_hobby(" ".join([item["title"]] + item["tags"]), None)
+            topic = guess_hobby(text, None)
             if topic is None:
                 continue
             item["hobby"] = topic
