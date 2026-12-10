@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="css/craftbook.css">
   <script>document.documentElement.classList.add("js");</script>
   <script src="js/app.js" defer></script>
+  <script src="js/vehicle-check.js" defer></script>
 </head>
 <body class="fixitbook" data-catalog="data/fixitbook.json" data-storage-key="fixitbook.saved.v1" data-noun="repair guides" data-backup-name="fixitbook-backup">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -21,6 +22,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
           <li><a href="#discover" data-view-link="discover">Find a guide</a></li>
+          <li><a href="#vehicle" data-view-link="vehicle">Check my vehicle</a></li>
           <li><a href="#saved" data-view-link="saved">My repairs <span class="count-pill" id="saved-count"></span></a></li>
           <li><a href="#about" data-view-link="about">About</a></li>
           <li><a href="index.html">Craftbook</a></li>
@@ -89,9 +91,9 @@
 
       <aside class="elsewhere recalls" aria-labelledby="recalls-title">
         <h2 class="h4" id="recalls-title">Check for safety recalls</h2>
-        <p class="hint">Before a repair, check whether your vehicle has an open recall: the maker fixes those for free. These official sites open in a new tab.</p>
+        <p class="hint">Before a repair, check whether your vehicle has an open recall: the maker fixes those for free.</p>
         <ul class="elsewhere__links">
-          <li><a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA recall lookup</a> <span class="muted">(USA, by VIN)</span></li>
+          <li><a href="#vehicle">Check my vehicle</a> <span class="muted">(US recalls and service bulletins, from NHTSA)</span></li>
           <li><a href="https://www.gov.uk/check-vehicle-recall" target="_blank" rel="noopener">GOV.UK vehicle recalls</a> <span class="muted">(UK)</span></li>
         </ul>
       </aside>
@@ -101,6 +103,35 @@
       <div class="button-row more-row">
         <button class="button button--secondary" type="button" id="show-more" hidden>Show more</button>
       </div>
+    </section>
+
+    <!-- Check my vehicle ------------------------------------------------- -->
+    <section class="container section" id="view-vehicle" data-view="vehicle" aria-labelledby="vehicle-title" hidden>
+      <h1 id="vehicle-title">Check my vehicle</h1>
+      <p class="lead">See safety recalls for a car, truck or motorcycle, straight from NHTSA, the US government’s road safety agency. For service bulletins and other messages from the maker, follow the link to NHTSA’s page for your vehicle.</p>
+      <form class="filters" id="vehicle-form" aria-label="Choose your vehicle">
+        <div class="filters__row">
+          <div class="field">
+            <label for="v-year">Model year</label>
+            <select id="v-year" name="year"></select>
+          </div>
+          <div class="field">
+            <label for="v-make">Make</label>
+            <select id="v-make" name="make"></select>
+          </div>
+          <div class="field">
+            <label for="v-model">Model</label>
+            <select id="v-model" name="model"></select>
+          </div>
+        </div>
+        <div class="button-row">
+          <button class="button" type="submit">Show recalls</button>
+        </div>
+      </form>
+      <p class="hint">Your choice goes straight from your browser to NHTSA (api.nhtsa.gov) to get the answer. Fixitbook doesn’t see or save it. NHTSA covers vehicles sold in the USA; in the UK use <a href="https://www.gov.uk/check-vehicle-recall" target="_blank" rel="noopener">GOV.UK vehicle recalls</a>. To check a single vehicle by its VIN, use <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA’s VIN lookup</a>.</p>
+      <p class="results-status" id="vehicle-status" role="status" aria-live="polite"></p>
+      <p><a id="vehicle-nhtsa-link" class="vehicle-link" target="_blank" rel="noopener" hidden></a></p>
+      <ul class="card-list recall-list" id="vehicle-results"></ul>
     </section>
 
     <!-- My repairs ------------------------------------------------------ -->
@@ -131,6 +162,8 @@
       <p>A small program collects titles, short summaries, authors and links from a short list of sources that allow it. It respects each site’s robots.txt, goes slowly, and never copies the repair steps or photos. To do a repair, follow the link to the original guide.</p>
       <ul id="about-sources"></ul>
       <p>iFixit guides are shared under the <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank" rel="noopener">CC BY-NC-SA 3.0</a> licence; summaries are theirs, credited to each guide’s author. Fixitbook is not connected to or endorsed by iFixit. Old manuals from the Internet Archive are public domain and describe vehicles of their time.</p>
+      <h2>Recalls and service bulletins</h2>
+      <p>“Check my vehicle” asks NHTSA’s public recall service directly from your browser when you press the button. NHTSA’s recall information is US government data. Nothing about your vehicle is stored by Fixitbook.</p>
       <h2>Safety</h2>
       <p>Fixitbook only points you to guides; it can’t check them for your exact vehicle. Follow the original guide and your vehicle’s service manual, use proper stands and protective gear, and leave safety-critical work (brakes, steering, airbags, fuel) to a qualified mechanic if you are unsure.</p>
       <h2>Something wrong?</h2>
