@@ -1,0 +1,32 @@
+{
+ "_about": "Common allergens (the major nine in the US, which also cover most of the EU/UK list). A recipe is flagged when a keyword appears in its ingredient list, its 'Recipes using ...' categories or its title. 'ignore' phrases are removed first (e.g. 'coconut milk' is not dairy). Keywords are whole words, case-insensitive. This is a helper, not a guarantee: the site always tells people to check the original recipe.",
+ "allergens": [
+  {"key": "milk", "name": "Milk",
+   "keywords": ["milk", "milks", "butter", "buttermilk", "cream", "creams", "cheese", "cheeses", "yogurt", "yoghurt", "ghee", "whey", "casein", "curd", "curds", "kefir", "custard", "paneer", "ricotta", "mozzarella", "parmesan", "cheddar", "feta", "mascarpone", "brie", "gouda", "gruyere", "gruyère", "quark", "lactose", "creme fraiche", "crème fraîche", "half-and-half", "ice cream", "condensed milk", "evaporated milk", "milk powder", "dulce de leche"],
+   "ignore": ["coconut milk", "coconut cream", "almond milk", "soy milk", "soya milk", "oat milk", "rice milk", "cashew milk", "peanut butter", "cocoa butter", "shea butter", "apple butter", "almond butter", "nut butter", "cashew butter", "cream of tartar", "dairy-free", "dairy free", "vegan cheese", "vegan butter", "butter beans", "butter bean", "butternut", "bean curd", "lemon curd", "cream of wheat"]},
+  {"key": "egg", "name": "Eggs",
+   "keywords": ["egg", "eggs", "yolk", "yolks", "egg white", "egg whites", "mayonnaise", "mayo", "meringue", "aioli", "eggnog"],
+   "ignore": ["eggplant", "eggplants", "egg-free", "egg free", "egg replacer", "vegan mayonnaise"]},
+  {"key": "fish", "name": "Fish",
+   "keywords": ["fish", "salmon", "tuna", "cod", "anchovy", "anchovies", "sardine", "sardines", "trout", "haddock", "mackerel", "halibut", "tilapia", "herring", "catfish", "snapper", "pollock", "sole", "bass", "carp", "pike", "swordfish", "monkfish", "eel", "caviar", "roe", "fish sauce", "worcestershire", "bonito", "dashi"],
+   "ignore": ["fish-shaped", "sole source", "kombu dashi"]},
+  {"key": "shellfish", "name": "Shellfish",
+   "keywords": ["shellfish", "shrimp", "shrimps", "prawn", "prawns", "crab", "crabs", "lobster", "lobsters", "crayfish", "crawfish", "langoustine", "scallop", "scallops", "clam", "clams", "mussel", "mussels", "oyster", "oysters", "squid", "calamari", "octopus", "cockle", "cockles", "whelk", "oyster sauce", "shrimp paste"],
+   "ignore": ["oyster mushroom", "oyster mushrooms", "crab apple", "crab apples", "crabapple"]},
+  {"key": "tree-nuts", "name": "Tree nuts",
+   "keywords": ["nut", "nuts", "almond", "almonds", "walnut", "walnuts", "pecan", "pecans", "cashew", "cashews", "pistachio", "pistachios", "hazelnut", "hazelnuts", "filbert", "filberts", "macadamia", "brazil nut", "brazil nuts", "pine nut", "pine nuts", "pignoli", "chestnut", "chestnuts", "praline", "marzipan", "nougat", "frangipane", "gianduja", "nutella", "amaretto"],
+   "ignore": ["nutmeg", "butternut", "doughnut", "doughnuts", "coconut", "coconuts", "water chestnut", "water chestnuts", "nut-free", "nut free", "peanut", "peanuts", "tiger nut", "tiger nuts", "nutritional yeast"]},
+  {"key": "peanut", "name": "Peanuts",
+   "keywords": ["peanut", "peanuts", "groundnut", "groundnuts", "peanut butter", "monkey nuts", "satay"],
+   "ignore": ["peanut-free", "peanut free"]},
+  {"key": "wheat", "name": "Wheat / gluten",
+   "keywords": ["wheat", "flour", "bread", "breads", "breadcrumbs", "bread crumbs", "pasta", "spaghetti", "macaroni", "noodles", "noodle", "couscous", "semolina", "bulgur", "bulghur", "barley", "rye", "spelt", "farro", "seitan", "soy sauce", "shoyu", "cracker", "crackers", "biscuit", "biscuits", "pastry", "phyllo", "filo", "pie crust", "tortilla", "tortillas", "pita", "pitta", "baguette", "croutons", "malt", "beer", "matzo", "matzah", "panko", "udon", "ramen", "gnocchi", "graham", "vital wheat gluten", "gluten", "sponge cake", "cake flour", "self-raising", "self-rising", "dumpling wrappers", "wonton"],
+   "ignore": ["rice flour", "corn flour", "cornflour", "almond flour", "coconut flour", "chickpea flour", "gram flour", "potato flour", "tapioca flour", "buckwheat flour", "oat flour", "sorghum flour", "teff flour", "cassava flour", "masa harina", "rice noodles", "rice noodle", "glass noodles", "cellophane noodles", "rice vermicelli", "corn tortilla", "corn tortillas", "gluten-free", "gluten free", "tamari", "buckwheat", "root beer", "ginger beer", "rice paper"]},
+  {"key": "soy", "name": "Soy",
+   "keywords": ["soy", "soya", "soybean", "soybeans", "soy beans", "tofu", "edamame", "miso", "tempeh", "soy sauce", "tamari", "shoyu", "soy milk", "bean curd", "natto", "yuba"],
+   "ignore": ["soy-free", "soy free"]},
+  {"key": "sesame", "name": "Sesame",
+   "keywords": ["sesame", "tahini", "tahina", "gomasio", "halva", "halvah", "za'atar", "zaatar", "benne"],
+   "ignore": ["sesame-free", "sesame free"]}
+ ]
+}

@@ -70,6 +70,14 @@
           <input id="f-materials" name="materials" type="checkbox">
           <label for="f-materials">Only show entries with a materials or ingredients list</label>
         </div>
+        <details class="allergen-filter" id="allergen-filter" hidden>
+          <summary>Allergens</summary>
+          <fieldset>
+          <legend>Leave out recipes with</legend>
+          <div class="check-grid" id="allergen-options"></div>
+          <p class="hint">Only shows recipes whose ingredient list could be checked. Allergens are found by matching ingredient names, so always check the original recipe and labels.</p>
+          </fieldset>
+        </details>
         <button class="button button--quiet" type="reset">Clear filters</button>
       </form>
 
@@ -124,6 +132,8 @@
       <p class="card__kicker"></p>
       <h2 class="card__title h3"><a class="card__link" rel="noopener" target="_blank"></a></h2>
       <p class="card__meta"></p>
+      <p class="card__label card__cuisine"></p>
+      <p class="card__label card__allergens"></p>
       <p class="card__desc"></p>
       <ul class="tag-list"></ul>
       <details class="card__details">

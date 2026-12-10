@@ -96,6 +96,7 @@
     }).map(function (k) { return [k, catalog.sources[k].name]; }));
     updateHobbyOptions();
     setupCuisineOptions();
+    setupAllergenOptions();
 
     var form = $("#filters");
     var timer;
@@ -153,6 +154,26 @@
     select.closest(".field").hidden = !Object.keys(regionCounts).length;
   }
 
+  /* Allergens: tick the ones to avoid. */
+  var allergenNames = {};
+  function setupAllergenOptions() {
+    var list = catalog.allergens || [];
+    var box = $("#allergen-options");
+    list.forEach(function (a) {
+      allergenNames[a.key] = a.name;
+      var wrap = el("div", null, "field field--check");
+      var input = document.createElement("input");
+      input.type = "checkbox"; input.id = "allergen-" + a.key; input.name = "allergen"; input.value = a.key;
+      var label = el("label", a.name); label.htmlFor = input.id;
+      wrap.appendChild(input); wrap.appendChild(label); box.appendChild(wrap);
+    });
+    $("#allergen-filter").hidden = !list.length;
+  }
+
+  function avoidedAllergens() {
+    return Array.prototype.map.call(document.querySelectorAll("#allergen-options input:checked"), function (b) { return b.value; });
+  }
+
   function searchText(item) {
     if (!item._text) {
       item._text = [item.title, item.description, (item.creator || {}).name, hobbyNames[item.hobby],
@@ -169,6 +190,7 @@
     var cat = $("#f-category").value, hobby = $("#f-hobby").value, source = $("#f-source").value;
     var cuisine = $("#f-cuisine").value;
     var needMaterials = $("#f-materials").checked;
+    var avoid = avoidedAllergens();
     var sort = $("#f-sort").value;
     var results = catalog.items.filter(function (i) {
       if (cat && i.category !== cat) return false;
@@ -179,6 +201,10 @@
         if (cuisine.indexOf("r:") === 0 ? i.cuisine.region !== cuisine.slice(2) : i.cuisine.name !== cuisine.slice(2)) return false;
       }
       if (needMaterials && !(i.materials && i.materials.length)) return false;
+      if (avoid.length) {
+        if (!i.allergens || !i.allergens.checked) return false;
+        if (avoid.some(function (k) { return i.allergens.found.indexOf(k) !== -1; })) return false;
+      }
       if (!words.length) return true;
       var text = searchText(i);
       return words.every(function (w) { return text.indexOf(w) !== -1; });
@@ -202,8 +228,7 @@
   function buildCard(item) {
     var node = $("#card-template").content.firstElementChild.cloneNode(true);
     var category = categoryNames[item.category] || "";
-    $(".card__kicker", node).textContent = [hobbyNames[item.hobby], item.cuisine ? item.cuisine.name : category]
-      .filter(Boolean).join(" · ");
+    $(".card__kicker", node).textContent = [hobbyNames[item.hobby], category].filter(Boolean).join(" · ");
     var link = $(".card__link", node);
     link.textContent = item.title;
     var url = safeUrl(item.url);
@@ -212,6 +237,21 @@
     var creator = (item.creator || {}).name;
     var sourceName = (catalog.sources[item.source] || {}).name || item.source;
     $(".card__meta", node).textContent = (creator ? "By " + creator + " · " : "") + "from " + sourceName;
+    var cuisineLine = $(".card__cuisine", node);
+    if (item.cuisine) {
+      cuisineLine.appendChild(el("strong", "From: "));
+      cuisineLine.appendChild(document.createTextNode(
+        item.cuisine.name.indexOf("Other ") === 0 ? item.cuisine.region : item.cuisine.name + " (" + item.cuisine.region + ")"));
+    } else cuisineLine.remove();
+    var allergenLine = $(".card__allergens", node);
+    var al = item.allergens;
+    if (al && al.found.length) {
+      allergenLine.appendChild(el("strong", "Contains: "));
+      allergenLine.appendChild(document.createTextNode(al.found.map(function (k) { return allergenNames[k] || k; }).join(", ")));
+      allergenLine.classList.add("card__allergens--found");
+    } else if (al && al.checked) {
+      allergenLine.textContent = "No common allergens found in the ingredient list";
+    } else allergenLine.remove();
     var desc = $(".card__desc", node);
     if (item.description) desc.textContent = item.description; else desc.remove();
 

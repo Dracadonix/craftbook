@@ -5,6 +5,7 @@ The website only ever reads these generated files; it never contacts any other s
 """
 from pathlib import Path
 
+from .allergens import AllergenMatcher, load_allergens
 from .classify import is_excluded
 from .cuisine import CuisineMatcher, load_cuisines
 from .store import DataStore, read_json, write_json
@@ -14,7 +15,7 @@ SITE_DATA_DIR = Path(__file__).resolve().parent.parent / "docs" / "data"
 # Fields the website needs. Everything else stays in data/ for later use.
 SITE_FIELDS = ["id", "title", "description", "url", "source", "creator", "category", "hobby",
                "project_type", "difficulty", "estimated_time", "servings", "materials", "tools",
-               "techniques", "tags", "image_url", "first_seen", "cuisine"]
+               "techniques", "tags", "image_url", "first_seen", "cuisine", "allergens"]
 FOOD_CATEGORY = "cooking-and-baking"
 
 
@@ -32,13 +33,18 @@ def build_site_data(store=None, out_dir=SITE_DATA_DIR):
     categories = read_json(store.dir / "categories.json", {"categories": []})["categories"]
     regions = load_cuisines(store.dir)
     matcher = CuisineMatcher(regions)
+    allergens = load_allergens(store.dir)
+    allergen_matcher = AllergenMatcher(allergens)
     for item in items:
-        item["cuisine"] = matcher.match(item) if item.get("category") == FOOD_CATEGORY else None
+        food = item.get("category") == FOOD_CATEGORY
+        item["cuisine"] = matcher.match(item) if food else None
+        item["allergens"] = allergen_matcher.match(item) if food and allergens else None
     out_dir = Path(out_dir)
     write_json(out_dir / "catalog.json", {
         "count": len(items),
         "sources": sources,
         "categories": categories,
+        "allergens": [{"key": a["key"], "name": a["name"]} for a in allergens],
         "cuisines": [{"name": r["name"], "cuisines": [c["name"] for c in r["cuisines"]]} for r in regions],
         "items": [{k: item.get(k) for k in SITE_FIELDS} for item in items],
     })

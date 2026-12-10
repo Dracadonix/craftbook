@@ -35,6 +35,8 @@ class WikibooksTests(unittest.TestCase):
 
     def test_full_source_run(self):
         session = FakeSession({
+            WB + "/wiki/Category:Recipes_by_origin": FakeResponse(200, fixture("wikibooks_category_origin.html")),
+            WB + "/wiki/Category:Indian_recipes": FakeResponse(200, fixture("wikibooks_category_indian.html")),
             WB + "/wiki/Category:Recipes": FakeResponse(200, fixture("wikibooks_category.html")),
             WB + "/wiki/Category:Recipes?pagefrom=Zucchini": FakeResponse(200, fixture("wikibooks_category_page2.html")),
             WB + "/wiki/Category:Bread_recipes": FakeResponse(200, fixture("wikibooks_category_bread.html")),
@@ -44,6 +46,7 @@ class WikibooksTests(unittest.TestCase):
         items = {i["title"]: i for i in source.collect()}
         self.assertEqual(set(items), {"Apple Pie", "Aloo Gobi", "Zucchini Fritters", "Soda Bread"})
         self.assertIn("Bread recipes", items["Soda Bread"]["tags"])
+        self.assertIn("Indian recipes", items["Aloo Gobi"]["tags"])  # from Category:Recipes_by_origin
         self.assertEqual(items["Apple Pie"]["servings"], "8")
         self.assertEqual(items["Apple Pie"]["creator"]["name"], "Wikibooks contributors")
         # three pages had no saved copy (404 in the fake site) and are logged, not fatal
