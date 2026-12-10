@@ -1,0 +1,48 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Craftbook{% endblock %}</title>
+  <meta name="description" content="{% block meta_description %}Discover, learn, organize and track your creative hobbies.{% endblock %}">
+  <link rel="stylesheet" href="{% static 'css/craftbook.css' %}">
+  <script src="{% static 'js/craftbook.js' %}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="{% url 'core:home' %}">Craftbook</a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="{% url 'core:home' %}"{% if request.resolver_match.url_name == 'home' %} aria-current="page"{% endif %}>Home</a></li>
+          <li><a href="{% url 'core:home' %}#hobbies">Hobbies</a></li>
+          {% if user.is_staff %}<li><a href="{% url 'admin:index' %}">Admin</a></li>{% endif %}
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" tabindex="-1">
+    {% if messages %}
+      <div class="container">
+        {% for message in messages %}
+          <p class="notice notice--{{ message.tags|default:'info' }}" role="status">{{ message }}</p>
+        {% endfor %}
+      </div>
+    {% endif %}
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Craftbook links to original creators and their work. Instructions, patterns and recipes stay with the people who made them.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block title %}Style guide · Craftbook{% endblock %}
+
+{% block content %}
+<div class="container section">
+  <h1>Style guide</h1>
+  <p class="lead">Every building block of Craftbook's look in one place. Only visible while developing locally.</p>
+
+  <h2>Type</h2>
+  <h1>Heading one</h1>
+  <h2>Heading two</h2>
+  <h3>Heading three</h3>
+  <p>Body text sits at a comfortable size and line length. <a href="#">Links look like this.</a> <span class="muted">Muted text is for secondary details.</span></p>
+
+  <h2>Colors</h2>
+  <ul class="swatches">
+    <li><span class="swatch" style="background: var(--color-paper)"></span>Paper</li>
+    <li><span class="swatch" style="background: var(--color-surface)"></span>Surface</li>
+    <li><span class="swatch" style="background: var(--color-ink)"></span>Ink</li>
+    <li><span class="swatch" style="background: var(--color-accent)"></span>Accent</li>
+    <li><span class="swatch" style="background: var(--color-clay)"></span>Clay</li>
+  </ul>
+
+  <h2>Buttons</h2>
+  <p class="button-row">
+    <button class="button" type="button">Primary</button>
+    <button class="button button--secondary" type="button">Secondary</button>
+    <button class="button button--quiet" type="button">Quiet</button>
+  </p>
+
+  <h2>Guidance level badges</h2>
+  <p class="button-row">
+    <span class="badge badge--young_punk">Young Punk</span>
+    <span class="badge badge--spry_tree">Spry Tree</span>
+    <span class="badge badge--pro_grandma">Professional Grandma</span>
+  </p>
+
+  <h2>Notices</h2>
+  <p class="notice notice--info">Information for the reader.</p>
+  <p class="notice notice--success">Saved. Nice work.</p>
+  <p class="notice notice--warning">Check your materials before you start.</p>
+  <p class="notice notice--error">Something needs fixing below.</p>
+
+  <h2>Card</h2>
+  <div class="card-grid">
+    <article class="card">
+      <h3 class="card__title">Example project</h3>
+      <p class="card__meta">Crochet · Beginner · About 3 hours</p>
+      <p>Cards hold projects, collections and hobbies. They stack on phones and form a grid on wider screens.</p>
+      <ul class="tag-list"><li class="tag">Amigurumi</li><li class="tag">Worsted yarn</li></ul>
+    </article>
+  </div>
+
+  <h2>Form</h2>
+  <form class="form" onsubmit="return false">
+    <div class="field">
+      <label for="sg-name">Project name</label>
+      <input id="sg-name" type="text" placeholder="Granny square blanket">
+      <p class="field__help">Give it a name you'll recognize later.</p>
+    </div>
+    <div class="field field--error">
+      <label for="sg-hours">Estimated hours</label>
+      <input id="sg-hours" type="number" aria-describedby="sg-hours-error" aria-invalid="true" value="-2">
+      <p class="field__error" id="sg-hours-error">Enter a number of hours above zero.</p>
+    </div>
+    <div class="field">
+      <label for="sg-level">Guidance level</label>
+      <select id="sg-level"><option>Young Punk</option><option>Spry Tree</option><option>Professional Grandma</option></select>
+    </div>
+    <div class="field field--check">
+      <input id="sg-public" type="checkbox"><label for="sg-public">Share this collection publicly</label>
+    </div>
+    <button class="button" type="submit">Save</button>
+  </form>
+</div>
+{% endblock %}
