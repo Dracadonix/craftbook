@@ -2,7 +2,6 @@ import json
 import unittest
 
 from scraper.fetch import PoliteFetcher
-from scraper.sources.adafruit import AdafruitGuides
 from scraper.sources.jsonld_sitemap import JsonLdSitemap
 from scraper.sources.mediawiki import MediaWikiCategory, parse_category_page, parse_detail_page
 from tests.helpers import FakeResponse, FakeSession, fixture, source_config
@@ -59,22 +58,6 @@ class WikibooksTests(unittest.TestCase):
         items = source.collect()
         self.assertEqual([i["title"] for i in items], ["Zucchini Fritters"])
         self.assertIn("429", source.stopped)
-
-
-class AdafruitTests(unittest.TestCase):
-    def test_guides(self):
-        config = source_config("adafruit-learn")
-        url = f"{config['settings']['api_url']}?count={config['settings']['count']}"
-        session = FakeSession({url: FakeResponse(200, fixture("adafruit_guides.json"))})
-        source = AdafruitGuides(config, fetcher_for(session))
-        items = source.collect()
-        self.assertEqual([i["title"] for i in items], ["TTL Serial Camera", "NeoPixel Cake Topper"])
-        camera, topper = items
-        self.assertEqual(camera["creator"], {"name": "lady ada", "url": "https://learn.adafruit.com/u/adafruit2"})
-        self.assertTrue(camera["description"].startswith("Snap, Snap! A tiny camera"))
-        self.assertEqual(topper["url"], "https://learn.adafruit.com/neopixel-cake-topper")
-        self.assertEqual(topper["tags"], ["CircuitPython", "NeoPixel"])
-        self.assertEqual(len(source.errors), 1)  # the guide with no title
 
 
 class JsonLdSitemapTests(unittest.TestCase):

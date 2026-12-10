@@ -1,6 +1,6 @@
 # Craftbook
 
-A free, ad-free website for finding creative projects (recipes, electronics builds, crafts) and keeping track of the ones you want to make. No accounts: whatever you save stays in your own browser.
+A free, ad-free website for finding fiber arts and cooking projects (recipes, knitting, crochet, sewing and more) and keeping track of the ones you want to make. No accounts: whatever you save stays in your own browser.
 
 Everything runs on GitHub, for free:
 
@@ -11,10 +11,13 @@ Everything runs on GitHub, for free:
 
 ## Where the projects come from
 
+Craftbook covers two areas: **fiber arts** (crochet, knitting, embroidery, cross-stitch, sewing, weaving, lacemaking) and **cooking and baking**.
+
+
 | Source | What we keep | Why it's allowed |
 |---|---|---|
 | [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents) | Recipe title, first paragraph, servings, time, difficulty, ingredient and equipment lists, categories, link | Openly licensed (CC BY-SA) with credit; only public `/wiki/` pages are read |
-| [Adafruit Learning System](https://learn.adafruit.com/) | Guide title, short summary, author, link, image link | robots.txt allows all; Adafruit publishes a public JSON list of guides |
+| [Project Gutenberg](https://www.gutenberg.org/) | Public-domain books on knitting, crochet, lace, needlework, sewing, weaving and cooking: title, author, subjects, link | Gutenberg publishes its catalog for download and says the catalog data is public domain; only that one weekly file is downloaded |
 
 Method steps, full patterns, PDFs and image files are never copied. Each entry links to the original. The full source settings and the notes on why each is allowed are in `data/sources.json`.
 
@@ -57,7 +60,7 @@ GitHub does this every Monday, but you can also run it on your own computer:
 
 ```
 python -m scraper run                 # every enabled source
-python -m scraper run --source adafruit-learn
+python -m scraper run --source gutenberg-crafts-cooking
 python -m scraper status              # counts and the last run's errors
 ```
 

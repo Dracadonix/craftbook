@@ -18,10 +18,11 @@ SITE_FIELDS = ["id", "title", "description", "url", "source", "creator", "catego
 def build_site_data(store=None, out_dir=SITE_DATA_DIR):
     store = store or DataStore()
     rejected = store.rejected_ids()
-    items = [i for i in store.all_items() if i["id"] not in rejected]
-    items.sort(key=lambda i: (i.get("first_seen") or "", i["title"].lower()), reverse=True)
     sources = {s["key"]: {"name": s["name"], "homepage": s.get("homepage"), "license": s.get("license")}
                for s in store.sources_config()["sources"]}
+    # Entries from a source that was removed from data/sources.json are kept in data/ but not shown.
+    items = [i for i in store.all_items() if i["id"] not in rejected and i["source"] in sources]
+    items.sort(key=lambda i: (i.get("first_seen") or "", i["title"].lower()), reverse=True)
     categories = read_json(store.dir / "categories.json", {"categories": []})["categories"]
     out_dir = Path(out_dir)
     write_json(out_dir / "catalog.json", {
