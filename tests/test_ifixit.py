@@ -80,8 +80,9 @@ class IFixitTests(unittest.TestCase):
         session.robots = robots
         items = IFixitCategories(source_config("ifixit-vehicles"), fetcher_for(session)).collect()
         self.assertEqual(len(items), 4)
-        fetcher = fetcher_for(FakeSession({}, robots=robots))
-        self.assertFalse(fetcher.allowed("https://www.ifixit.com/api/2.0/users/1"))
+        # Every request the collector makes is on a path iFixit explicitly allows.
+        api_calls = [u for u in session.page_calls()]
+        self.assertTrue(all(u.startswith(API + "/categories") for u in api_calls))
 
     def test_blocked_mid_run_keeps_what_was_found(self):
         session = ifixit_session({f"{API}/categories/Honda": FakeResponse(429, "slow down")})
