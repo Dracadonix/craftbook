@@ -1,7 +1,9 @@
 /*
   Craftbook front end. Plain JavaScript, no libraries.
 
-  - Loads data/catalog.json (made by `python -m scraper build`).
+  - Loads data/catalog.json (made by `python -m scraper build`). The Fixitbook
+    page (fixitbook.html) uses the same script with its own data file and its
+    own saved list, set by data-catalog and data-storage-key on <body>.
   - Search and filters run in the browser.
   - Saved projects, statuses, notes and checklists live in localStorage
     (this browser only). Nothing is sent anywhere.
@@ -10,7 +12,10 @@
 (function () {
   "use strict";
 
-  var STORAGE_KEY = "craftbook.saved.v1";
+  var PAGE = document.body.dataset;
+  var STORAGE_KEY = PAGE.storageKey || "craftbook.saved.v1";
+  var CATALOG_URL = PAGE.catalog || "data/catalog.json";
+  var NOUN = PAGE.noun || "projects";
   var PAGE_SIZE = 30;
   var STATUSES = [
     ["saved", "Saved for later"], ["planning", "Planning"], ["ready", "Ready to start"],
@@ -332,8 +337,9 @@
     list.appendChild(frag);
     var total = catalog.items.length;
     $("#results-status").textContent = lastResults.length === total
-      ? total.toLocaleString() + " projects"
-      : lastResults.length.toLocaleString() + " of " + total.toLocaleString() + " projects match";
+      ? total.toLocaleString() + " " + NOUN
+      : lastResults.length.toLocaleString() + " of " + total.toLocaleString() + " " + NOUN + " match";
+    if (!total) $("#results-status").textContent = "Nothing here yet. The first " + NOUN + " arrive with the next data update.";
     if (!lastResults.length && $("#f-type").value === "guide" && !catalog.items.some(function (i) { return i.project_type === "guide"; })) {
       $("#results-status").textContent = "No guides yet. The first ones arrive with the next data update.";
     }
@@ -345,6 +351,7 @@
      These are just links to each site's own search page; nothing is fetched. */
   var YARN_HOBBIES = { knitting: true, crochet: true };
   function updateElsewhere() {
+    if (!$("#elsewhere")) return;  // only the Craftbook page has these links
     var cat = $("#f-category").value, hobby = $("#f-hobby").value;
     var q = $("#q").value.trim();
     var show = YARN_HOBBIES[hobby] || (!hobby && cat === "fiber-arts") ||
@@ -445,7 +452,7 @@
       var blob = new Blob([JSON.stringify({ craftbook: 1, saved: saved }, null, 1)], { type: "application/json" });
       var a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
-      a.download = "craftbook-backup-" + new Date().toISOString().slice(0, 10) + ".json";
+      a.download = (PAGE.backupName || "craftbook-backup") + "-" + new Date().toISOString().slice(0, 10) + ".json";
       document.body.appendChild(a); a.click(); a.remove();
       $("#backup-status").textContent = "Backup downloaded.";
     });
@@ -496,7 +503,7 @@
     setupSaved();
     persist();
     showView();
-    fetch("data/catalog.json", { cache: "no-cache" })
+    fetch(CATALOG_URL, { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (data) {
         catalog = data;
@@ -512,7 +519,7 @@
       .catch(function () {
         $("#results-status").textContent = location.protocol === "file:"
           ? "Open this page through a local web server to load the projects (see the README)."
-          : "Sorry, the project list didn’t load. Try refreshing the page.";
+          : "Sorry, the list of " + NOUN + " didn’t load. Try refreshing the page.";
         $("#results-status").className = "notice notice--error";
       });
   }

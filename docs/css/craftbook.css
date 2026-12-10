@@ -350,3 +350,9 @@ a:hover { color: var(--color-accent-hover); }
 .elsewhere__links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); }
 .elsewhere__links a { font-weight: 600; display: inline-block; padding: var(--space-1) 0; }
 .suggest-line { font-size: 0.9375rem; margin: var(--space-3) 0 0; }
+
+/* Fixitbook (car and motorcycle repair): same design, a steel-blue accent and safety notes. */
+.fixitbook { --color-accent: #2b4f74; --color-accent-hover: #1f3b58; --color-accent-soft: #e6eef7; }
+.safety-note h2 { margin: 0 0 var(--space-1); color: inherit; }
+.safety-note p { margin: 0; }
+.card__safety { font-size: 0.9rem; color: var(--color-ink-soft); margin: var(--space-2) 0 0; }
