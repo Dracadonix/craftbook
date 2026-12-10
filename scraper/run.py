@@ -3,7 +3,7 @@ Runs enabled sources one after another and saves what they find.
 """
 import time
 
-from .classify import classify, load_categories
+from .classify import classify, is_excluded, load_categories
 from .fetch import PoliteFetcher
 from .sources import REGISTRY
 from .store import DataStore, find_duplicates, merge, now_iso
@@ -53,6 +53,11 @@ def run_sources(store=None, only=None, session=None, sleep=time.sleep, log=print
         default_hobby = source.get("settings", {}).get("default_hobby")
         for item in found:
             classify(item, default_hobby, allowed, hobby_to_category)
+        # Kinds of project this source should never add (see "exclude_patterns" in data/sources.json).
+        exclude = source.get("settings", {}).get("exclude_patterns")
+        kept = [item for item in found if not is_excluded(item, exclude)]
+        record["excluded"] = len(found) - len(kept)
+        found = kept
 
         merged, counts = merge(existing, found, rejected, now_iso())
         store.save_items(source, merged)

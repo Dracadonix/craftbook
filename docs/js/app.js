@@ -95,6 +95,7 @@
       return catalog.items.some(function (i) { return i.source === k; });
     }).map(function (k) { return [k, catalog.sources[k].name]; }));
     updateHobbyOptions();
+    setupCuisineOptions();
 
     var form = $("#filters");
     var timer;
@@ -130,10 +131,33 @@
     fillSelect($("#f-hobby"), options);
   }
 
+  /* Cuisine: one list grouped by region, e.g. "Asian" > "Japanese". */
+  function setupCuisineOptions() {
+    var select = $("#f-cuisine");
+    var regionCounts = {}, cuisineCounts = {};
+    catalog.items.forEach(function (i) {
+      if (!i.cuisine) return;
+      regionCounts[i.cuisine.region] = (regionCounts[i.cuisine.region] || 0) + 1;
+      cuisineCounts[i.cuisine.name] = (cuisineCounts[i.cuisine.name] || 0) + 1;
+    });
+    (catalog.cuisines || []).forEach(function (region) {
+      if (!regionCounts[region.name]) return;
+      var group = document.createElement("optgroup");
+      group.label = region.name;
+      group.appendChild(new Option("All " + region.name + " (" + regionCounts[region.name] + ")", "r:" + region.name));
+      region.cuisines.forEach(function (name) {
+        if (cuisineCounts[name]) group.appendChild(new Option(name + " (" + cuisineCounts[name] + ")", "c:" + name));
+      });
+      select.appendChild(group);
+    });
+    select.closest(".field").hidden = !Object.keys(regionCounts).length;
+  }
+
   function searchText(item) {
     if (!item._text) {
       item._text = [item.title, item.description, (item.creator || {}).name, hobbyNames[item.hobby],
-        (item.tags || []).join(" "), (item.materials || []).join(" "), (item.tools || []).join(" ")]
+        (item.tags || []).join(" "), (item.materials || []).join(" "), (item.tools || []).join(" "),
+        item.cuisine ? item.cuisine.name + " " + item.cuisine.region : ""]
         .join(" ").toLowerCase();
     }
     return item._text;
@@ -143,12 +167,17 @@
     var q = $("#q").value.trim().toLowerCase();
     var words = q ? q.split(/\s+/) : [];
     var cat = $("#f-category").value, hobby = $("#f-hobby").value, source = $("#f-source").value;
+    var cuisine = $("#f-cuisine").value;
     var needMaterials = $("#f-materials").checked;
     var sort = $("#f-sort").value;
     var results = catalog.items.filter(function (i) {
       if (cat && i.category !== cat) return false;
       if (hobby && i.hobby !== hobby) return false;
       if (source && i.source !== source) return false;
+      if (cuisine) {
+        if (!i.cuisine) return false;
+        if (cuisine.indexOf("r:") === 0 ? i.cuisine.region !== cuisine.slice(2) : i.cuisine.name !== cuisine.slice(2)) return false;
+      }
       if (needMaterials && !(i.materials && i.materials.length)) return false;
       if (!words.length) return true;
       var text = searchText(i);
@@ -173,7 +202,8 @@
   function buildCard(item) {
     var node = $("#card-template").content.firstElementChild.cloneNode(true);
     var category = categoryNames[item.category] || "";
-    $(".card__kicker", node).textContent = [hobbyNames[item.hobby], category].filter(Boolean).join(" · ");
+    $(".card__kicker", node).textContent = [hobbyNames[item.hobby], item.cuisine ? item.cuisine.name : category]
+      .filter(Boolean).join(" · ");
     var link = $(".card__link", node);
     link.textContent = item.title;
     var url = safeUrl(item.url);

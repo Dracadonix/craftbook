@@ -1,0 +1,853 @@
+{
+ "_about": "Cuisines for cooking and baking entries, grouped by region. An entry gets the first cuisine whose keyword appears in its categories (checked first) or title. Keywords are matched as whole words, case-insensitive. Edit freely: the site picks up changes on the next build.",
+ "regions": [
+  {
+   "name": "Asian",
+   "cuisines": [
+    {
+     "name": "Chinese",
+     "keywords": [
+      "chinese",
+      "china",
+      "cantonese",
+      "sichuan",
+      "szechuan",
+      "hunan",
+      "shanghai"
+     ]
+    },
+    {
+     "name": "Japanese",
+     "keywords": [
+      "japanese",
+      "japan"
+     ]
+    },
+    {
+     "name": "Korean",
+     "keywords": [
+      "korean",
+      "korea"
+     ]
+    },
+    {
+     "name": "Thai",
+     "keywords": [
+      "thai",
+      "thailand"
+     ]
+    },
+    {
+     "name": "Vietnamese",
+     "keywords": [
+      "vietnamese",
+      "vietnam"
+     ]
+    },
+    {
+     "name": "Indian",
+     "keywords": [
+      "indian",
+      "india",
+      "punjabi",
+      "bengali",
+      "gujarati",
+      "kerala",
+      "goan",
+      "tamil"
+     ]
+    },
+    {
+     "name": "Pakistani",
+     "keywords": [
+      "pakistani",
+      "pakistan"
+     ]
+    },
+    {
+     "name": "Bangladeshi",
+     "keywords": [
+      "bangladeshi",
+      "bangladesh"
+     ]
+    },
+    {
+     "name": "Sri Lankan",
+     "keywords": [
+      "sri lankan",
+      "sri lanka"
+     ]
+    },
+    {
+     "name": "Nepalese",
+     "keywords": [
+      "nepalese",
+      "nepali",
+      "nepal"
+     ]
+    },
+    {
+     "name": "Filipino",
+     "keywords": [
+      "filipino",
+      "philippine",
+      "philippines"
+     ]
+    },
+    {
+     "name": "Indonesian",
+     "keywords": [
+      "indonesian",
+      "indonesia",
+      "javanese",
+      "balinese"
+     ]
+    },
+    {
+     "name": "Malaysian",
+     "keywords": [
+      "malaysian",
+      "malaysia",
+      "malay"
+     ]
+    },
+    {
+     "name": "Singaporean",
+     "keywords": [
+      "singaporean",
+      "singapore"
+     ]
+    },
+    {
+     "name": "Burmese",
+     "keywords": [
+      "burmese",
+      "myanmar",
+      "burma"
+     ]
+    },
+    {
+     "name": "Cambodian",
+     "keywords": [
+      "cambodian",
+      "cambodia",
+      "khmer"
+     ]
+    },
+    {
+     "name": "Laotian",
+     "keywords": [
+      "laotian",
+      "lao",
+      "laos"
+     ]
+    },
+    {
+     "name": "Taiwanese",
+     "keywords": [
+      "taiwanese",
+      "taiwan"
+     ]
+    },
+    {
+     "name": "Mongolian",
+     "keywords": [
+      "mongolian",
+      "mongolia"
+     ]
+    },
+    {
+     "name": "Tibetan",
+     "keywords": [
+      "tibetan",
+      "tibet"
+     ]
+    },
+    {
+     "name": "Central Asian",
+     "keywords": [
+      "uzbek",
+      "uzbekistan",
+      "kazakh",
+      "kazakhstan",
+      "kyrgyz",
+      "tajik",
+      "turkmen"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mediterranean",
+   "cuisines": [
+    {
+     "name": "Italian",
+     "keywords": [
+      "italian",
+      "italy",
+      "sicilian",
+      "tuscan",
+      "neapolitan"
+     ]
+    },
+    {
+     "name": "Greek",
+     "keywords": [
+      "greek",
+      "greece"
+     ]
+    },
+    {
+     "name": "Spanish",
+     "keywords": [
+      "spanish",
+      "spain",
+      "catalan",
+      "basque",
+      "andalusian"
+     ]
+    },
+    {
+     "name": "Turkish",
+     "keywords": [
+      "turkish",
+      "ottoman"
+     ]
+    },
+    {
+     "name": "Lebanese",
+     "keywords": [
+      "lebanese",
+      "lebanon"
+     ]
+    },
+    {
+     "name": "Israeli",
+     "keywords": [
+      "israeli",
+      "israel"
+     ]
+    },
+    {
+     "name": "Cypriot",
+     "keywords": [
+      "cypriot",
+      "cyprus"
+     ]
+    },
+    {
+     "name": "Maltese",
+     "keywords": [
+      "maltese",
+      "malta"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Middle Eastern",
+   "cuisines": [
+    {
+     "name": "Persian",
+     "keywords": [
+      "persian",
+      "iranian",
+      "iran"
+     ]
+    },
+    {
+     "name": "Syrian",
+     "keywords": [
+      "syrian",
+      "syria"
+     ]
+    },
+    {
+     "name": "Iraqi",
+     "keywords": [
+      "iraqi",
+      "iraq"
+     ]
+    },
+    {
+     "name": "Palestinian",
+     "keywords": [
+      "palestinian",
+      "palestine"
+     ]
+    },
+    {
+     "name": "Jordanian",
+     "keywords": [
+      "jordanian"
+     ]
+    },
+    {
+     "name": "Egyptian",
+     "keywords": [
+      "egyptian",
+      "egypt"
+     ]
+    },
+    {
+     "name": "Arabian Peninsula",
+     "keywords": [
+      "saudi",
+      "yemeni",
+      "yemen",
+      "emirati",
+      "omani",
+      "kuwaiti",
+      "qatari",
+      "bahraini"
+     ]
+    },
+    {
+     "name": "Afghan",
+     "keywords": [
+      "afghan",
+      "afghanistan"
+     ]
+    },
+    {
+     "name": "Other Middle Eastern",
+     "keywords": [
+      "middle eastern",
+      "arab",
+      "arabic"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "European",
+   "cuisines": [
+    {
+     "name": "French",
+     "keywords": [
+      "french",
+      "france",
+      "provencal",
+      "provençal",
+      "breton",
+      "alsatian"
+     ]
+    },
+    {
+     "name": "German",
+     "keywords": [
+      "german",
+      "germany",
+      "bavarian"
+     ]
+    },
+    {
+     "name": "British",
+     "keywords": [
+      "british",
+      "english",
+      "england",
+      "britain",
+      "welsh",
+      "wales",
+      "cornish"
+     ]
+    },
+    {
+     "name": "Scottish",
+     "keywords": [
+      "scottish",
+      "scotland"
+     ]
+    },
+    {
+     "name": "Irish",
+     "keywords": [
+      "irish",
+      "ireland"
+     ]
+    },
+    {
+     "name": "Portuguese",
+     "keywords": [
+      "portuguese",
+      "portugal"
+     ]
+    },
+    {
+     "name": "Dutch",
+     "keywords": [
+      "dutch",
+      "netherlands",
+      "holland"
+     ]
+    },
+    {
+     "name": "Belgian",
+     "keywords": [
+      "belgian",
+      "belgium"
+     ]
+    },
+    {
+     "name": "Swiss",
+     "keywords": [
+      "swiss",
+      "switzerland"
+     ]
+    },
+    {
+     "name": "Austrian",
+     "keywords": [
+      "austrian",
+      "austria",
+      "viennese"
+     ]
+    },
+    {
+     "name": "Scandinavian",
+     "keywords": [
+      "scandinavian",
+      "swedish",
+      "sweden",
+      "norwegian",
+      "norway",
+      "danish",
+      "denmark",
+      "finnish",
+      "finland",
+      "icelandic",
+      "iceland",
+      "nordic"
+     ]
+    },
+    {
+     "name": "Polish",
+     "keywords": [
+      "polish",
+      "poland"
+     ]
+    },
+    {
+     "name": "Russian",
+     "keywords": [
+      "russian",
+      "russia"
+     ]
+    },
+    {
+     "name": "Ukrainian",
+     "keywords": [
+      "ukrainian",
+      "ukraine"
+     ]
+    },
+    {
+     "name": "Hungarian",
+     "keywords": [
+      "hungarian",
+      "hungary"
+     ]
+    },
+    {
+     "name": "Czech and Slovak",
+     "keywords": [
+      "czech",
+      "slovak",
+      "slovakia",
+      "bohemian"
+     ]
+    },
+    {
+     "name": "Balkan",
+     "keywords": [
+      "serbian",
+      "serbia",
+      "croatian",
+      "croatia",
+      "bosnian",
+      "bosnia",
+      "slovenian",
+      "slovenia",
+      "albanian",
+      "albania",
+      "macedonian",
+      "montenegrin",
+      "bulgarian",
+      "bulgaria",
+      "romanian",
+      "romania"
+     ]
+    },
+    {
+     "name": "Baltic",
+     "keywords": [
+      "lithuanian",
+      "lithuania",
+      "latvian",
+      "latvia",
+      "estonian",
+      "estonia"
+     ]
+    },
+    {
+     "name": "Caucasian",
+     "keywords": [
+      "armenian",
+      "armenia",
+      "azerbaijani",
+      "azerbaijan",
+      "georgian cuisine"
+     ]
+    },
+    {
+     "name": "Other European",
+     "keywords": [
+      "european",
+      "eastern european"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "African",
+   "cuisines": [
+    {
+     "name": "Nigerian",
+     "keywords": [
+      "nigerian",
+      "nigeria",
+      "yoruba",
+      "igbo"
+     ]
+    },
+    {
+     "name": "Ghanaian",
+     "keywords": [
+      "ghanaian",
+      "ghana"
+     ]
+    },
+    {
+     "name": "Ethiopian and Eritrean",
+     "keywords": [
+      "ethiopian",
+      "ethiopia",
+      "eritrean",
+      "eritrea"
+     ]
+    },
+    {
+     "name": "Kenyan",
+     "keywords": [
+      "kenyan",
+      "kenya"
+     ]
+    },
+    {
+     "name": "Tanzanian",
+     "keywords": [
+      "tanzanian",
+      "tanzania",
+      "zanzibar"
+     ]
+    },
+    {
+     "name": "Ugandan",
+     "keywords": [
+      "ugandan",
+      "uganda"
+     ]
+    },
+    {
+     "name": "South African",
+     "keywords": [
+      "south african",
+      "south africa"
+     ]
+    },
+    {
+     "name": "Somali",
+     "keywords": [
+      "somali",
+      "somalia"
+     ]
+    },
+    {
+     "name": "Senegalese",
+     "keywords": [
+      "senegalese",
+      "senegal"
+     ]
+    },
+    {
+     "name": "Cameroonian",
+     "keywords": [
+      "cameroonian",
+      "cameroon"
+     ]
+    },
+    {
+     "name": "Congolese",
+     "keywords": [
+      "congolese",
+      "congo"
+     ]
+    },
+    {
+     "name": "Zimbabwean",
+     "keywords": [
+      "zimbabwean",
+      "zimbabwe"
+     ]
+    },
+    {
+     "name": "Moroccan",
+     "keywords": [
+      "moroccan",
+      "morocco"
+     ]
+    },
+    {
+     "name": "Tunisian",
+     "keywords": [
+      "tunisian",
+      "tunisia"
+     ]
+    },
+    {
+     "name": "Algerian",
+     "keywords": [
+      "algerian",
+      "algeria"
+     ]
+    },
+    {
+     "name": "Other African",
+     "keywords": [
+      "african",
+      "west african",
+      "east african",
+      "north african"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Latin American",
+   "cuisines": [
+    {
+     "name": "Mexican",
+     "keywords": [
+      "mexican",
+      "mexico",
+      "tex-mex"
+     ]
+    },
+    {
+     "name": "Brazilian",
+     "keywords": [
+      "brazilian",
+      "brazil"
+     ]
+    },
+    {
+     "name": "Peruvian",
+     "keywords": [
+      "peruvian",
+      "peru"
+     ]
+    },
+    {
+     "name": "Argentine",
+     "keywords": [
+      "argentine",
+      "argentinian",
+      "argentina"
+     ]
+    },
+    {
+     "name": "Colombian",
+     "keywords": [
+      "colombian",
+      "colombia"
+     ]
+    },
+    {
+     "name": "Venezuelan",
+     "keywords": [
+      "venezuelan",
+      "venezuela"
+     ]
+    },
+    {
+     "name": "Chilean",
+     "keywords": [
+      "chilean"
+     ]
+    },
+    {
+     "name": "Central American",
+     "keywords": [
+      "salvadoran",
+      "el salvador",
+      "guatemalan",
+      "guatemala",
+      "honduran",
+      "nicaraguan",
+      "costa rican",
+      "panamanian"
+     ]
+    },
+    {
+     "name": "Other Latin American",
+     "keywords": [
+      "latin american",
+      "south american",
+      "bolivian",
+      "ecuadorian",
+      "uruguayan",
+      "paraguayan"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Caribbean",
+   "cuisines": [
+    {
+     "name": "Jamaican",
+     "keywords": [
+      "jamaican",
+      "jamaica"
+     ]
+    },
+    {
+     "name": "Cuban",
+     "keywords": [
+      "cuban",
+      "cuba"
+     ]
+    },
+    {
+     "name": "Puerto Rican",
+     "keywords": [
+      "puerto rican",
+      "puerto rico"
+     ]
+    },
+    {
+     "name": "Haitian",
+     "keywords": [
+      "haitian",
+      "haiti"
+     ]
+    },
+    {
+     "name": "Dominican",
+     "keywords": [
+      "dominican republic"
+     ]
+    },
+    {
+     "name": "Trinidadian",
+     "keywords": [
+      "trinidadian",
+      "trinidad"
+     ]
+    },
+    {
+     "name": "Other Caribbean",
+     "keywords": [
+      "caribbean",
+      "west indian",
+      "barbadian",
+      "bahamian"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "North American",
+   "cuisines": [
+    {
+     "name": "American",
+     "keywords": [
+      "american",
+      "united states",
+      "u.s.",
+      "usa",
+      "new england",
+      "midwestern",
+      "texan",
+      "californian"
+     ]
+    },
+    {
+     "name": "Southern U.S.",
+     "keywords": [
+      "southern u.s.",
+      "southern us",
+      "soul food",
+      "cajun",
+      "creole",
+      "louisiana"
+     ]
+    },
+    {
+     "name": "Hawaiian",
+     "keywords": [
+      "hawaiian",
+      "hawaii"
+     ]
+    },
+    {
+     "name": "Canadian",
+     "keywords": [
+      "canadian",
+      "canada",
+      "québécois",
+      "quebec"
+     ]
+    },
+    {
+     "name": "Native American",
+     "keywords": [
+      "native american",
+      "indigenous american",
+      "first nations"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Oceanian",
+   "cuisines": [
+    {
+     "name": "Australian",
+     "keywords": [
+      "australian",
+      "australia"
+     ]
+    },
+    {
+     "name": "New Zealand",
+     "keywords": [
+      "new zealand",
+      "maori",
+      "māori"
+     ]
+    },
+    {
+     "name": "Pacific Islander",
+     "keywords": [
+      "polynesian",
+      "samoan",
+      "fijian",
+      "tongan"
+     ]
+    }
+   ]
+  }
+ ]
+}

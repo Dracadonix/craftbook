@@ -5,6 +5,8 @@ The website only ever reads these generated files; it never contacts any other s
 """
 from pathlib import Path
 
+from .classify import is_excluded
+from .cuisine import CuisineMatcher, load_cuisines
 from .store import DataStore, read_json, write_json
 
 SITE_DATA_DIR = Path(__file__).resolve().parent.parent / "docs" / "data"
@@ -12,7 +14,8 @@ SITE_DATA_DIR = Path(__file__).resolve().parent.parent / "docs" / "data"
 # Fields the website needs. Everything else stays in data/ for later use.
 SITE_FIELDS = ["id", "title", "description", "url", "source", "creator", "category", "hobby",
                "project_type", "difficulty", "estimated_time", "servings", "materials", "tools",
-               "techniques", "tags", "image_url", "first_seen"]
+               "techniques", "tags", "image_url", "first_seen", "cuisine"]
+FOOD_CATEGORY = "cooking-and-baking"
 
 
 def build_site_data(store=None, out_dir=SITE_DATA_DIR):
@@ -22,13 +25,21 @@ def build_site_data(store=None, out_dir=SITE_DATA_DIR):
                for s in store.sources_config()["sources"]}
     # Entries from a source that was removed from data/sources.json are kept in data/ but not shown.
     items = [i for i in store.all_items() if i["id"] not in rejected and i["source"] in sources]
+    # Entries matching a source's "exclude_patterns" stay in data/ but are not shown on the site.
+    exclude = {s["key"]: s.get("settings", {}).get("exclude_patterns") for s in store.sources_config()["sources"]}
+    items = [i for i in items if not is_excluded(i, exclude.get(i["source"]))]
     items.sort(key=lambda i: (i.get("first_seen") or "", i["title"].lower()), reverse=True)
     categories = read_json(store.dir / "categories.json", {"categories": []})["categories"]
+    regions = load_cuisines(store.dir)
+    matcher = CuisineMatcher(regions)
+    for item in items:
+        item["cuisine"] = matcher.match(item) if item.get("category") == FOOD_CATEGORY else None
     out_dir = Path(out_dir)
     write_json(out_dir / "catalog.json", {
         "count": len(items),
         "sources": sources,
         "categories": categories,
+        "cuisines": [{"name": r["name"], "cuisines": [c["name"] for c in r["cuisines"]]} for r in regions],
         "items": [{k: item.get(k) for k in SITE_FIELDS} for item in items],
     })
     return len(items)

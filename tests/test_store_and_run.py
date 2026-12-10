@@ -99,3 +99,31 @@ class BuildTests(unittest.TestCase):
         out = data_dir / "site"
         self.assertEqual(build_site_data(store, out), 1)
         self.assertEqual([i["id"] for i in json.loads((out / "catalog.json").read_text())["items"]], ["b"])
+
+    def test_excluded_entries_are_hidden_but_kept(self):
+        config = source_config("adafruit-learn")
+        data_dir = temp_data_dir([config])
+        store = DataStore(data_dir)
+        store.save_items(config, {
+            "p": item("p", "3D Printed Lamp", source="adafruit-learn"),
+            "q": item("q", "NeoPixel Scarf", source="adafruit-learn", description="Uses PLA filament"),
+            "r": item("r", "NeoPixel Scarf Two", source="adafruit-learn", tags=["Sewing"]),
+        })
+        out = data_dir / "site"
+        self.assertEqual(build_site_data(store, out), 1)
+        self.assertEqual([i["id"] for i in json.loads((out / "catalog.json").read_text())["items"]], ["r"])
+        self.assertEqual(len(store.load_items("adafruit-learn")), 3)  # still saved in data/
+
+    def test_run_skips_excluded_new_entries(self):
+        config = source_config("adafruit-learn")
+        data_dir = temp_data_dir([config])
+        store = DataStore(data_dir)
+        payload = json.dumps({"guides": [
+            {"guide": {"title": "3D Print a Case", "guide_url": "https://learn.adafruit.com/case"}},
+            {"guide": {"title": "LED Mittens", "guide_url": "https://learn.adafruit.com/mittens"}},
+        ]})
+        session = FakeSession({"https://learn.adafruit.com/api/guides.json?count=6000": FakeResponse(200, payload)})
+        run = run_sources(store, only="adafruit-learn", session=session, sleep=lambda s: None, log=lambda m: None)
+        titles = [i["title"] for i in store.load_items("adafruit-learn").values()]
+        self.assertEqual(titles, ["LED Mittens"])
+        self.assertEqual(run["sources"][0]["excluded"], 1)

@@ -222,7 +222,7 @@
       "enabled": true,
       "homepage": "https://learn.adafruit.com/",
       "license": "Adafruit owns the guides. Craftbook stores only the title, short summary, author, link and image link.",
-      "permission_notes": "robots.txt allows everything (User-agent: * with no Disallow). Adafruit publishes a public JSON list of guides at /api/guides.json, so the whole list is one request per run. Guide text and images are not copied. Lime chose to keep electronics (2026-12-10).",
+      "permission_notes": "robots.txt allows everything (User-agent: * with no Disallow). Adafruit publishes a public JSON list of guides at /api/guides.json, so the whole list is one request per run. Guide text and images are not copied. Lime chose to keep electronics (2026-12-10). Lime asked to leave out 3D-printing projects (2026-12-10): see exclude_patterns.",
       "delay_seconds": 2.0,
       "max_requests_per_run": 3,
       "settings": {
@@ -232,7 +232,17 @@
         "allowed_hobbies": [
           "electronics"
         ],
-        "project_type": "guide"
+        "project_type": "guide",
+        "exclude_patterns": [
+          "\\b3d[- ]?print",
+          "\\b3d[- ]?model",
+          "\\bstl files?\\b",
+          "\\bfilament\\b",
+          "\\bthingiverse\\b",
+          "\\bprintables\\b",
+          "\\bresin print",
+          "\\boctoprint\\b"
+        ]
       }
     },
     {
