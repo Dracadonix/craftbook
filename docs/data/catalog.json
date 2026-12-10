@@ -6,10 +6,10 @@
    "homepage": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents",
    "license": "CC BY-SA 4.0 (Wikibooks text license)"
   },
-  "adafruit-learn": {
-   "name": "Adafruit Learning System",
-   "homepage": "https://learn.adafruit.com/",
-   "license": "Adafruit owns the guides. Craftbook stores only the title, short summary, author, link and image link."
+  "gutenberg-crafts-cooking": {
+   "name": "Project Gutenberg",
+   "homepage": "https://www.gutenberg.org/",
+   "license": "Public domain in the USA. Catalog data is public domain."
   },
   "example-jsonld-site": {
    "name": "Example: any site with Schema.org data",
@@ -45,6 +45,10 @@
     {
      "slug": "weaving",
      "name": "Weaving"
+    },
+    {
+     "slug": "lacemaking",
+     "name": "Lacemaking"
     }
    ]
   },
@@ -71,84 +75,6 @@
     {
      "slug": "food-preservation",
      "name": "Food preservation"
-    }
-   ]
-  },
-  {
-   "slug": "building-and-making",
-   "name": "Building and making",
-   "hobbies": [
-    {
-     "slug": "woodworking",
-     "name": "Woodworking"
-    },
-    {
-     "slug": "diy",
-     "name": "DIY"
-    },
-    {
-     "slug": "electronics",
-     "name": "Electronics"
-    },
-    {
-     "slug": "miniatures",
-     "name": "Miniatures"
-    },
-    {
-     "slug": "jewelry",
-     "name": "Jewelry"
-    }
-   ]
-  },
-  {
-   "slug": "models-and-construction",
-   "name": "Models and construction",
-   "hobbies": [
-    {
-     "slug": "lego",
-     "name": "LEGO"
-    },
-    {
-     "slug": "lego-mocs",
-     "name": "LEGO MOCs"
-    },
-    {
-     "slug": "scale-models",
-     "name": "Scale models"
-    },
-    {
-     "slug": "model-kits",
-     "name": "Model kits"
-    },
-    {
-     "slug": "dioramas",
-     "name": "Dioramas"
-    }
-   ]
-  },
-  {
-   "slug": "other-crafts",
-   "name": "Other crafts",
-   "hobbies": [
-    {
-     "slug": "pottery",
-     "name": "Pottery"
-    },
-    {
-     "slug": "ceramics",
-     "name": "Ceramics"
-    },
-    {
-     "slug": "painting",
-     "name": "Painting"
-    },
-    {
-     "slug": "drawing",
-     "name": "Drawing"
-    },
-    {
-     "slug": "paper-crafts",
-     "name": "Paper crafts"
     }
    ]
   }

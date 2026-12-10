@@ -1,9 +1,10 @@
 # Craftbook
 
-Free, ad-free, account-free website for discovering and tracking creative hobby projects (fiber arts, cooking/baking, building/making, models/LEGO, other crafts). Runs entirely on GitHub: a scraper on GitHub Actions saves project metadata into JSON files in this repo, and a static site on GitHub Pages reads them. The owner (Lime) is learning software development: explain decisions in plain English and build incrementally.
+Free, ad-free, account-free website for discovering and tracking fiber arts and cooking/baking projects. Runs entirely on GitHub: a scraper on GitHub Actions saves project metadata into JSON files in this repo, and a static site on GitHub Pages reads them. The owner (Lime) is learning software development: explain decisions in plain English and build incrementally.
 
 ## Direction (changed 2026-12-10, approved by Lime)
 - GitHub only: GitHub Actions + GitHub Pages. No server, no database, no accounts, no monetization.
+- Scope (Lime, 2026-12-10): fiber arts and cooking/baking only. Other hobby areas and the Adafruit electronics source were dropped.
 - Collect as much *permitted* metadata as possible and keep it in reusable JSON (`data/`), so it can feed later features.
 - Saved projects, notes, statuses and checklists live in the visitor's browser (localStorage). No cross-device sync; backup/restore is a JSON file download.
 - The earlier Django foundation (Phase 1) was removed from main; it remains in git history at commit `ad7f32f`. Its categories (`data/categories.json`) and design system (`docs/css/craftbook.css`) were kept.
@@ -18,6 +19,7 @@ Free, ad-free, account-free website for discovering and tracking creative hobby 
 
 ## Layout
 - `scraper/` Python package. `fetch.py` (polite HTTP: robots.txt, delays, request limits, conditional requests, stops when blocked) · `items.py` (entry shape, URL canonicalization, ids) · `jsonld.py` (Schema.org) · `classify.py` (hobby keyword rules) · `store.py` (data files, merge, duplicates) · `run.py` · `build.py` (writes `docs/data/catalog.json`) · `sources/` (one parser class per kind of site, registered by key).
+- Sources: Wikibooks Cookbook (`mediawiki_category`), Project Gutenberg catalog CSV (`gutenberg_catalog`), Internet Archive search API (`internet_archive_search`; public domain only: year ≤1930 or public-domain licence URL, no lending library), DROPS Design patterns (`drops_patterns`; their copyright note allows picture, materials, name and number only). Rejected: Instructables (terms forbid automation), TheMealDB (public apps need a paid key), Gutenberg website pages (robot policy: catalog file only).
 - `data/sources.json` approved sources (only `enabled: true` are contacted) · `data/categories.json` · `data/projects/<source>.json` every entry ever found · `data/runs.json` run log with errors and duplicates · `data/http-cache.json` ETags · `data/rejected.json` ids never to show.
 - `docs/` the website (GitHub Pages serves this folder): `index.html`, `js/app.js`, `css/craftbook.css`, `data/catalog.json` (generated; don't edit by hand).
 - `tests/` unittest, with saved HTML/JSON in `tests/fixtures/`. Tests never touch live sites.

@@ -14,32 +14,205 @@
       "max_requests_per_run": 700,
       "settings": {
         "base_url": "https://en.wikibooks.org",
-        "category_pages": ["/wiki/Category:Recipes"],
+        "category_pages": [
+          "/wiki/Category:Recipes"
+        ],
         "title_prefix": "Cookbook:",
         "max_listing_pages": 40,
         "max_detail_pages": 600,
         "default_hobby": "cooking",
-        "allowed_hobbies": ["cooking", "baking", "breadmaking", "cake-decorating", "food-preservation"],
+        "allowed_hobbies": [
+          "cooking",
+          "baking",
+          "breadmaking",
+          "cake-decorating",
+          "food-preservation"
+        ],
         "project_type": "recipe",
-        "creator": {"name": "Wikibooks contributors", "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"}
+        "creator": {
+          "name": "Wikibooks contributors",
+          "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
+        }
       }
     },
     {
-      "key": "adafruit-learn",
-      "name": "Adafruit Learning System",
-      "parser": "adafruit_guides",
+      "key": "gutenberg-crafts-cooking",
+      "name": "Project Gutenberg",
+      "parser": "gutenberg_catalog",
       "enabled": true,
-      "homepage": "https://learn.adafruit.com/",
-      "license": "Adafruit owns the guides. Craftbook stores only the title, short summary, author, link and image link.",
-      "permission_notes": "robots.txt allows everything (User-agent: * with no Disallow) and lists a sitemap. Adafruit publishes a public JSON list of guides at /api/guides.json, so the whole list is one request. Guide text and images are not copied.",
+      "homepage": "https://www.gutenberg.org/",
+      "license": "Public domain in the USA. Catalog data is public domain.",
+      "permission_notes": "Project Gutenberg's robot policy (gutenberg.org/policy/robot_access.html) says the website is for humans, but the machine-readable catalog may be downloaded and 'the catalog data are granted to the public domain'. We download only the weekly catalog CSV (one request per run, skipped if unchanged). robots.txt only disallows /ebooks/search. No book pages or book files are fetched.",
       "delay_seconds": 2.0,
       "max_requests_per_run": 3,
       "settings": {
-        "api_url": "https://learn.adafruit.com/api/guides.json",
-        "count": 6000,
-        "default_hobby": "electronics",
-        "allowed_hobbies": ["electronics"],
-        "project_type": "guide"
+        "catalog_url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+        "languages": [
+          "en"
+        ],
+        "include_subjects": [
+          "knitting",
+          "crocheting",
+          "crochet",
+          "needlework",
+          "embroidery",
+          "cross-stitch",
+          "lace",
+          "tatting",
+          "sewing",
+          "dressmaking",
+          "tailoring",
+          "quilting",
+          "quilts",
+          "patchwork",
+          "weaving",
+          "hand weaving",
+          "spinning",
+          "cooking",
+          "cookery",
+          "baking",
+          "bread",
+          "cake",
+          "confectionery",
+          "canning and preserving",
+          "food -- preservation",
+          "recipes"
+        ],
+        "exclude_subjects": [
+          "fiction",
+          "juvenile",
+          "drama",
+          "poetry",
+          "periodicals",
+          "humor",
+          "biography",
+          "history -- "
+        ],
+        "default_hobby": "cooking",
+        "project_type": "book"
+      }
+    },
+    {
+      "key": "drops-design",
+      "name": "DROPS Design",
+      "parser": "drops_patterns",
+      "enabled": true,
+      "homepage": "https://www.garnstudio.com/",
+      "license": "\u00a9 DROPS Design A/S. DROPS allows sharing a pattern online with its original picture, materials, name and number; the full pattern may not be reproduced.",
+      "permission_notes": "Checked 2026-12-10. robots.txt only blocks /dropsadmin/, /fpdf/, /phpmailer/ and a few *_open.php pages. The copyright note on every pattern says: 'You can share DROPS patterns online, using the pattern original picture, materials, name and number. But you are NOT ALLOWED to reproduce the complete pattern digitally in any way.' We store name, number, materials, sizes, picture link, DROPS's one-line description and categories, plus the link. Instructions, tension and diagrams are never stored. Photos are linked, never copied or edited.",
+      "delay_seconds": 5.0,
+      "max_requests_per_run": 500,
+      "settings": {
+        "listing_path": "/search.php?action=browse&lang=en",
+        "cid": 19,
+        "max_listing_pages": 200,
+        "max_detail_pages": 300,
+        "default_hobby": "knitting",
+        "allowed_hobbies": [
+          "knitting",
+          "crochet"
+        ],
+        "project_type": "pattern"
+      }
+    },
+    {
+      "key": "internet-archive",
+      "name": "Internet Archive",
+      "parser": "internet_archive_search",
+      "enabled": true,
+      "homepage": "https://archive.org/",
+      "license": "Public domain only: published in or before 1930, or marked public domain by the uploader.",
+      "permission_notes": "Checked 2026-12-10. robots.txt only disallows /control/ and /report/. advancedsearch.php is the Archive's public search API. Lime asked for items that aren't under copyright only, so the query and parser keep items published in or before 1930 (US public domain) or with a public-domain licence URL, and skip lending-library collections. Only catalog metadata, the item link and the Archive's own thumbnail link are stored.",
+      "delay_seconds": 3.0,
+      "max_requests_per_run": 80,
+      "settings": {
+        "max_year": 1930,
+        "rows": 500,
+        "max_pages_per_query": 6,
+        "project_type": "book",
+        "queries": [
+          {
+            "hobby": "knitting",
+            "terms": [
+              "knitting"
+            ]
+          },
+          {
+            "hobby": "crochet",
+            "terms": [
+              "crocheting",
+              "crochet"
+            ]
+          },
+          {
+            "hobby": "embroidery",
+            "terms": [
+              "embroidery",
+              "needlework",
+              "fancy work"
+            ]
+          },
+          {
+            "hobby": "cross-stitch",
+            "terms": [
+              "cross-stitch",
+              "cross stitch"
+            ]
+          },
+          {
+            "hobby": "lacemaking",
+            "terms": [
+              "lace and lace making",
+              "tatting",
+              "lace making"
+            ]
+          },
+          {
+            "hobby": "sewing",
+            "terms": [
+              "sewing",
+              "dressmaking",
+              "quilting",
+              "quilts"
+            ]
+          },
+          {
+            "hobby": "weaving",
+            "terms": [
+              "weaving",
+              "hand weaving",
+              "spinning"
+            ]
+          },
+          {
+            "hobby": "cooking",
+            "terms": [
+              "cooking",
+              "cookery"
+            ]
+          },
+          {
+            "hobby": "baking",
+            "terms": [
+              "baking",
+              "cake",
+              "confectionery"
+            ]
+          },
+          {
+            "hobby": "breadmaking",
+            "terms": [
+              "bread"
+            ]
+          },
+          {
+            "hobby": "food-preservation",
+            "terms": [
+              "canning and preserving",
+              "food -- preservation"
+            ]
+          }
+        ]
       }
     },
     {
@@ -56,7 +229,7 @@
         "sitemap_url": "https://example.com/sitemap.xml",
         "url_pattern": "^https://example\\.com/projects/",
         "max_pages": 50,
-        "default_hobby": "diy",
+        "default_hobby": "sewing",
         "project_type": "project"
       }
     }
