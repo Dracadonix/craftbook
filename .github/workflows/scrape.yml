@@ -1,6 +1,8 @@
 # Collects project metadata from the approved sources in data/sources.json,
-# then proposes the new data as a pull request. Merging that pull request is
-# the approval step: nothing reaches the website until it is merged.
+# then proposes the new data as a pull request from the "scraped-data" branch.
+# Merging that pull request is the approval step: nothing reaches the website
+# until it is merged. If the last batch hasn't been merged yet, the next run
+# builds on top of it (same branch, same pull request) instead of starting over.
 name: Collect projects
 
 on:
@@ -27,6 +29,16 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Start from the last unmerged batch, if there is one
+        run: |
+          git config user.name "craftbook-scraper"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin scraped-data >/dev/null; then
+            git fetch origin scraped-data
+            git merge --no-edit -X theirs origin/scraped-data
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -46,15 +58,16 @@ jobs:
             echo "No changes found." | tee -a "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-          branch="scrape/$(date -u +%Y-%m-%d)-${GITHUB_RUN_ID}"
-          git config user.name "craftbook-scraper"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "$branch"
           git add data docs/data
           git commit -m "Collected project metadata ($(date -u +%Y-%m-%d))"
-          git push origin "$branch"
-          body="Automatic collection run ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}.
+          git push origin HEAD:scraped-data
+          open_prs=$(gh pr list --head scraped-data --state open --json number --jq length)
+          if [ "$open_prs" = "0" ]; then
+            body="Automatic collection runs. Each new run adds to this pull request until it is merged.
 
-          Review the new entries in data/projects/, then merge to publish them. To block an entry forever, add its id to data/rejected.json."
-          gh pr create --base main --head "$branch" --title "New project metadata $(date -u +%Y-%m-%d)" --body "$body" \
-            || echo "Could not open the pull request automatically. The data is on branch $branch." | tee -a "$GITHUB_STEP_SUMMARY"
+          Review the entries in data/projects/, then merge to publish them. To block an entry forever, add its id to data/rejected.json. Run log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+            gh pr create --base main --head scraped-data --title "New project metadata" --body "$body" \
+              || echo "Could not open the pull request automatically. The data is on branch scraped-data." | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Added to the open data pull request." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi

@@ -122,6 +122,8 @@ def parse_detail_page(html_text):
         if para.find_parent("table"):
             continue
         text = para.get_text(" ", strip=True)
+        if text.count(" | ") >= 2:
+            continue  # the "Cookbook | Recipes | Ingredients | ..." menu bar, not a summary
         if len(text) > 40:
             description = text
             break
