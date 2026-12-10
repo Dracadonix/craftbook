@@ -11,7 +11,7 @@ Everything runs on GitHub, for free:
 
 ## Where the projects come from
 
-Craftbook covers **fiber arts** (crochet, knitting, embroidery, cross-stitch, sewing, weaving, lacemaking), **cooking and baking** (recipes are grouped by region and cuisine, e.g. Asian → Japanese, when their categories or title say where they're from), and **electronics** (Adafruit guides).
+Craftbook covers **fiber arts** (crochet, knitting, embroidery, cross-stitch, sewing, weaving, lacemaking), **cooking and baking** (recipes are grouped by region and cuisine, e.g. Asian → Japanese, when their categories or title say where they're from; recipes with an ingredient list are also checked for the nine most common allergens, as a helper only), and **electronics** (Adafruit guides).
 
 
 | Source | What we keep | Why it's allowed |

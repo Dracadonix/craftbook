@@ -61,14 +61,16 @@
      "name": "Pakistani",
      "keywords": [
       "pakistani",
-      "pakistan"
+      "pakistan",
+      "sindhi"
      ]
     },
     {
      "name": "Bangladeshi",
      "keywords": [
       "bangladeshi",
-      "bangladesh"
+      "bangladesh",
+      "sylheti"
      ]
     },
     {
@@ -100,7 +102,8 @@
       "indonesian",
       "indonesia",
       "javanese",
-      "balinese"
+      "balinese",
+      "sundanese"
      ]
     },
     {
@@ -174,6 +177,16 @@
       "tajik",
       "turkmen"
      ]
+    },
+    {
+     "name": "Other Asian",
+     "keywords": [
+      "asian",
+      "east asian",
+      "south asian",
+      "southeast asian",
+      "south-east asian"
+     ]
     }
    ]
   },
@@ -241,6 +254,12 @@
       "maltese",
       "malta"
      ]
+    },
+    {
+     "name": "Other Mediterranean",
+     "keywords": [
+      "mediterranean"
+     ]
     }
    ]
   },
@@ -306,7 +325,16 @@
      "name": "Afghan",
      "keywords": [
       "afghan",
-      "afghanistan"
+      "afghanistan",
+      "pashtun"
+     ]
+    },
+    {
+     "name": "Jewish",
+     "keywords": [
+      "jewish",
+      "sabbath recipes",
+      "kugel"
      ]
     },
     {
@@ -314,7 +342,8 @@
      "keywords": [
       "middle eastern",
       "arab",
-      "arabic"
+      "arabic",
+      "west asian"
      ]
     }
    ]
@@ -350,7 +379,8 @@
       "britain",
       "welsh",
       "wales",
-      "cornish"
+      "cornish",
+      "manx"
      ]
     },
     {
@@ -497,14 +527,16 @@
       "armenia",
       "azerbaijani",
       "azerbaijan",
-      "georgian cuisine"
+      "georgian cuisine",
+      "georgian recipes"
      ]
     },
     {
      "name": "Other European",
      "keywords": [
       "european",
-      "eastern european"
+      "eastern european",
+      "gibraltarian"
      ]
     }
    ]
@@ -518,14 +550,18 @@
       "nigerian",
       "nigeria",
       "yoruba",
-      "igbo"
+      "igbo",
+      "efik",
+      "hausa",
+      "tiv recipes"
      ]
     },
     {
      "name": "Ghanaian",
      "keywords": [
       "ghanaian",
-      "ghana"
+      "ghana",
+      "ghanian"
      ]
     },
     {
@@ -628,7 +664,17 @@
       "african",
       "west african",
       "east african",
-      "north african"
+      "north african",
+      "angolan",
+      "chadian",
+      "gambian",
+      "liberian",
+      "libyan",
+      "malawian",
+      "rwandan",
+      "sudanese",
+      "togolese",
+      "zambian"
      ]
     }
    ]
@@ -696,7 +742,8 @@
       "honduran",
       "nicaraguan",
       "costa rican",
-      "panamanian"
+      "panamanian",
+      "central american"
      ]
     },
     {
@@ -707,7 +754,8 @@
       "bolivian",
       "ecuadorian",
       "uruguayan",
-      "paraguayan"
+      "paraguayan",
+      "surinamese"
      ]
     }
    ]
@@ -746,7 +794,8 @@
     {
      "name": "Dominican",
      "keywords": [
-      "dominican republic"
+      "dominican republic",
+      "dominican recipes"
      ]
     },
     {
@@ -780,7 +829,9 @@
       "new england",
       "midwestern",
       "texan",
-      "californian"
+      "californian",
+      "texas",
+      "southwestern recipes"
      ]
     },
     {
@@ -844,7 +895,8 @@
       "polynesian",
       "samoan",
       "fijian",
-      "tongan"
+      "tongan",
+      "pacific recipes"
      ]
     }
    ]

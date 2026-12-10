@@ -9,16 +9,17 @@
       "enabled": true,
       "homepage": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents",
       "license": "CC BY-SA 4.0 (Wikibooks text license)",
-      "permission_notes": "Wikibooks text is openly licensed (CC BY-SA) and may be reused with attribution. Only the public /wiki/ pages are read, which robots.txt allows. The scraper still checks robots.txt before every request.",
+      "permission_notes": "Wikibooks text is openly licensed (CC BY-SA) and may be reused with attribution. Only the public /wiki/ pages are read, which robots.txt allows. The scraper still checks robots.txt before every request. Category:Recipes_by_origin (about 160 category pages, checked 2026-12-10) is listed first so each recipe gets its country/cuisine category as a tag.",
       "delay_seconds": 2.0,
-      "max_requests_per_run": 700,
+      "max_requests_per_run": 900,
       "settings": {
         "base_url": "https://en.wikibooks.org",
         "category_pages": [
+          "/wiki/Category:Recipes_by_origin",
           "/wiki/Category:Recipes"
         ],
         "title_prefix": "Cookbook:",
-        "max_listing_pages": 40,
+        "max_listing_pages": 220,
         "max_detail_pages": 600,
         "default_hobby": "cooking",
         "allowed_hobbies": [
