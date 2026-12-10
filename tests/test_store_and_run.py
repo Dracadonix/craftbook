@@ -42,8 +42,8 @@ class MergeTests(unittest.TestCase):
 
 class RunTests(unittest.TestCase):
     def setUp(self):
-        self.config = source_config("adafruit-learn")
-        self.url = f"{self.config['settings']['api_url']}?count={self.config['settings']['count']}"
+        self.config = source_config("gutenberg-crafts-cooking")
+        self.url = self.config["settings"]["catalog_url"]
         disabled = dict(source_config("example-jsonld-site"))
         self.data_dir = temp_data_dir([self.config, disabled])
         self.store = DataStore(self.data_dir)
@@ -54,12 +54,12 @@ class RunTests(unittest.TestCase):
         return run, session
 
     def test_run_saves_entries_log_and_cache(self):
-        run, session = self.run_once(FakeResponse(200, fixture("adafruit_guides.json"), {"ETag": '"e1"'}))
-        saved = self.store.load_items("adafruit-learn")
-        self.assertEqual(len(saved), 2)
-        self.assertTrue(all(i["hobby"] == "electronics" and i["category"] == "building-and-making"
-                            for i in saved.values()))
-        self.assertEqual(run["sources"][0]["new"], 2)
+        run, session = self.run_once(FakeResponse(200, fixture("pg_catalog.csv"), {"ETag": '"e1"'}))
+        saved = self.store.load_items("gutenberg-crafts-cooking")
+        self.assertEqual(len(saved), 3)
+        self.assertEqual(sorted(i["category"] for i in saved.values()),
+                         ["cooking-and-baking", "fiber-arts", "fiber-arts"])
+        self.assertEqual(run["sources"][0]["new"], 3)
         self.assertEqual(len(run["sources"]), 1)  # the disabled source was never run
         self.assertFalse(any("example.com" in u for u, _ in session.calls))
         log = json.loads((self.data_dir / "runs.json").read_text())
@@ -67,24 +67,35 @@ class RunTests(unittest.TestCase):
         self.assertEqual(json.loads((self.data_dir / "http-cache.json").read_text())[self.url]["etag"], '"e1"')
 
     def test_second_run_with_unchanged_page_keeps_data(self):
-        self.run_once(FakeResponse(200, fixture("adafruit_guides.json"), {"ETag": '"e1"'}))
+        self.run_once(FakeResponse(200, fixture("pg_catalog.csv"), {"ETag": '"e1"'}))
         run, session = self.run_once(FakeResponse(304, ""))
         self.assertEqual(session.calls[-1][1].get("If-None-Match"), '"e1"')
         self.assertEqual(run["sources"][0]["found"], 0)
-        self.assertEqual(len(self.store.load_items("adafruit-learn")), 2)
+        self.assertEqual(len(self.store.load_items("gutenberg-crafts-cooking")), 3)
 
     def test_blocked_source_is_logged(self):
         run, _ = self.run_once(FakeResponse(403, "forbidden"))
         self.assertIn("403", run["sources"][0]["stopped"])
 
     def test_rejected_ids_are_skipped_and_hidden(self):
-        self.run_once(FakeResponse(200, fixture("adafruit_guides.json")))
-        some_id = next(iter(self.store.load_items("adafruit-learn")))
+        self.run_once(FakeResponse(200, fixture("pg_catalog.csv")))
+        some_id = next(iter(self.store.load_items("gutenberg-crafts-cooking")))
         (self.data_dir / "rejected.json").write_text(json.dumps({"rejected": {some_id: "test"}}))
         out = self.data_dir / "site"
-        self.assertEqual(build_site_data(self.store, out), 1)
+        self.assertEqual(build_site_data(self.store, out), 2)
         catalog = json.loads((out / "catalog.json").read_text())
-        self.assertEqual(catalog["count"], 1)
+        self.assertEqual(catalog["count"], 2)
         self.assertNotIn(some_id, [i["id"] for i in catalog["items"]])
-        self.assertIn("adafruit-learn", catalog["sources"])
+        self.assertIn("gutenberg-crafts-cooking", catalog["sources"])
         self.assertTrue(catalog["categories"])
+
+
+class BuildTests(unittest.TestCase):
+    def test_entries_from_removed_sources_are_not_shown(self):
+        data_dir = temp_data_dir([source_config("wikibooks-cookbook")])
+        store = DataStore(data_dir)
+        store.save_items({"key": "old-source", "name": "Old"}, {"a": item("a", source="old-source")})
+        store.save_items(source_config("wikibooks-cookbook"), {"b": item("b", source="wikibooks-cookbook")})
+        out = data_dir / "site"
+        self.assertEqual(build_site_data(store, out), 1)
+        self.assertEqual([i["id"] for i in json.loads((out / "catalog.json").read_text())["items"]], ["b"])

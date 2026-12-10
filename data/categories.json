@@ -1,5 +1,5 @@
 {
-  "_about": "Hobby categories. Add or rename here; the scraper and the site both read this file.",
+  "_about": "Hobby categories. Craftbook covers fiber arts and cooking/baking (Lime's choice, 2026-12-10). Add or rename hobbies here; the scraper and the site both read this file.",
   "categories": [
     {
       "slug": "fiber-arts",
@@ -28,6 +28,10 @@
         {
           "slug": "weaving",
           "name": "Weaving"
+        },
+        {
+          "slug": "lacemaking",
+          "name": "Lacemaking"
         }
       ]
     },
@@ -54,84 +58,6 @@
         {
           "slug": "food-preservation",
           "name": "Food preservation"
-        }
-      ]
-    },
-    {
-      "slug": "building-and-making",
-      "name": "Building and making",
-      "hobbies": [
-        {
-          "slug": "woodworking",
-          "name": "Woodworking"
-        },
-        {
-          "slug": "diy",
-          "name": "DIY"
-        },
-        {
-          "slug": "electronics",
-          "name": "Electronics"
-        },
-        {
-          "slug": "miniatures",
-          "name": "Miniatures"
-        },
-        {
-          "slug": "jewelry",
-          "name": "Jewelry"
-        }
-      ]
-    },
-    {
-      "slug": "models-and-construction",
-      "name": "Models and construction",
-      "hobbies": [
-        {
-          "slug": "lego",
-          "name": "LEGO"
-        },
-        {
-          "slug": "lego-mocs",
-          "name": "LEGO MOCs"
-        },
-        {
-          "slug": "scale-models",
-          "name": "Scale models"
-        },
-        {
-          "slug": "model-kits",
-          "name": "Model kits"
-        },
-        {
-          "slug": "dioramas",
-          "name": "Dioramas"
-        }
-      ]
-    },
-    {
-      "slug": "other-crafts",
-      "name": "Other crafts",
-      "hobbies": [
-        {
-          "slug": "pottery",
-          "name": "Pottery"
-        },
-        {
-          "slug": "ceramics",
-          "name": "Ceramics"
-        },
-        {
-          "slug": "painting",
-          "name": "Painting"
-        },
-        {
-          "slug": "drawing",
-          "name": "Drawing"
-        },
-        {
-          "slug": "paper-crafts",
-          "name": "Paper crafts"
         }
       ]
     }
