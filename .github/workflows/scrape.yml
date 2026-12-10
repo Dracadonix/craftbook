@@ -1,0 +1,60 @@
+# Collects project metadata from the approved sources in data/sources.json,
+# then proposes the new data as a pull request. Merging that pull request is
+# the approval step: nothing reaches the website until it is merged.
+name: Collect projects
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # every Monday at 06:17 UTC
+  workflow_dispatch:         # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths:                   # also run when the scraper or its source list changes
+      - "scraper/**"
+      - "data/sources.json"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: collect-projects
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tests must pass before collecting
+        run: python -m unittest discover -s tests -t .
+      - name: Collect metadata
+        run: python -m scraper run
+      - name: Summary
+        run: python -m scraper status | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Propose the new data as a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data docs/data; then
+            echo "No changes found." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          branch="scrape/$(date -u +%Y-%m-%d)-${GITHUB_RUN_ID}"
+          git config user.name "craftbook-scraper"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add data docs/data
+          git commit -m "Collected project metadata ($(date -u +%Y-%m-%d))"
+          git push origin "$branch"
+          body="Automatic collection run ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}.
+
+          Review the new entries in data/projects/, then merge to publish them. To block an entry forever, add its id to data/rejected.json."
+          gh pr create --base main --head "$branch" --title "New project metadata $(date -u +%Y-%m-%d)" --body "$body" \
+            || echo "Could not open the pull request automatically. The data is on branch $branch." | tee -a "$GITHUB_STEP_SUMMARY"

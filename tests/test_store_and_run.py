@@ -1,0 +1,90 @@
+import json
+import unittest
+
+from scraper.build import build_site_data
+from scraper.run import run_sources
+from scraper.store import DataStore, find_duplicates, merge
+from tests.helpers import FakeResponse, FakeSession, fixture, source_config, temp_data_dir
+
+
+def item(id_, title="T", **extra):
+    base = {"id": id_, "title": title, "description": "", "creator": {"name": "A", "url": None},
+            "tags": [], "first_seen": None, "last_checked": None}
+    base.update(extra)
+    return base
+
+
+class MergeTests(unittest.TestCase):
+    def test_new_updated_unchanged_rejected(self):
+        existing = {"a": item("a", description="old", first_seen="2026-01-01", last_checked="2026-01-01"),
+                    "b": item("b", first_seen="2026-01-01", last_checked="2026-01-01")}
+        found = [item("a", description="new"), item("b"), item("c"), item("x")]
+        merged, counts = merge(existing, found, rejected={"x"}, timestamp="2026-02-01")
+        self.assertEqual(counts, {"new": 1, "updated": 1, "unchanged": 1, "rejected": 1})
+        self.assertEqual(merged["a"]["description"], "new")
+        self.assertEqual(merged["a"]["first_seen"], "2026-01-01")
+        self.assertEqual(merged["a"]["last_checked"], "2026-02-01")
+        self.assertNotIn("x", merged)
+
+    def test_blank_values_never_wipe_saved_ones(self):
+        existing = {"a": item("a", description="keep me", tags=["t"])}
+        merged, _ = merge(existing, [item("a", description="", tags=[])], set(), "now")
+        self.assertEqual((merged["a"]["description"], merged["a"]["tags"]), ("keep me", ["t"]))
+
+    def test_nothing_is_deleted(self):
+        merged, _ = merge({"a": item("a")}, [], set(), "now")
+        self.assertIn("a", merged)
+
+    def test_duplicates_by_title_and_creator(self):
+        groups = find_duplicates([item("a", "Granny Square!"), item("b", "granny square"), item("c", "Other")])
+        self.assertEqual(groups, [["a", "b"]])
+
+
+class RunTests(unittest.TestCase):
+    def setUp(self):
+        self.config = source_config("adafruit-learn")
+        self.url = f"{self.config['settings']['api_url']}?count={self.config['settings']['count']}"
+        disabled = dict(source_config("example-jsonld-site"))
+        self.data_dir = temp_data_dir([self.config, disabled])
+        self.store = DataStore(self.data_dir)
+
+    def run_once(self, response):
+        session = FakeSession({self.url: response})
+        run = run_sources(self.store, session=session, sleep=lambda s: None, log=lambda m: None)
+        return run, session
+
+    def test_run_saves_entries_log_and_cache(self):
+        run, session = self.run_once(FakeResponse(200, fixture("adafruit_guides.json"), {"ETag": '"e1"'}))
+        saved = self.store.load_items("adafruit-learn")
+        self.assertEqual(len(saved), 2)
+        self.assertTrue(all(i["hobby"] == "electronics" and i["category"] == "building-and-making"
+                            for i in saved.values()))
+        self.assertEqual(run["sources"][0]["new"], 2)
+        self.assertEqual(len(run["sources"]), 1)  # the disabled source was never run
+        self.assertFalse(any("example.com" in u for u, _ in session.calls))
+        log = json.loads((self.data_dir / "runs.json").read_text())
+        self.assertEqual(len(log["runs"]), 1)
+        self.assertEqual(json.loads((self.data_dir / "http-cache.json").read_text())[self.url]["etag"], '"e1"')
+
+    def test_second_run_with_unchanged_page_keeps_data(self):
+        self.run_once(FakeResponse(200, fixture("adafruit_guides.json"), {"ETag": '"e1"'}))
+        run, session = self.run_once(FakeResponse(304, ""))
+        self.assertEqual(session.calls[-1][1].get("If-None-Match"), '"e1"')
+        self.assertEqual(run["sources"][0]["found"], 0)
+        self.assertEqual(len(self.store.load_items("adafruit-learn")), 2)
+
+    def test_blocked_source_is_logged(self):
+        run, _ = self.run_once(FakeResponse(403, "forbidden"))
+        self.assertIn("403", run["sources"][0]["stopped"])
+
+    def test_rejected_ids_are_skipped_and_hidden(self):
+        self.run_once(FakeResponse(200, fixture("adafruit_guides.json")))
+        some_id = next(iter(self.store.load_items("adafruit-learn")))
+        (self.data_dir / "rejected.json").write_text(json.dumps({"rejected": {some_id: "test"}}))
+        out = self.data_dir / "site"
+        self.assertEqual(build_site_data(self.store, out), 1)
+        catalog = json.loads((out / "catalog.json").read_text())
+        self.assertEqual(catalog["count"], 1)
+        self.assertNotIn(some_id, [i["id"] for i in catalog["items"]])
+        self.assertIn("adafruit-learn", catalog["sources"])
+        self.assertTrue(catalog["categories"])

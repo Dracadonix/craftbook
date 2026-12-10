@@ -1,54 +1,43 @@
 # Craftbook
 
-Responsive, multi-user Django website for discovering, learning, organizing and tracking creative hobbies (fiber arts, cooking/baking, building/making, models/LEGO, other crafts). The owner is learning software development: explain decisions in plain English and build incrementally.
+Free, ad-free, account-free website for discovering and tracking creative hobby projects (fiber arts, cooking/baking, building/making, models/LEGO, other crafts). Runs entirely on GitHub: a scraper on GitHub Actions saves project metadata into JSON files in this repo, and a static site on GitHub Pages reads them. The owner (Lime) is learning software development: explain decisions in plain English and build incrementally.
+
+## Direction (changed 2026-12-10, approved by Lime)
+- GitHub only: GitHub Actions + GitHub Pages. No server, no database, no accounts, no monetization.
+- Collect as much *permitted* metadata as possible and keep it in reusable JSON (`data/`), so it can feed later features.
+- Saved projects, notes, statuses and checklists live in the visitor's browser (localStorage). No cross-device sync; backup/restore is a JSON file download.
+- The earlier Django foundation (Phase 1) was removed from main; it remains in git history at commit `ad7f32f`. Its categories (`data/categories.json`) and design system (`docs/css/craftbook.css`) were kept.
 
 ## Hard rules
 - No AI/LLM APIs or AI-dependent features inside Craftbook.
-- Never spend money, create paid accounts, deploy publicly, or add recurring services without explicit approval.
+- Never spend money, create paid accounts, or add recurring services without explicit approval. Free tiers only.
 - Never invent projects, creators, instructions or source links.
 - Never claim a feature works unless it is implemented and tested. Report exactly what was and wasn't tested.
 - Ask before deleting important data, irreversible changes, or changing product direction.
+- Claude merges its own PRs once tests pass (Lime doesn't want to merge).
 
-## Stack
-Python + Django, Django templates, plain CSS, lightweight vanilla JS. SQLite locally, PostgreSQL in production. Secrets via environment variables (`.env`, never committed). Django's test runner. Free/open-source libraries only.
-
-## Layout (Django apps)
-Built so far (Phase 1): `config` (settings split into `base`, `local`, `test`, `production`) · `core` (base layout, design system, home, style guide) · `accounts` (custom User, Profile, UserHobby) · `catalog` (Category, Hobby + seed migration).
-
-Planned: `catalog` also gets Project, Material, Tool, Technique, Tag, Creator, ContentReport · `scraper` Source, ImportRun, ImportedItem, ImportError, parsers · `workspace` SavedProject, ChecklistItem, Milestone, ProgressPhoto · `shelves` (user-facing name "Collections"; `collections` clashes with Python's standard library) Collection, CollectionItem · `library` ReferenceEntry, ReferenceSection.
-
-Templates live in `templates/`, CSS/JS in `static/`. The full plan: https://claude.ai/artifact/UTG6SdAFMmnYuK1Q4ztjPx
-
-## Guidance levels
-Per hobby, users store experience duration and guidance level (Young Punk / Spry Tree / Professional Grandma) separately. Experience never sets guidance. Guidance only changes presentation: content is tagged blocks shown/collapsed by fixed rules. Core steps and safety are always shown at every level.
-
-## Privacy and security
-- Look up private records by id AND `user=request.user`; return 404 otherwise. Never trust a browser-supplied user id.
-- Everything private by default; collections public only when the owner opts in.
-- CSRF on all forms, Django password hashing, validated image uploads with size limits, photos served through ownership-checking views.
-- Every ownership rule gets a test that tries access as a second user.
+## Layout
+- `scraper/` Python package. `fetch.py` (polite HTTP: robots.txt, delays, request limits, conditional requests, stops when blocked) · `items.py` (entry shape, URL canonicalization, ids) · `jsonld.py` (Schema.org) · `classify.py` (hobby keyword rules) · `store.py` (data files, merge, duplicates) · `run.py` · `build.py` (writes `docs/data/catalog.json`) · `sources/` (one parser class per kind of site, registered by key).
+- `data/sources.json` approved sources (only `enabled: true` are contacted) · `data/categories.json` · `data/projects/<source>.json` every entry ever found · `data/runs.json` run log with errors and duplicates · `data/http-cache.json` ETags · `data/rejected.json` ids never to show.
+- `docs/` the website (GitHub Pages serves this folder): `index.html`, `js/app.js`, `css/craftbook.css`, `data/catalog.json` (generated; don't edit by hand).
+- `tests/` unittest, with saved HTML/JSON in `tests/fixtures/`. Tests never touch live sites.
+- `.github/workflows/tests.yml` (tests on PRs) · `scrape.yml` (weekly + manual + on scraper changes; opens a data PR).
 
 ## Scraper rules
-- Runs only as a management command / background job, never inside a web request.
-- Only approved, enabled Sources; discover only from each source's configured listing pages/sitemaps. Not a general crawler.
-- Respect robots.txt and site terms. Never bypass logins, paywalls, CAPTCHAs or anti-bot measures; stop the run if blocked.
+- Runs only on GitHub Actions or a person's computer, never from the website.
+- Only approved, enabled sources; discover only from each source's configured category pages, API or sitemap. Not a general crawler.
+- Respect robots.txt and site terms (record what you checked in `permission_notes`). Never bypass logins, paywalls, CAPTCHAs or anti-bot measures; stop the source if blocked.
 - Per-source delay and request limits; conditional requests to skip unchanged pages.
-- JSON-LD/Schema.org first, then source-specific parser classes (one per site, registered by key).
-- Store metadata + attribution + link only. No full instructions, recipes, patterns, PDFs or images unless authorized.
-- Canonicalize URLs, detect duplicates, log errors per run.
-- Every item enters the review queue as pending; nothing is published without admin approval.
-- Tests use saved HTML fixtures, never live sites.
+- JSON-LD/Schema.org first, then source-specific parser classes.
+- Store metadata + attribution + link only: title, short summary (≤400 chars), creator, URL, hobby, difficulty, time, servings, materials/ingredients, tools, tags, image *link*. Never store method/instruction steps, full patterns, PDFs or image files.
+- Merging never deletes entries; blank new values never overwrite saved ones. Duplicates are reported, not removed.
+- Review = the data pull request. Nothing reaches the site until it is merged.
 
 ## Design
-Mobile-first, warm "personal library" look, restrained colors, readable line lengths on desktop. Semantic HTML, keyboard navigation, visible focus, labeled controls, good contrast, alt text, no hover-only actions.
-
-## Working practice
-Build phases in order (1 Foundation, 2 Accounts, 3 Catalog + scraper, 4 Workspace, 5 Collections + library, 6 Polish, 7 Deployment prep). Run tests after each phase. Give run commands and manual test steps. Keep this file and README current.
+Mobile-first, warm "personal library" look, restrained colors, readable line lengths. Semantic HTML, keyboard navigation, visible focus, labeled controls, good contrast, no hover-only actions. Insert data with `textContent`, never `innerHTML`; only link `http(s)` URLs.
 
 ## Commands
-- Install: `python -m venv .venv`, activate it, `pip install -r requirements.txt`
-- Database: `python manage.py migrate`
-- Run: `python manage.py runserver` → http://127.0.0.1:8000 (style guide at `/style-guide/`)
-- Tests: `python manage.py test` (uses `config.settings.test` automatically)
-- Admin user: `python manage.py createsuperuser`
-- Production check: `python manage.py check --deploy --settings=config.settings.production`
+- Install: `python -m venv .venv`, activate, `pip install -r requirements.txt`
+- Tests: `python -m unittest discover -s tests -t .`
+- Collect: `python -m scraper run` (or `--source KEY`); rebuild site data only: `python -m scraper build`; summary: `python -m scraper status`
+- Preview the site: `python -m http.server -d docs` → http://127.0.0.1:8000

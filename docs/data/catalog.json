@@ -1,0 +1,157 @@
+{
+ "count": 0,
+ "sources": {
+  "wikibooks-cookbook": {
+   "name": "Wikibooks Cookbook",
+   "homepage": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents",
+   "license": "CC BY-SA 4.0 (Wikibooks text license)"
+  },
+  "adafruit-learn": {
+   "name": "Adafruit Learning System",
+   "homepage": "https://learn.adafruit.com/",
+   "license": "Adafruit owns the guides. Craftbook stores only the title, short summary, author, link and image link."
+  },
+  "example-jsonld-site": {
+   "name": "Example: any site with Schema.org data",
+   "homepage": "https://example.com/",
+   "license": "Check the site's terms first."
+  }
+ },
+ "categories": [
+  {
+   "slug": "fiber-arts",
+   "name": "Fiber arts",
+   "hobbies": [
+    {
+     "slug": "crochet",
+     "name": "Crochet"
+    },
+    {
+     "slug": "knitting",
+     "name": "Knitting"
+    },
+    {
+     "slug": "embroidery",
+     "name": "Embroidery"
+    },
+    {
+     "slug": "cross-stitch",
+     "name": "Cross-stitch"
+    },
+    {
+     "slug": "sewing",
+     "name": "Sewing"
+    },
+    {
+     "slug": "weaving",
+     "name": "Weaving"
+    }
+   ]
+  },
+  {
+   "slug": "cooking-and-baking",
+   "name": "Cooking and baking",
+   "hobbies": [
+    {
+     "slug": "cooking",
+     "name": "Cooking"
+    },
+    {
+     "slug": "baking",
+     "name": "Baking"
+    },
+    {
+     "slug": "breadmaking",
+     "name": "Breadmaking"
+    },
+    {
+     "slug": "cake-decorating",
+     "name": "Cake decorating"
+    },
+    {
+     "slug": "food-preservation",
+     "name": "Food preservation"
+    }
+   ]
+  },
+  {
+   "slug": "building-and-making",
+   "name": "Building and making",
+   "hobbies": [
+    {
+     "slug": "woodworking",
+     "name": "Woodworking"
+    },
+    {
+     "slug": "diy",
+     "name": "DIY"
+    },
+    {
+     "slug": "electronics",
+     "name": "Electronics"
+    },
+    {
+     "slug": "miniatures",
+     "name": "Miniatures"
+    },
+    {
+     "slug": "jewelry",
+     "name": "Jewelry"
+    }
+   ]
+  },
+  {
+   "slug": "models-and-construction",
+   "name": "Models and construction",
+   "hobbies": [
+    {
+     "slug": "lego",
+     "name": "LEGO"
+    },
+    {
+     "slug": "lego-mocs",
+     "name": "LEGO MOCs"
+    },
+    {
+     "slug": "scale-models",
+     "name": "Scale models"
+    },
+    {
+     "slug": "model-kits",
+     "name": "Model kits"
+    },
+    {
+     "slug": "dioramas",
+     "name": "Dioramas"
+    }
+   ]
+  },
+  {
+   "slug": "other-crafts",
+   "name": "Other crafts",
+   "hobbies": [
+    {
+     "slug": "pottery",
+     "name": "Pottery"
+    },
+    {
+     "slug": "ceramics",
+     "name": "Ceramics"
+    },
+    {
+     "slug": "painting",
+     "name": "Painting"
+    },
+    {
+     "slug": "drawing",
+     "name": "Drawing"
+    },
+    {
+     "slug": "paper-crafts",
+     "name": "Paper crafts"
+    }
+   ]
+  }
+ ],
+ "items": []
+}

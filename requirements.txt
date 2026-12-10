@@ -1,3 +1,4 @@
-# Django 5.2 is a long-term support release (security fixes until April 2028).
-Django>=5.2,<5.3
-python-dotenv>=1.0,<2
+# Libraries for the scraper (the website itself needs nothing installed).
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+lxml>=5.0
