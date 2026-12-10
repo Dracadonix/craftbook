@@ -300,6 +300,28 @@
       ? total.toLocaleString() + " projects"
       : lastResults.length.toLocaleString() + " of " + total.toLocaleString() + " projects match";
     $("#show-more").hidden = lastResults.length <= shown;
+    updateElsewhere();
+  }
+
+  /* Search links to Ravelry, DROPS and Lion Brand, for the yarn crafts.
+     These are just links to each site's own search page; nothing is fetched. */
+  var YARN_HOBBIES = { knitting: true, crochet: true };
+  function updateElsewhere() {
+    var cat = $("#f-category").value, hobby = $("#f-hobby").value;
+    var q = $("#q").value.trim();
+    var show = YARN_HOBBIES[hobby] || (!hobby && cat === "fiber-arts") ||
+      (!hobby && !cat && /\b(knit|crochet|yarn|amigurumi|granny square)/i.test(q));
+    $("#elsewhere").hidden = !show;
+    if (!show) return;
+    var term = q || (YARN_HOBBIES[hobby] ? hobby : "");
+    var enc = encodeURIComponent(term);
+    $("#elsewhere-hint").textContent = term
+      ? "Search these sites for “" + term + "”. They open in a new tab."
+      : "Browse these sites' pattern collections. They open in a new tab.";
+    $("#elsewhere-ravelry").href = "https://www.ravelry.com/patterns/search#query=" + enc +
+      (YARN_HOBBIES[hobby] ? "&craft=" + hobby : "");
+    $("#elsewhere-drops").href = "https://www.garnstudio.com/search.php?action=search&lang=en&w=" + enc;
+    $("#elsewhere-lionbrand").href = term ? "https://www.lionbrand.com/search?q=" + enc : "https://www.lionbrand.com/collections/knit-crochet-patterns-kits";
   }
 
   /* ---------------- My projects ---------------- */

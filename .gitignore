@@ -13,3 +13,6 @@ env/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Temporary files from collection runs
+build/

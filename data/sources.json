@@ -272,6 +272,35 @@
       }
     },
     {
+      "key": "community-suggestions",
+      "name": "Community suggestions",
+      "parser": "github_issue_suggestions",
+      "enabled": true,
+      "homepage": "https://github.com/Dracadonix/craftbook/issues?q=label%3Asuggestion",
+      "license": "Links suggested by visitors through the project's GitHub issue form. Craftbook stores only the link, name, designer, hobby and the visitor's own short description.",
+      "permission_notes": "No site is contacted: visitors type the details themselves, and the collection workflow reads approved issues (labels 'suggestion' + 'approved') with GitHub's API. A reviewer checks each link before adding 'approved'; the data pull request is the second check.",
+      "delay_seconds": 0,
+      "max_requests_per_run": 0,
+      "settings": {
+        "inbox_path": "build/suggestions.json",
+        "project_type": "pattern",
+        "allowed_hobbies": [
+          "knitting",
+          "crochet",
+          "embroidery",
+          "cross-stitch",
+          "sewing",
+          "weaving",
+          "lacemaking",
+          "cooking",
+          "baking",
+          "breadmaking",
+          "cake-decorating",
+          "food-preservation"
+        ]
+      }
+    },
+    {
       "key": "example-jsonld-site",
       "name": "Example: any site with Schema.org data",
       "parser": "jsonld_sitemap",

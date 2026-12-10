@@ -9,6 +9,10 @@ Everything runs on GitHub, for free:
 - **The website** (`docs/`) is plain HTML, CSS and JavaScript served by **GitHub Pages**. It reads `docs/data/catalog.json` and does search and filtering in your browser.
 - **My projects** (statuses, notes, dates, materials checklist) are stored in your browser's local storage. Use *Download backup* / *Load backup* to move them between devices.
 
+## Suggesting a project
+
+Visitors can suggest a free pattern, recipe or guide with the [suggestion form](https://github.com/Dracadonix/craftbook/issues/new?template=suggest-a-project.yml) (free GitHub account needed). To accept one, add the `approved` label to the issue. That starts a short collection run, and the suggestion arrives in the data pull request like everything else. Close the issue as "not planned" to turn it down.
+
 ## Where the projects come from
 
 Craftbook covers **fiber arts** (crochet, knitting, embroidery, cross-stitch, sewing, weaving, lacemaking), **cooking and baking** (recipes are grouped by region and cuisine, e.g. Asian → Japanese, when their categories or title say where they're from; recipes with an ingredient list are also checked for the nine most common allergens, as a helper only), and **electronics** (Adafruit guides).

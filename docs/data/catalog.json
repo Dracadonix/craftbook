@@ -26,6 +26,11 @@
    "homepage": "https://learn.adafruit.com/",
    "license": "Adafruit owns the guides. Craftbook stores only the title, short summary, author, link and image link."
   },
+  "community-suggestions": {
+   "name": "Community suggestions",
+   "homepage": "https://github.com/Dracadonix/craftbook/issues?q=label%3Asuggestion",
+   "license": "Links suggested by visitors through the project's GitHub issue form. Craftbook stores only the link, name, designer, hobby and the visitor's own short description."
+  },
   "example-jsonld-site": {
    "name": "Example: any site with Schema.org data",
    "homepage": "https://example.com/",

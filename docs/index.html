@@ -81,6 +81,18 @@
         <button class="button button--quiet" type="reset">Clear filters</button>
       </form>
 
+      <p class="suggest-line">Know a great free pattern or recipe? <a href="https://github.com/Dracadonix/craftbook/issues/new?template=suggest-a-project.yml" target="_blank" rel="noopener">Suggest a project</a> <span class="muted">(needs a free GitHub account; every suggestion is checked before it appears)</span></p>
+
+      <aside class="elsewhere" id="elsewhere" aria-labelledby="elsewhere-title" hidden>
+        <h2 class="h4" id="elsewhere-title">Find more yarn patterns elsewhere</h2>
+        <p class="hint" id="elsewhere-hint"></p>
+        <ul class="elsewhere__links">
+          <li><a id="elsewhere-ravelry" target="_blank" rel="noopener">Ravelry</a> <span class="muted">(free account needed)</span></li>
+          <li><a id="elsewhere-drops" target="_blank" rel="noopener">DROPS Design</a> <span class="muted">(free patterns)</span></li>
+          <li><a id="elsewhere-lionbrand" target="_blank" rel="noopener">Lion Brand</a></li>
+        </ul>
+      </aside>
+
       <p class="results-status" id="results-status" role="status" aria-live="polite">Loading projects…</p>
       <ul class="card-grid card-list" id="results"></ul>
       <div class="button-row more-row">
@@ -116,6 +128,8 @@
       <p>A small program collects titles, short summaries, creators and links from a short list of approved sources that allow it. It respects each site’s robots.txt, goes slowly, and never copies full instructions, patterns or photos. To make a project, follow the link to the original creator.</p>
       <ul id="about-sources"></ul>
       <p class="muted" id="about-updated"></p>
+      <h2>Suggest a project</h2>
+      <p>Found a free pattern, recipe or guide that belongs here? <a href="https://github.com/Dracadonix/craftbook/issues/new?template=suggest-a-project.yml" target="_blank" rel="noopener">Fill in the suggestion form</a> on GitHub (a free GitHub account is needed). Share the link only, not the pattern itself. Each suggestion is checked before it is added.</p>
       <h2>Something wrong?</h2>
       <p>If an entry shouldn’t be here, open an issue on the project’s GitHub page and it will be removed.</p>
     </section>
