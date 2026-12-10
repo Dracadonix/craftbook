@@ -116,6 +116,106 @@
       }
     },
     {
+      "key": "internet-archive",
+      "name": "Internet Archive",
+      "parser": "internet_archive_search",
+      "enabled": true,
+      "homepage": "https://archive.org/",
+      "license": "Public domain only: published in or before 1930, or marked public domain by the uploader.",
+      "permission_notes": "Checked 2026-12-10. robots.txt only disallows /control/ and /report/. advancedsearch.php is the Archive's public search API. Lime asked for items that aren't under copyright only, so the query and parser keep items published in or before 1930 (US public domain) or with a public-domain licence URL, and skip lending-library collections. Only catalog metadata, the item link and the Archive's own thumbnail link are stored.",
+      "delay_seconds": 3.0,
+      "max_requests_per_run": 80,
+      "settings": {
+        "max_year": 1930,
+        "rows": 500,
+        "max_pages_per_query": 6,
+        "project_type": "book",
+        "queries": [
+          {
+            "hobby": "knitting",
+            "terms": [
+              "knitting"
+            ]
+          },
+          {
+            "hobby": "crochet",
+            "terms": [
+              "crocheting",
+              "crochet"
+            ]
+          },
+          {
+            "hobby": "embroidery",
+            "terms": [
+              "embroidery",
+              "needlework",
+              "fancy work"
+            ]
+          },
+          {
+            "hobby": "cross-stitch",
+            "terms": [
+              "cross-stitch",
+              "cross stitch"
+            ]
+          },
+          {
+            "hobby": "lacemaking",
+            "terms": [
+              "lace and lace making",
+              "tatting",
+              "lace making"
+            ]
+          },
+          {
+            "hobby": "sewing",
+            "terms": [
+              "sewing",
+              "dressmaking",
+              "quilting",
+              "quilts"
+            ]
+          },
+          {
+            "hobby": "weaving",
+            "terms": [
+              "weaving",
+              "hand weaving",
+              "spinning"
+            ]
+          },
+          {
+            "hobby": "cooking",
+            "terms": [
+              "cooking",
+              "cookery"
+            ]
+          },
+          {
+            "hobby": "baking",
+            "terms": [
+              "baking",
+              "cake",
+              "confectionery"
+            ]
+          },
+          {
+            "hobby": "breadmaking",
+            "terms": [
+              "bread"
+            ]
+          },
+          {
+            "hobby": "food-preservation",
+            "terms": [
+              "canning and preserving",
+              "food -- preservation"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "key": "example-jsonld-site",
       "name": "Example: any site with Schema.org data",
       "parser": "jsonld_sitemap",
