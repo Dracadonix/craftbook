@@ -1,0 +1,47 @@
+{
+ "runs": [
+  {
+   "started": "2026-12-10T07:33:02Z",
+   "finished": "2026-12-10T07:56:55Z",
+   "sources": [
+    {
+     "source": "wikibooks-cookbook",
+     "requests": 641,
+     "found": 3812,
+     "new": 3812,
+     "updated": 0,
+     "unchanged": 0,
+     "rejected": 0,
+     "total_saved": 3812,
+     "stopped": null,
+     "errors": [
+      {
+       "url": null,
+       "error": "stopped listing after 40 category pages; 484 not visited this run"
+      }
+     ],
+     "error_count": 1
+    },
+    {
+     "source": "adafruit-learn",
+     "requests": 2,
+     "found": 3427,
+     "new": 3427,
+     "updated": 0,
+     "unchanged": 0,
+     "rejected": 0,
+     "total_saved": 3427,
+     "stopped": null,
+     "errors": [],
+     "error_count": 0
+    }
+   ],
+   "duplicates": [
+    [
+     "1ba76522f961",
+     "49362d1052db"
+    ]
+   ]
+  }
+ ]
+}
