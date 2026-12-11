@@ -284,6 +284,32 @@
       }
     },
     {
+      "key": "nhlbi-recipes",
+      "name": "NHLBI Healthy Eating Recipes",
+      "parser": "nhlbi_recipes",
+      "enabled": true,
+      "homepage": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes",
+      "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+      "permission_notes": "Checked 2026-12-11. US federal works are public domain (17 U.S.C. 105). robots.txt (www.nhlbi.nih.gov) has no Crawl-delay and doesn't block /health/ pages; it blocks /search, /node/*, /resources?* and similar, which we never visit. About 54 recipes, each with nutrition facts per serving. Cooking steps are not stored. Lime asked for high-protein / low-calorie recipes using real nutrition facts only (no estimates).",
+      "delay_seconds": 3.0,
+      "max_requests_per_run": 90,
+      "settings": {
+        "base_url": "https://www.nhlbi.nih.gov",
+        "recipe_path": "/health/heart-healthy-living/healthy-foods/healthy-eating-recipes",
+        "max_listing_pages": 10,
+        "max_detail_pages": 80,
+        "default_hobby": "cooking",
+        "allowed_hobbies": [
+          "cooking",
+          "baking",
+          "breadmaking",
+          "cake-decorating",
+          "food-preservation"
+        ],
+        "modern_since": 2000
+      }
+    },
+    {
       "key": "community-suggestions",
       "name": "Community suggestions",
       "parser": "github_issue_suggestions",
