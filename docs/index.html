@@ -60,6 +60,10 @@
             <select id="f-cuisine" name="cuisine"><option value="">All cuisines</option></select>
           </div>
           <div class="field">
+            <label for="f-era">Era</label>
+            <select id="f-era" name="era"><option value="">All eras</option></select>
+          </div>
+          <div class="field">
             <label for="f-source">Source</label>
             <select id="f-source" name="source"><option value="">All sources</option></select>
           </div>
@@ -76,12 +80,19 @@
           <input id="f-materials" name="materials" type="checkbox">
           <label for="f-materials">Only show entries with a materials or ingredients list</label>
         </div>
+        <fieldset class="diet-filter" id="diet-filter" hidden>
+          <legend>Diet</legend>
+          <div class="check-row">
+            <div class="field field--check"><input id="diet-milk" type="checkbox" data-allergen="milk"><label for="diet-milk">Dairy-free</label></div>
+            <div class="field field--check"><input id="diet-wheat" type="checkbox" data-allergen="wheat"><label for="diet-wheat">Gluten-free</label></div>
+          </div>
+        </fieldset>
         <details class="allergen-filter" id="allergen-filter" hidden>
           <summary>Allergens</summary>
           <fieldset>
           <legend>Leave out recipes with</legend>
           <div class="check-grid" id="allergen-options"></div>
-          <p class="hint">Only shows recipes whose ingredient list could be checked. Allergens are found by matching ingredient names, so always check the original recipe and labels.</p>
+          <p class="hint">Shows only recipes whose ingredient list could be checked, or that the source files as gluten-free or vegan. Recipes with ingredients that often hide an allergen (like oats, stock cubes or margarine) are left out too. This works by matching ingredient names, so always check the original recipe and product labels.</p>
           </fieldset>
         </details>
         <button class="button button--quiet" type="reset">Clear filters</button>
@@ -154,7 +165,10 @@
       <h2 class="card__title h3"><a class="card__link" rel="noopener" target="_blank"></a></h2>
       <p class="card__meta"></p>
       <p class="card__label card__cuisine"></p>
+      <p class="card__label card__era"></p>
       <p class="card__label card__allergens"></p>
+      <p class="card__label card__may"></p>
+      <p class="card__label card__free"></p>
       <p class="card__desc"></p>
       <ul class="tag-list"></ul>
       <details class="card__details">

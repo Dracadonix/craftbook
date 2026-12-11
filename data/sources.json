@@ -9,18 +9,21 @@
       "enabled": true,
       "homepage": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents",
       "license": "CC BY-SA 4.0 (Wikibooks text license)",
-      "permission_notes": "Wikibooks text is openly licensed (CC BY-SA) and may be reused with attribution. Only the public /wiki/ pages are read, which robots.txt allows. The scraper still checks robots.txt before every request. Category:Recipes_by_origin (about 160 category pages, checked 2026-12-10) is listed first so each recipe gets its country/cuisine category as a tag.",
+      "permission_notes": "Wikibooks text is openly licensed (CC BY-SA) and may be reused with attribution. Only the public /wiki/ pages are read, which robots.txt allows. The scraper still checks robots.txt before every request. Category:Recipes_by_origin (about 160 category pages, checked 2026-12-10) is listed first so each recipe gets its country/cuisine category as a tag. 2026-12-11 (Lime asked for more dairy-free and gluten-free recipes): Category:Gluten-free_recipes, Category:Naturally_gluten-free_recipes and Category:Vegan_recipes are listed first and their recipes are read first; 1,200 recipe pages per run at 2 s apart (about 45 minutes).",
       "delay_seconds": 2.0,
-      "max_requests_per_run": 900,
+      "max_requests_per_run": 1500,
       "settings": {
         "base_url": "https://en.wikibooks.org",
         "category_pages": [
+          "/wiki/Category:Gluten-free_recipes",
+          "/wiki/Category:Naturally_gluten-free_recipes",
+          "/wiki/Category:Vegan_recipes",
           "/wiki/Category:Recipes_by_origin",
           "/wiki/Category:Recipes"
         ],
         "title_prefix": "Cookbook:",
-        "max_listing_pages": 220,
-        "max_detail_pages": 600,
+        "max_listing_pages": 260,
+        "max_detail_pages": 1200,
         "default_hobby": "cooking",
         "allowed_hobbies": [
           "cooking",
@@ -33,7 +36,13 @@
         "creator": {
           "name": "Wikibooks contributors",
           "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
-        }
+        },
+        "modern_since": 2003,
+        "priority_tags": [
+          "Gluten-free recipes",
+          "Naturally gluten-free recipes",
+          "Vegan recipes"
+        ]
       }
     },
     {
@@ -99,7 +108,7 @@
       "parser": "drops_patterns",
       "enabled": false,
       "homepage": "https://www.garnstudio.com/",
-      "license": "© DROPS Design A/S. DROPS allows sharing a pattern online with its original picture, materials, name and number; the full pattern may not be reproduced.",
+      "license": "\u00a9 DROPS Design A/S. DROPS allows sharing a pattern online with its original picture, materials, name and number; the full pattern may not be reproduced.",
       "permission_notes": "Checked 2026-12-10. robots.txt only blocks /dropsadmin/, /fpdf/, /phpmailer/ and a few *_open.php pages. The copyright note on every pattern says: 'You can share DROPS patterns online, using the pattern original picture, materials, name and number. But you are NOT ALLOWED to reproduce the complete pattern digitally in any way.' We store name, number, materials, sizes, picture link, DROPS's one-line description and categories, plus the link. Instructions, tension and diagrams are never stored. Photos are linked, never copied or edited. 2026-12-10: the first live run got HTTP 403 Forbidden on the first listing page, so the source is disabled (we don't retry a site that turns us away).",
       "delay_seconds": 5.0,
       "max_requests_per_run": 500,
@@ -238,7 +247,8 @@
           "\\bnaca\\b",
           "\\w \\bv\\. \\w",
           "\\bco\\. v\\."
-        ]
+        ],
+        "dated_by_publication": true
       }
     },
     {
@@ -269,7 +279,8 @@
           "\\bresin print",
           "\\boctoprint\\b"
         ],
-        "force_project_type": "project"
+        "force_project_type": "project",
+        "modern_since": 2012
       }
     },
     {
@@ -333,7 +344,8 @@
         "designs_url": "https://raw.githubusercontent.com/freesewing/freesewing/develop/config/software/designs.json",
         "design_page": "https://freesewing.eu/designs/{key}/",
         "default_hobby": "sewing",
-        "project_type": "pattern"
+        "project_type": "pattern",
+        "modern_since": 2017
       }
     },
     {
@@ -372,7 +384,8 @@
         "creator": {
           "name": "Elena Grandi",
           "url": "https://fiber-patterns.trueelena.org/"
-        }
+        },
+        "modern_since": 2010
       }
     },
     {
@@ -398,7 +411,8 @@
         "creator": {
           "name": "Elena Grandi",
           "url": "https://sewing-patterns.trueelena.org/"
-        }
+        },
+        "modern_since": 2010
       }
     },
     {
@@ -431,7 +445,8 @@
         "creator": {
           "name": "Wikibooks contributors",
           "url": "https://en.wikibooks.org/wiki/Cookbook:Cooking_Techniques"
-        }
+        },
+        "modern_since": 2003
       }
     },
     {
@@ -469,7 +484,8 @@
         "creator": {
           "name": "Wikibooks contributors",
           "url": "https://en.wikibooks.org/wiki/Shelf:Arts_and_crafts"
-        }
+        },
+        "modern_since": 2003
       }
     },
     {

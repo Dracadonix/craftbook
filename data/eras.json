@@ -1,0 +1,87 @@
+{
+ "_about": "Eras for the site's Era filter. Decades come only from real publication years (sources with settings.dated_by_publication, e.g. Internet Archive). Sources whose pages were all written recently (Wikibooks started in 2003, Adafruit Learn in 2012, FreeSewing and Valhalla later) set settings.modern_since, and their entries go under 'Modern (2000s to today)'. Project Gutenberg dates are when the e-book was released, not the book, so Gutenberg entries only get a theme when their title or subjects name it. A theme matches when the publication year is inside `years`, or when one of its `keywords` appears in the title or subjects (if the entry has a year, it must fit `keyword_years`). `year_keywords` only count for entries with a publication year inside `keyword_years` (e.g. 'meatless' means wartime in 1918 but not in a modern vegetarian book). Whole words, case-insensitive.",
+ "themes": [
+  {
+   "key": "victorian",
+   "name": "Victorian era (1837–1901)",
+   "years": [
+    1837,
+    1901
+   ],
+   "keywords": [
+    "victorian"
+   ]
+  },
+  {
+   "key": "wwi",
+   "name": "World War I home front (1914–1918)",
+   "years": null,
+   "keyword_years": [
+    1914,
+    1920
+   ],
+   "keywords": [
+    "world war, 1914-1918",
+    "war time",
+    "wartime",
+    "war-time",
+    "war bread",
+    "war cookery",
+    "war cook book",
+    "war economy",
+    "wheatless",
+    "food conservation",
+    "conservation cook book",
+    "food will win the war",
+    "food administration"
+   ],
+   "year_keywords": [
+    "meatless",
+    "sugarless",
+    "thrift",
+    "economy",
+    "conservation"
+   ]
+  },
+  {
+   "key": "depression",
+   "name": "Great Depression (1929–1939)",
+   "years": [
+    1929,
+    1939
+   ],
+   "keywords": [
+    "great depression",
+    "depression era",
+    "depression-era"
+   ]
+  },
+  {
+   "key": "wwii",
+   "name": "World War II home front (1939–1945)",
+   "years": null,
+   "keyword_years": [
+    1939,
+    1948
+   ],
+   "keywords": [
+    "world war, 1939-1945",
+    "rationing",
+    "ration book",
+    "rationed",
+    "victory garden",
+    "victory cook book",
+    "victory recipes",
+    "war time",
+    "wartime",
+    "war-time"
+   ],
+   "year_keywords": [
+    "meatless",
+    "sugarless",
+    "thrift",
+    "economy"
+   ]
+  }
+ ]
+}

@@ -15,7 +15,7 @@ Visitors can suggest a free pattern, recipe or guide with the [suggestion form](
 
 ## Where the projects come from
 
-Craftbook covers **fiber arts** (crochet, knitting, embroidery, cross-stitch, sewing, weaving, lacemaking), **cooking and baking** (recipes are grouped by region and cuisine, e.g. Asian → Japanese, when their categories or title say where they're from; recipes with an ingredient list are also checked for the nine most common allergens, as a helper only), and **electronics** (Adafruit guides).
+Craftbook covers **fiber arts** (crochet, knitting, embroidery, cross-stitch, sewing, weaving, lacemaking), **cooking and baking** (recipes are grouped by region and cuisine, e.g. Asian → Japanese, when their categories or title say where they're from; recipes with an ingredient list are also checked for the nine most common allergens, with Dairy-free and Gluten-free shortcuts, as a helper only; an Era filter shows decades and periods like the Great Depression, using real publication dates), and **electronics** (Adafruit guides).
 
 
 | Source | What we keep | Why it's allowed |

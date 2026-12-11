@@ -206,9 +206,14 @@ class MediaWikiCategory(BaseSource):
         limit = int(self.settings.get("max_detail_pages", 100))
         detailed = {i for i, old in self.existing.items() if old.get("description")}
 
+        # Recipes in these categories are read first (e.g. gluten-free and vegan, so their
+        # ingredient lists can be checked for allergens).
+        wanted = {t.lower() for t in self.settings.get("priority_tags", [])}
+
         def priority(item_id):
             old = self.existing.get(item_id, {})
-            return (item_id in detailed, old.get("last_checked") or "")
+            tags = {t.lower() for t in items[item_id].get("tags", [])}
+            return (item_id in detailed, not (tags & wanted), old.get("last_checked") or "")
 
         for item_id in sorted(items, key=priority)[:limit]:
             item = items[item_id]

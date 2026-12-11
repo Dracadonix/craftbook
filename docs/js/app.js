@@ -123,6 +123,7 @@
     setupCuisineOptions();
     setupAllergenOptions();
     setupTypeOptions();
+    setupEraOptions();
 
     var form = $("#filters");
     var timer;
@@ -193,6 +194,34 @@
     if (location.hash === "#guides") select.value = "guide";
   }
 
+  /* Era: themes (e.g. Great Depression) and decades, from real publication years only. */
+  var eraNames = {};
+  function setupEraOptions() {
+    var select = $("#f-era");
+    var themeCounts = {}, decadeCounts = {};
+    catalog.items.forEach(function (i) {
+      if (!i.era) return;
+      (i.era.themes || []).forEach(function (t) { themeCounts[t] = (themeCounts[t] || 0) + 1; });
+      if (i.era.decade) decadeCounts[i.era.decade] = (decadeCounts[i.era.decade] || 0) + 1;
+    });
+    var themes = document.createElement("optgroup"); themes.label = "Periods";
+    (catalog.eras || []).forEach(function (t) {
+      eraNames[t.key] = t.name;
+      if (themeCounts[t.key]) themes.appendChild(new Option(t.name + " (" + themeCounts[t.key].toLocaleString() + ")", "t:" + t.key));
+    });
+    if (themes.children.length) select.appendChild(themes);
+    var decades = document.createElement("optgroup"); decades.label = "Published in";
+    Object.keys(decadeCounts).sort(function (a, b) {
+      var ma = a.indexOf("Modern") === 0, mb = b.indexOf("Modern") === 0;
+      if (ma !== mb) return ma ? -1 : 1;
+      return parseInt(b, 10) - parseInt(a, 10);
+    }).forEach(function (d) {
+      decades.appendChild(new Option(d + " (" + decadeCounts[d].toLocaleString() + ")", "d:" + d));
+    });
+    if (decades.children.length) select.appendChild(decades);
+    select.closest(".field").hidden = !select.options.length || select.options.length < 2;
+  }
+
   /* Allergens: tick the ones to avoid. */
   var allergenNames = {};
   function setupAllergenOptions() {
@@ -207,6 +236,14 @@
       wrap.appendChild(input); wrap.appendChild(label); box.appendChild(wrap);
     });
     $("#allergen-filter").hidden = !list.length;
+    $("#diet-filter").hidden = !list.length;
+    // The Diet boxes are shortcuts for the matching allergen boxes.
+    document.querySelectorAll("#diet-filter input").forEach(function (diet) {
+      var twin = $("#allergen-" + diet.dataset.allergen);
+      if (!twin) { diet.closest(".field").hidden = true; return; }
+      diet.addEventListener("change", function () { twin.checked = diet.checked; });
+      twin.addEventListener("change", function () { diet.checked = twin.checked; });
+    });
   }
 
   function avoidedAllergens() {
@@ -227,7 +264,7 @@
     var q = $("#q").value.trim().toLowerCase();
     var words = q ? q.split(/\s+/) : [];
     var cat = $("#f-category").value, hobby = $("#f-hobby").value, source = $("#f-source").value;
-    var cuisine = $("#f-cuisine").value, type = $("#f-type").value;
+    var cuisine = $("#f-cuisine").value, type = $("#f-type").value, era = $("#f-era").value;
     var needMaterials = $("#f-materials").checked;
     var avoid = avoidedAllergens();
     var sort = $("#f-sort").value;
@@ -236,14 +273,21 @@
       if (hobby && i.hobby !== hobby) return false;
       if (source && i.source !== source) return false;
       if (type && i.project_type !== type) return false;
+      if (era) {
+        if (!i.era) return false;
+        if (era.indexOf("t:") === 0 ? (i.era.themes || []).indexOf(era.slice(2)) === -1 : i.era.decade !== era.slice(2)) return false;
+      }
       if (cuisine) {
         if (!i.cuisine) return false;
         if (cuisine.indexOf("r:") === 0 ? i.cuisine.region !== cuisine.slice(2) : i.cuisine.name !== cuisine.slice(2)) return false;
       }
       if (needMaterials && !(i.materials && i.materials.length)) return false;
       if (avoid.length) {
-        if (!i.allergens || !i.allergens.checked) return false;
-        if (avoid.some(function (k) { return i.allergens.found.indexOf(k) !== -1; })) return false;
+        var a = i.allergens;
+        if (!a) return false;
+        var free = a.labelled_free || [];
+        if (!a.checked && !avoid.every(function (k) { return free.indexOf(k) !== -1; })) return false;
+        if (avoid.some(function (k) { return a.found.indexOf(k) !== -1 || (a.may && a.may[k]); })) return false;
       }
       if (!words.length) return true;
       var text = searchText(i);
@@ -289,9 +333,32 @@
       allergenLine.appendChild(el("strong", "Contains: "));
       allergenLine.appendChild(document.createTextNode(al.found.map(function (k) { return allergenNames[k] || k; }).join(", ")));
       allergenLine.classList.add("card__allergens--found");
-    } else if (al && al.checked) {
+    } else if (al && al.checked && !Object.keys(al.may || {}).length) {
       allergenLine.textContent = "No common allergens found in the ingredient list";
     } else allergenLine.remove();
+    var mayLine = $(".card__may", node);
+    var mayKeys = al ? Object.keys(al.may || {}) : [];
+    if (mayKeys.length) {
+      mayLine.appendChild(el("strong", "May contain: "));
+      mayLine.appendChild(document.createTextNode(mayKeys.map(function (k) {
+        return (allergenNames[k] || k) + " (check the " + al.may[k] + ")";
+      }).join(", ")));
+      mayLine.classList.add("card__allergens--found");
+    } else mayLine.remove();
+    var freeLine = $(".card__free", node);
+    var freeKeys = al ? (al.labelled_free || []).filter(function (k) { return k === "milk" || k === "wheat"; }) : [];
+    if (freeKeys.length) {
+      freeLine.textContent = "Listed as " + freeKeys.map(function (k) { return k === "milk" ? "dairy-free" : "gluten-free"; }).join(" and ") +
+        " by " + ((catalog.sources[item.source] || {}).name || "its source");
+    } else freeLine.remove();
+    var eraLine = $(".card__era", node);
+    if (item.era && (item.era.year || (item.era.themes || []).length)) {
+      var bits = [];
+      if (item.era.year) bits.push("Published " + item.era.year);
+      (item.era.themes || []).forEach(function (t) { if (eraNames[t]) bits.push(eraNames[t]); });
+      eraLine.appendChild(el("strong", "Era: "));
+      eraLine.appendChild(document.createTextNode(bits.join(" · ")));
+    } else eraLine.remove();
     var desc = $(".card__desc", node);
     if (item.description) desc.textContent = item.description; else desc.remove();
 

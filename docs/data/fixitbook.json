@@ -90,6 +90,24 @@
   }
  ],
  "allergens": [],
+ "eras": [
+  {
+   "key": "victorian",
+   "name": "Victorian era (1837–1901)"
+  },
+  {
+   "key": "wwi",
+   "name": "World War I home front (1914–1918)"
+  },
+  {
+   "key": "depression",
+   "name": "Great Depression (1929–1939)"
+  },
+  {
+   "key": "wwii",
+   "name": "World War II home front (1939–1945)"
+  }
+ ],
  "cuisines": [],
  "items": []
 }
