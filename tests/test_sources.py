@@ -42,7 +42,9 @@ class WikibooksTests(unittest.TestCase):
             WB + "/wiki/Category:Bread_recipes": FakeResponse(200, fixture("wikibooks_category_bread.html")),
             WB + "/wiki/Cookbook:Apple_Pie": FakeResponse(200, fixture("wikibooks_recipe.html")),
         })
-        source = MediaWikiCategory(source_config("wikibooks-cookbook"), fetcher_for(session))
+        config = source_config("wikibooks-cookbook")
+        config["settings"]["category_pages"] = ["/wiki/Category:Recipes_by_origin", "/wiki/Category:Recipes"]
+        source = MediaWikiCategory(config, fetcher_for(session))
         items = {i["title"]: i for i in source.collect()}
         self.assertEqual(set(items), {"Apple Pie", "Aloo Gobi", "Zucchini Fritters", "Soda Bread"})
         self.assertIn("Bread recipes", items["Soda Bread"]["tags"])
@@ -51,6 +53,21 @@ class WikibooksTests(unittest.TestCase):
         self.assertEqual(items["Apple Pie"]["creator"]["name"], "Wikibooks contributors")
         # three pages had no saved copy (404 in the fake site) and are logged, not fatal
         self.assertEqual(len(source.errors), 3)
+
+    def test_priority_tags_are_detailed_first(self):
+        session = FakeSession({
+            WB + "/wiki/Category:Recipes_by_origin": FakeResponse(200, fixture("wikibooks_category_origin.html")),
+            WB + "/wiki/Category:Indian_recipes": FakeResponse(200, fixture("wikibooks_category_indian.html")),
+            WB + "/wiki/Category:Recipes": FakeResponse(200, fixture("wikibooks_category.html")),
+            WB + "/wiki/Cookbook:Aloo_Gobi": FakeResponse(200, fixture("wikibooks_recipe.html")),
+        })
+        config = source_config("wikibooks-cookbook")
+        config["settings"].update({"category_pages": ["/wiki/Category:Recipes", "/wiki/Category:Recipes_by_origin"],
+                                   "priority_tags": ["Indian recipes"], "max_detail_pages": 1})
+        source = MediaWikiCategory(config, fetcher_for(session))
+        source.collect()
+        detail_calls = [u for u, _ in session.calls if "/wiki/Cookbook:" in u]
+        self.assertEqual(detail_calls, [WB + "/wiki/Cookbook:Aloo_Gobi"])
 
     def test_blocked_mid_run_keeps_what_was_found(self):
         session = FakeSession({

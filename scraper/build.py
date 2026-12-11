@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .allergens import AllergenMatcher, load_allergens
 from .classify import is_excluded
+from .eras import EraMatcher, load_eras
 from .cuisine import CuisineMatcher, load_cuisines
 from .store import DataStore, read_json, write_json
 
@@ -16,7 +17,7 @@ SITE_DATA_DIR = Path(__file__).resolve().parent.parent / "docs" / "data"
 # Fields the website needs. Everything else stays in data/ for later use.
 SITE_FIELDS = ["id", "title", "description", "url", "source", "creator", "category", "hobby",
                "project_type", "difficulty", "estimated_time", "servings", "materials", "tools",
-               "techniques", "tags", "image_url", "first_seen", "cuisine", "allergens"]
+               "techniques", "tags", "image_url", "first_seen", "cuisine", "allergens", "era"]
 FOOD_CATEGORY = "cooking-and-baking"
 SECTIONS = {"craftbook": "catalog.json", "fixitbook": "fixitbook.json"}
 
@@ -43,10 +44,16 @@ def build_site_data(store=None, out_dir=SITE_DATA_DIR):
     matcher = CuisineMatcher(regions)
     allergens = load_allergens(store.dir)
     allergen_matcher = AllergenMatcher(allergens)
+    settings = {s["key"]: s.get("settings", {}) for s in store.sources_config()["sources"]}
+    themes = load_eras(store.dir)
+    era_matcher = EraMatcher(themes)
+    for item in items:
+        st = settings.get(item["source"], {})
+        item["era"] = era_matcher.match(item, bool(st.get("dated_by_publication")), st.get("modern_since"))
     for item in items:
         food = item.get("category") == FOOD_CATEGORY
         item["cuisine"] = matcher.match(item) if food else None
-        item["allergens"] = allergen_matcher.match(item) if food and allergens else None
+        item["allergens"] = allergen_matcher.match(item) if food and allergens and item.get("project_type") == "recipe" else None
     out_dir = Path(out_dir)
     # Each part of the site gets its own file: Craftbook reads catalog.json, Fixitbook
     # (car and motorcycle repair) reads fixitbook.json. A category's "section" decides.
@@ -60,7 +67,8 @@ def build_site_data(store=None, out_dir=SITE_DATA_DIR):
             "sources": sources,
             "categories": cats,
             "allergens": [{"key": a["key"], "name": a["name"]} for a in allergens] if food else [],
-            "cuisines": [{"name": r["name"], "cuisines": [c["name"] for c in r["cuisines"]]} for r in regions] if food else [],
+            "eras": [{"key": t["key"], "name": t["name"]} for t in themes],
+        "cuisines": [{"name": r["name"], "cuisines": [c["name"] for c in r["cuisines"]]} for r in regions] if food else [],
             "items": [{k: item.get(k) for k in SITE_FIELDS} for item in part],
         })
     return len(items)
