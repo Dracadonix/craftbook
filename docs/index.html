@@ -60,6 +60,15 @@
             <select id="f-cuisine" name="cuisine"><option value="">All cuisines</option></select>
           </div>
           <div class="field">
+            <label for="f-nutrition">Nutrition</label>
+            <select id="f-nutrition" name="nutrition">
+              <option value="">Any</option>
+              <option value="protein">High protein (20 g or more per serving)</option>
+              <option value="light">Under 400 calories per serving</option>
+              <option value="both">High protein and under 400 calories</option>
+            </select>
+          </div>
+          <div class="field">
             <label for="f-era">Era</label>
             <select id="f-era" name="era"><option value="">All eras</option></select>
           </div>
@@ -165,6 +174,7 @@
       <h2 class="card__title h3"><a class="card__link" rel="noopener" target="_blank"></a></h2>
       <p class="card__meta"></p>
       <p class="card__label card__cuisine"></p>
+      <p class="card__label card__nutrition"></p>
       <p class="card__label card__era"></p>
       <p class="card__label card__allergens"></p>
       <p class="card__label card__may"></p>

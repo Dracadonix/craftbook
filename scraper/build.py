@@ -17,7 +17,7 @@ SITE_DATA_DIR = Path(__file__).resolve().parent.parent / "docs" / "data"
 # Fields the website needs. Everything else stays in data/ for later use.
 SITE_FIELDS = ["id", "title", "description", "url", "source", "creator", "category", "hobby",
                "project_type", "difficulty", "estimated_time", "servings", "materials", "tools",
-               "techniques", "tags", "image_url", "first_seen", "cuisine", "allergens", "era"]
+               "techniques", "tags", "image_url", "first_seen", "cuisine", "allergens", "era", "nutrition"]
 FOOD_CATEGORY = "cooking-and-baking"
 SECTIONS = {"craftbook": "catalog.json", "fixitbook": "fixitbook.json"}
 

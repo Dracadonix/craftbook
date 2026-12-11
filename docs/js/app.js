@@ -124,6 +124,7 @@
     setupAllergenOptions();
     setupTypeOptions();
     setupEraOptions();
+    $("#f-nutrition").closest(".field").hidden = !catalog.items.some(function (i) { return i.nutrition; });
 
     var form = $("#filters");
     var timer;
@@ -265,6 +266,7 @@
     var words = q ? q.split(/\s+/) : [];
     var cat = $("#f-category").value, hobby = $("#f-hobby").value, source = $("#f-source").value;
     var cuisine = $("#f-cuisine").value, type = $("#f-type").value, era = $("#f-era").value;
+    var nutrition = $("#f-nutrition").value;
     var needMaterials = $("#f-materials").checked;
     var avoid = avoidedAllergens();
     var sort = $("#f-sort").value;
@@ -273,6 +275,15 @@
       if (hobby && i.hobby !== hobby) return false;
       if (source && i.source !== source) return false;
       if (type && i.project_type !== type) return false;
+      if (nutrition) {
+        // Only real nutrition facts printed by the source; nothing is estimated.
+        var n = i.nutrition;
+        if (!n) return false;
+        var protein = typeof n.protein_g === "number" && n.protein_g >= 20;
+        var light = typeof n.calories === "number" && n.calories < 400;
+        if ((nutrition === "protein" || nutrition === "both") && !protein) return false;
+        if ((nutrition === "light" || nutrition === "both") && !light) return false;
+      }
       if (era) {
         if (!i.era) return false;
         if (era.indexOf("t:") === 0 ? (i.era.themes || []).indexOf(era.slice(2)) === -1 : i.era.decade !== era.slice(2)) return false;
@@ -351,6 +362,17 @@
       freeLine.textContent = "Listed as " + freeKeys.map(function (k) { return k === "milk" ? "dairy-free" : "gluten-free"; }).join(" and ") +
         " by " + ((catalog.sources[item.source] || {}).name || "its source");
     } else freeLine.remove();
+    var nutritionLine = $(".card__nutrition", node);
+    var nf = item.nutrition;
+    if (nf && (typeof nf.calories === "number" || typeof nf.protein_g === "number")) {
+      var parts = [];
+      if (typeof nf.calories === "number") parts.push(nf.calories + " calories");
+      if (typeof nf.protein_g === "number") parts.push(nf.protein_g + " g protein");
+      if (typeof nf.carbohydrates_g === "number") parts.push(nf.carbohydrates_g + " g carbs");
+      if (typeof nf.total_fat_g === "number") parts.push(nf.total_fat_g + " g fat");
+      nutritionLine.appendChild(el("strong", "Per serving: "));
+      nutritionLine.appendChild(document.createTextNode(parts.join(" · ")));
+    } else nutritionLine.remove();
     var eraLine = $(".card__era", node);
     if (item.era && (item.era.year || (item.era.themes || []).length)) {
       var bits = [];
