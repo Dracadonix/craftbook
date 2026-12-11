@@ -1,5 +1,5 @@
 {
- "count": 2059,
+ "count": 2069,
  "sources": {
   "wikibooks-cookbook": {
    "name": "Wikibooks Cookbook",
@@ -115,6 +115,316 @@
  ],
  "cuisines": [],
  "items": [
+  {
+   "id": "47a090c9b952",
+   "title": "2018-Present Toyota Corolla Engine Air Filter Replacement",
+   "description": "The following repair guide will present a clear...",
+   "url": "https://www.ifixit.com/Guide/2018-Present+Toyota+Corolla+Engine+Air+Filter+Replacement/170220",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Quoc Nguyen",
+    "url": "https://www.ifixit.com/User/4457846"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 20 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota",
+    "2018-Present Toyota Corolla"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/qExi4An6VWbAuRwb.standard",
+   "first_seen": "2026-12-11T08:33:24Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "d31f02f27aa2",
+   "title": "2017-Present Subaru Impreza Tail Lamp Replacement",
+   "description": "Use this guide to replace your tail lamp or...",
+   "url": "https://www.ifixit.com/Guide/2017-Present+Subaru+Impreza+Tail+Lamp+Replacement/178534",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "belnap89",
+    "url": "https://www.ifixit.com/User/4601529"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 1 hour",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Subaru",
+    "2017-Present Subaru Impreza"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/rTMARwyhHURxQjOU.standard",
+   "first_seen": "2026-12-11T08:33:24Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "7423c04cc3aa",
+   "title": "2015-Present Audi A4 (B9) Engine Replacement",
+   "description": "",
+   "url": "https://www.ifixit.com/Guide/2015-Present+Audi+A4+(B9)+Engine+Replacement/249681",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Riyan Khan",
+    "url": "https://www.ifixit.com/User/6150831"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 55 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Audi",
+    "2015-Present Audi A4 (B9)"
+   ],
+   "image_url": null,
+   "first_seen": "2026-12-11T08:33:24Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "2046fda3d8e3",
+   "title": "2014-Present Kia Soul Side Mirror Replacement",
+   "description": "Use this guide to replace a damaged side view...",
+   "url": "https://www.ifixit.com/Guide/2014-Present+Kia+Soul+Side+Mirror+Replacement/170191",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Alex D",
+    "url": "https://www.ifixit.com/User/4457434"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 45 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Kia",
+    "2014-Present Kia Soul"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/xsSTYkyYKZFuVoMA.standard",
+   "first_seen": "2026-12-11T08:33:24Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "76a9496efa6e",
+   "title": "2013-Present Nissan Sentra Windshield Wiper Blades Replacement",
+   "description": "This guide provides a step-by-step instructions...",
+   "url": "https://www.ifixit.com/Guide/2013-Present+Nissan+Sentra+Windshield+Wiper+Blades+Replacement/169415",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Victor Kwan",
+    "url": "https://www.ifixit.com/User/4445519"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 5 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Nissan",
+    "2013-Present Nissan Sentra"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/te5gZrbNIQMAX2y1.standard",
+   "first_seen": "2026-12-11T08:33:24Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "8247998659ff",
+   "title": "2013-Present Nissan Sentra Lower Control Arm Replacement",
+   "description": "",
+   "url": "https://www.ifixit.com/Guide/2013-Present+Nissan+Sentra+Lower+Control+Arm+Replacement/135239",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "OneTrick",
+    "url": "https://www.ifixit.com/User/3172464"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 1 hour",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Nissan",
+    "2013-Present Nissan Sentra"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/tRuKNAImsMjn4hXr.standard",
+   "first_seen": "2026-12-11T08:33:24Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "2cf6e1fa8359",
+   "title": "2011-Present Ford Explorer Driver Side Front Pillar Trim Replacement",
+   "description": "This step-by-step guide demonstrates how to...",
+   "url": "https://www.ifixit.com/Guide/2011-Present+Ford+Explorer+Driver+Side+Front+Pillar+Trim+Replacement/165777",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Rosa Lopez Catalan",
+    "url": "https://www.ifixit.com/User/4375461"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 40 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Ford",
+    "2011-2019 Ford Explorer"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/taTPVI6OEPjDTXwF.standard",
+   "first_seen": "2026-12-11T08:33:24Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "757866bdc931",
+   "title": "2011-Present Dodge Charger Key Fob Battery Replacement",
+   "description": "Dodge Charger Key fobs are known to have their...",
+   "url": "https://www.ifixit.com/Guide/2011-Present+Dodge+Charger+Key+Fob+Battery+Replacement/171491",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Edgard Zaragoza",
+    "url": "https://www.ifixit.com/User/4474659"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Very easy",
+   "estimated_time": "Up to 10 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Dodge",
+    "2011-Present Dodge Charger"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/bODSHdddh5fLkQqV.standard",
+   "first_seen": "2026-12-11T08:33:24Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "9e469e60d414",
+   "title": "2010-Present Toyota 4Runner Antenna and Antenna Ornament Replacement",
+   "description": "Use this guide to replace a damaged antenna...",
+   "url": "https://www.ifixit.com/Guide/2010-Present+Toyota+4Runner+Antenna+and+Antenna+Ornament+Replacement/224837",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Jacob Medel",
+    "url": "https://www.ifixit.com/User/5638398"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Very easy",
+   "estimated_time": "Up to 10 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota",
+    "2010-Present Toyota 4Runner"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/OyZFa1x3SLySBrQC.standard",
+   "first_seen": "2026-12-11T08:33:24Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "948d2a0f8aa9",
+   "title": "2008-Present Dodge Challenger Windshield Wiper Replacement",
+   "description": "Replacing windshield wipers can be difficult if...",
+   "url": "https://www.ifixit.com/Guide/2008-Present+Dodge+Challenger+Windshield+Wiper+Replacement/174405",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Amy",
+    "url": "https://www.ifixit.com/User/4528377"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Very easy",
+   "estimated_time": "Up to 20 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Dodge",
+    "2008-2023 Dodge Challenger"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/ISTLSR1P6VWZ4aDb.standard",
+   "first_seen": "2026-12-11T08:33:24Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
   {
    "id": "e4c444353b61",
    "title": "2018-Present Toyota Corolla 12V Battery Replacement",
