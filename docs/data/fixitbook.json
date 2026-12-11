@@ -1,5 +1,5 @@
 {
- "count": 2057,
+ "count": 2059,
  "sources": {
   "wikibooks-cookbook": {
    "name": "Wikibooks Cookbook",
@@ -116,6 +116,68 @@
  "cuisines": [],
  "items": [
   {
+   "id": "e4c444353b61",
+   "title": "2018-Present Toyota Corolla 12V Battery Replacement",
+   "description": "If your 2020 Toyota Corolla is struggling to...",
+   "url": "https://www.ifixit.com/Guide/2018+2019+2020+2021+2022+2023+2024+2025+2026+Toyota+Corolla+12V+Battery+Replacement/226153",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Samiullah Mukhlis",
+    "url": "https://www.ifixit.com/User/5595023"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 30 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota",
+    "2018-Present Toyota Corolla"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/UNHQS2QtM4PvW1iU.standard",
+   "first_seen": "2026-12-11T06:24:02Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "6c8ed8617e06",
+   "title": "2010-Present Toyota 4Runner Windshield Wipers Replacement",
+   "description": "In this guide, I will be showing you how to...",
+   "url": "https://www.ifixit.com/Guide/2010-Present+Toyota+4Runner+Windshield+Wipers+Replacement/142464",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Alan Le",
+    "url": "https://www.ifixit.com/User/3891714"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Very easy",
+   "estimated_time": "Up to 10 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota",
+    "2010-Present Toyota 4Runner"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/QVXLkUELLmuLKJYX.standard",
+   "first_seen": "2026-12-11T06:24:02Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
    "id": "52b8b460985f",
    "title": "Verification of the car's air-conditioning. Did it lose its refrigerant gas? Chevrolet Aveo.",
    "description": "",
@@ -143,7 +205,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "a14fadc5db26",
@@ -173,7 +236,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "77997e1454e3",
@@ -203,7 +267,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "eaad105e56dd",
@@ -233,7 +298,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "5673dfe86513",
@@ -262,7 +328,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "f36b8a07e79e",
@@ -292,7 +359,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "8635550a0ce9",
@@ -321,7 +389,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "813300476eca",
@@ -351,7 +420,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "d813404ddd96",
@@ -380,7 +450,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "e3dfca23fee6",
@@ -410,7 +481,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "44fb144669b9",
@@ -440,7 +512,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "c112c8ecf567",
@@ -470,7 +543,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "27efe060b8b8",
@@ -500,7 +574,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "e1b51575aaef",
@@ -530,7 +605,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "ac7af52b2007",
@@ -560,7 +636,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "f4891570d23c",
@@ -590,7 +667,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "a602d19857dd",
@@ -620,7 +698,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "6b3e182f4bce",
@@ -650,7 +729,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "1582d2a6fef6",
@@ -680,7 +760,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "0050768c7615",
@@ -710,7 +791,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "2960fb24f80c",
@@ -740,7 +822,8 @@
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
-   "era": null
+   "era": null,
+   "nutrition": null
   },
   {
    "id": "08ccf9e6779b",
