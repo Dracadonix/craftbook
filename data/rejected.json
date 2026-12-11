@@ -1,4 +1,9 @@
 {
   "_about": "Project ids you never want in Craftbook. The scraper skips these forever. Add an id with a short reason.",
-  "rejected": {}
+  "rejected": {
+    "7490928c39c1": "Fixitbook: equipment catalogue, not a repair manual (Lime, 2026-12-11)",
+    "2e502c457169": "Fixitbook: garage business book, not a repair manual (Lime, 2026-12-11)",
+    "b286d5461687": "Fixitbook: a photograph, not a repair manual (Lime, 2026-12-11)",
+    "184b0bc3a805": "Fixitbook: fire-safety report, not a repair manual (Lime, 2026-12-11)"
+  }
 }
