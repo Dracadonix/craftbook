@@ -36,12 +36,17 @@ def _number(pattern, text):
     return float(match.group(1)) if match else None
 
 
-def parse_listing(html_text, base_url, recipe_path):
-    """Return (recipe_urls, next_page_urls) from a listing page."""
+def parse_listing(html_text, base_url, recipe_path, page_url=None):
+    """Return (recipe_urls, next_page_urls) from a listing page.
+
+    Links are resolved against the listing page's own address, because the
+    live site writes its page links as "?page=1" (relative to the page).
+    """
     soup = BeautifulSoup(html_text, "lxml")
     recipes, pages = [], []
+    page_url = page_url or urljoin(base_url, recipe_path)
     for link in soup.find_all("a", href=True):
-        url = urljoin(base_url, link["href"]).split("#", 1)[0]
+        url = urljoin(page_url, link["href"]).split("#", 1)[0]
         parts = urlsplit(url)
         if parts.netloc and parts.netloc != urlsplit(base_url).netloc:
             continue
@@ -55,9 +60,19 @@ def parse_listing(html_text, base_url, recipe_path):
 
 def parse_recipe(html_text):
     soup = BeautifulSoup(html_text, "lxml")
-    for tag in soup(["script", "style", "nav", "header", "footer"]):
+    for tag in soup(["script", "style", "nav", "footer"]):
         tag.decompose()
-    h1 = soup.find("h1")
+    # Remove the site's own header, but not a <header> that holds the recipe
+    # name, times and servings (the live pages put those inside one).
+    for tag in soup.find_all("header"):
+        if not tag.find("h1") or tag.get("role") == "banner":
+            tag.decompose()
+    # The live pages have two <h1>s: "Healthy Eating Recipes" (the section)
+    # and then the recipe's name. Use the last one that isn't the section name.
+    names = [h.get_text(" ", strip=True) for h in soup.find_all("h1")]
+    names = [n for n in names if n and n.lower() != "healthy eating recipes"]
+    h1_text = names[-1] if names else None
+    h1 = soup.find(lambda t: t.name == "h1" and t.get_text(" ", strip=True) == h1_text) if h1_text else None
     meta = soup.find("meta", attrs={"name": "description"}) or soup.find("meta", attrs={"property": "og:description"})
     image = soup.find("meta", attrs={"property": "og:image"})
     text = soup.get_text(" ", strip=True)
@@ -73,7 +88,7 @@ def parse_recipe(html_text):
 
     nutrition = {}
     facts = text
-    start = re.search(r"nutrition", text, re.IGNORECASE)
+    start = re.search(r"nutrition(?:al)? facts", text, re.IGNORECASE) or re.search(r"nutrition", text, re.IGNORECASE)
     if start:
         facts = text[start.start():]
     for key, pattern in NUTRIENTS.items():
@@ -81,14 +96,22 @@ def parse_recipe(html_text):
         if value is not None:
             nutrition[key] = int(value) if value.is_integer() else value
 
-    servings = re.search(r"\b(?:servings?|serves|yield)\b\s*:?\s*(\d+)", text, re.IGNORECASE)
+    servings = (re.search(r"\b(?:servings?|serves|yields?)\b\s*:?\s*(\d+)", text, re.IGNORECASE)
+                or re.search(r"\b(\d+)\s+servings\b", text, re.IGNORECASE))
     prep = re.search(r"prep(?:aration)? time\s*:?\s*(\d+\s*(?:minutes?|hours?))", text, re.IGNORECASE)
     cook = re.search(r"cook(?:ing)? time\s*:?\s*(\d+\s*(?:minutes?|hours?))", text, re.IGNORECASE)
     times = [f"Prep {prep.group(1)}" if prep else None, f"cook {cook.group(1)}" if cook else None]
     credit = re.search(r"\b(?i:source)\s*:?\s*([A-Z][\w' ,&-]{3,60}?)(?:\s{2,}|$|\.|\bshare\b)", text)
+    description = meta.get("content") if meta else None
+    if not description and h1:
+        # The live pages have no meta description; the one-line summary is
+        # the first paragraph after the recipe name.
+        para, first_h2 = h1.find_next("p"), h1.find_next(["h2", "h3"])
+        if para and (first_h2 is None or para in first_h2.find_all_previous("p")):
+            description = para.get_text(" ", strip=True)[:400] or None
     return {
-        "title": h1.get_text(" ", strip=True) if h1 else None,
-        "description": meta.get("content") if meta else None,
+        "title": h1_text,
+        "description": description,
         "image_url": image.get("content") if image else None,
         "materials": ingredients,
         "servings": servings.group(1) if servings else None,
@@ -116,16 +139,20 @@ class NhlbiRecipes(BaseSource):
                 response = self.fetch(url, conditional=False)
                 if not response:
                     continue
-                recipes, pages = parse_listing(response.text, base, path)
+                recipes, pages = parse_listing(response.text, base, path, page_url=url)
                 recipe_urls.extend(u for u in recipes if u not in recipe_urls)
                 queue.extend(p for p in pages if p not in seen_pages)
             items = []
+            by_url = {i.get("url"): i for i in self.existing.values()}
             for url in recipe_urls[: int(self.settings.get("max_detail_pages", 100))]:
-                response = self.fetch(url)
+                old = by_url.get(url)
+                # Entries saved by the first version of this parser got the
+                # section heading as their title; read those pages again in full.
+                stale = bool(old) and (old.get("title") or "").lower() == "healthy eating recipes"
+                response = self.fetch(url, conditional=not stale)
                 if response is False:
                     continue
                 if response is None:
-                    old = next((i for i in self.existing.values() if i.get("url") == url), None)
                     if old:
                         items.append(dict(old))
                     continue
