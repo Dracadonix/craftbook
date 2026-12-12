@@ -1,0 +1,2705 @@
+{
+ "source": "nhlbi-recipes",
+ "source_name": "NHLBI Healthy Eating Recipes",
+ "homepage": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes",
+ "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+ "count": 54,
+ "items": [
+  {
+   "id": "afd9eff8a7e5",
+   "title": "20-Minute Chicken Creole",
+   "description": "This quick Southern-style dish contains no added fat and very little added salt in its spicy tomato sauce.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/20-minute-chicken-creole",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 20 minutes",
+   "servings": "4",
+   "materials": [
+    "12 oz boneless, skinless chicken breast, cut into thin strips",
+    "1 C canned whole peeled tomatoes, chopped",
+    "1 C chili sauce (look for lowest sodium version)",
+    "1½ C green bell pepper, rinsed and chopped",
+    "1½ C celery, rinsed and chopped",
+    "¼ C onion, chopped",
+    "1 Tbsp garlic, minced (about 2–3 cloves)",
+    "1 Tbsp fresh basil, rinsed, dried, and chopped (or 1 tsp dried)",
+    "1 Tbsp fresh parsley, rinsed, dried, and chopped (or 1 tsp dried)",
+    "¼ tsp crushed red pepper",
+    "¼ tsp salt",
+    "Cooking spray"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T05:27:01Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 274,
+    "protein_g": 30,
+    "total_fat_g": 5,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 30,
+    "fiber_g": 4,
+    "sodium_mg": 383,
+    "cholesterol_mg": 73
+   }
+  },
+  {
+   "id": "8827508a53d8",
+   "title": "Alaska Salmon Salad",
+   "description": "Easy, quick, and tasty — plus, fresh salmon is naturally low in sodium.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/alaska-salmon-salad",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 30 minutes",
+   "servings": "6",
+   "materials": [
+    "1 fillet (14 oz) salmon",
+    "⅓ C chopped green onion",
+    "⅓ C chopped celery",
+    "⅓ C nonfat plain yogurt",
+    "1 Tbsp lemon juice",
+    "Ground black pepper, to taste"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T05:27:01Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 105,
+    "total_fat_g": 4,
+    "saturated_fat_g": 1,
+    "sodium_mg": 47,
+    "cholesterol_mg": 37
+   }
+  },
+  {
+   "id": "62586dd7fcf3",
+   "title": "Apple Coffee Cake",
+   "description": "Tart apples and raisins make for a moist, delicious cake.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/apple-coffee-cake",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "baking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 40 minutes",
+   "servings": "20",
+   "materials": [
+    "5 C tart apples, cored, peeled, and chopped",
+    "1 C sugar",
+    "1 C dark raisins",
+    "½ C pecans, chopped",
+    "¼ C vegetable oil",
+    "2 tsp vanilla",
+    "1 egg, beaten",
+    "2½ C sifted all-purpose flour",
+    "1½ tsp baking soda",
+    "2 tsp ground cinnamon"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T05:27:01Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 188,
+    "total_fat_g": 5,
+    "saturated_fat_g": 1,
+    "sodium_mg": 68,
+    "cholesterol_mg": 11
+   }
+  },
+  {
+   "id": "60f68ea0a21f",
+   "title": "Asian-Style Steamed Salmon",
+   "description": "Enjoy this simple, fast dish any weeknight.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/asian-style-steamed-salmon",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 10 minutes",
+   "servings": "4",
+   "materials": [
+    "1 C low-sodium chicken broth",
+    "½ C shiitake mushroom caps, rinsed and sliced (or substitute dried shiitake mushrooms)",
+    "2 Tbsp fresh ginger, minced (or 2 tsp ground)",
+    "¼ C scallions (green onions), rinsed and chopped",
+    "1 Tbsp lite soy sauce",
+    "1 Tbsp sesame oil (optional)",
+    "12 oz salmon fillet, cut into 4 portions (3 oz each)"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T05:27:01Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 175,
+    "protein_g": 19,
+    "total_fat_g": 9,
+    "saturated_fat_g": 2,
+    "carbohydrates_g": 4,
+    "fiber_g": 1,
+    "sodium_mg": 208,
+    "cholesterol_mg": 48
+   }
+  },
+  {
+   "id": "660f5e6963c7",
+   "title": "Asparagus With Lemon Sauce",
+   "description": "Lemon sauce makes fresh asparagus the perfect side dish for fish, scallops, chicken, or meat dishes.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/asparagus-lemon-sauce",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 5 minutes, cook 10 minutes",
+   "servings": "4",
+   "materials": [
+    "20 medium asparagus spears, rinsed and trimmed",
+    "1 fresh lemon, rinsed (for peel and juice)",
+    "2 Tbsp reduced-fat mayonnaise",
+    "1 Tbsp dried parsley",
+    "⅛ tsp ground black pepper",
+    "1/16 tsp salt"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T05:27:01Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 39,
+    "protein_g": 2,
+    "total_fat_g": 0,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 7,
+    "fiber_g": 2,
+    "sodium_mg": 107,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "464009a15e46",
+   "title": "Autumn Salad",
+   "description": "Fruit and nuts make this salad a fun starter or side to most main-dish meals...and it can be served year round!",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/autumn-salad",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 0 minutes",
+   "servings": "6",
+   "materials": [
+    "1 Granny Smith apple, rinsed and sliced thinly (with skin)",
+    "2 Tbsp lemon juice",
+    "1 bag mixed lettuce greens (or your favorite lettuce) (about 5 C), rinsed",
+    "½ C dried cranberries",
+    "¼ C walnuts, chopped",
+    "¼ C unsalted sunflower seeds",
+    "⅓ C low-fat raspberry vinaigrette dressing"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T05:27:01Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 138,
+    "protein_g": 3,
+    "total_fat_g": 7,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 19,
+    "fiber_g": 3,
+    "sodium_mg": 41,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "4c7e38591a2e",
+   "title": "Baby Spinach With Golden Raisins and Pine Nuts",
+   "description": "Sweet golden raisins and crunchy pine nuts make this a fabulous way to get your spinach.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/baby-spinach-golden-raisins-and",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 0 minutes, cook 10 minutes",
+   "servings": "4",
+   "materials": [
+    "4 Tbsp pine nuts",
+    "2 bags (10 oz each) leaf spinach, rinsed",
+    "⅔ C golden seedless raisins",
+    "⅛ tsp ground nutmeg",
+    "⅛ tsp salt"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T05:27:01Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 76,
+    "protein_g": 3,
+    "total_fat_g": 3,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 13,
+    "fiber_g": 3,
+    "sodium_mg": 130,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "a5341ecfa727",
+   "title": "Baked Fish",
+   "description": "This heart-healthy dish can be made with many kinds of fish — to be enjoyed over and over.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/baked-fish",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "baking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 25 minutes",
+   "servings": "6",
+   "materials": [
+    "2 lb fish fillets",
+    "1 Tbsp lemon juice",
+    "¼ C fat-free or 1 percent buttermilk",
+    "2 drops hot sauce",
+    "1 tsp fresh garlic, minced",
+    "¼ tsp ground white pepper",
+    "¼ tsp salt",
+    "¼ tsp onion powder",
+    "½ C cornflakes, crumbled, or regular bread crumbs",
+    "1 Tbsp vegetable oil",
+    "1 fresh lemon, cut in wedges"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T05:27:01Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 183,
+    "protein_g": 30,
+    "total_fat_g": 2,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 10,
+    "fiber_g": 1,
+    "sodium_mg": 325,
+    "cholesterol_mg": 80
+   }
+  },
+  {
+   "id": "8617a20af6b7",
+   "title": "Baked French Fries",
+   "description": "Oven baking makes these french fries lower in fat and still crispy.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/baked-french-fries",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "baking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 35 minutes",
+   "servings": "5",
+   "materials": [
+    "4 large potatoes (2 lbs)",
+    "8 C ice water",
+    "1 tsp garlic powder",
+    "1 tsp onion powder",
+    "¼ tsp salt",
+    "1 tsp white pepper",
+    "¼ tsp allspice",
+    "1 tsp hot pepper flakes",
+    "1 Tbsp vegetable oil"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T05:27:01Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 238,
+    "total_fat_g": 4,
+    "saturated_fat_g": 1,
+    "sodium_mg": 163,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "76382b5828a4",
+   "title": "Baked Salmon Dijon",
+   "description": "This salmon entree is easy to make and will be enjoyed by the whole family.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/baked-salmon-dijon",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "baking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 20 minutes",
+   "servings": "6",
+   "materials": [
+    "1 C fat-free sour cream",
+    "2 tsp dried dill",
+    "3 Tbsp scallions (green onions), rinsed and finely chopped",
+    "2 Tbsp Dijon mustard",
+    "2 Tbsp lemon juice",
+    "1½ lb salmon fillet, cut into 6 portions (4 oz each)",
+    "½ tsp garlic powder",
+    "½ tsp ground black pepper",
+    "Cooking spray"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T05:27:01Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 196,
+    "protein_g": 27,
+    "total_fat_g": 7,
+    "saturated_fat_g": 2,
+    "carbohydrates_g": 5,
+    "fiber_g": 0,
+    "sodium_mg": 229,
+    "cholesterol_mg": 76
+   }
+  },
+  {
+   "id": "d48077553d35",
+   "title": "Baked Tilapia With Tomatoes",
+   "description": "This dish is easy to prepare, low in calories, and economical.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/baked-tilapia-tomatoes",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "baking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 25 minutes",
+   "servings": "4",
+   "materials": [
+    "Cooking spray",
+    "4 tilapia fillets",
+    "4 medium tomatoes, peeled and chopped",
+    "2 Tbsp olive oil",
+    "1½ tsp thyme",
+    "¼ C pitted black olives, diced",
+    "¼ tsp red pepper flakes",
+    "2 cloves garlic, minced",
+    "½ C red onion, diced",
+    "1 Tbsp lime juice",
+    "Parsley and lemon wedges for garnish"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 265,
+    "protein_g": 22,
+    "total_fat_g": 16,
+    "saturated_fat_g": 2,
+    "carbohydrates_g": 9,
+    "fiber_g": 3,
+    "sodium_mg": 172,
+    "cholesterol_mg": 58
+   }
+  },
+  {
+   "id": "f54aa3580b7d",
+   "title": "Braised Cod With Leeks",
+   "description": "A simple, but elegant, weeknight meal.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/braised-cod-leeks",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 25 minutes",
+   "servings": "4",
+   "materials": [
+    "1 Tbsp butter",
+    "2 C leeks, split lengthwise, sliced thin, and rinsed well",
+    "3 medium carrots, rinsed, peeled, and cut into thin sticks",
+    "4 new (red) potatoes, rinsed and sliced into ½-inch thick circles",
+    "2 C low-sodium chicken broth",
+    "2 Tbsp fresh parsley, rinsed, dried, and chopped (or 2 tsp dried)",
+    "12 oz cod fillets, cut into 4 portions (3 oz each)",
+    "½ tsp salt",
+    "¼ tsp ground black pepper"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 158,
+    "protein_g": 17,
+    "total_fat_g": 4,
+    "saturated_fat_g": 2,
+    "carbohydrates_g": 13,
+    "fiber_g": 3,
+    "sodium_mg": 437,
+    "cholesterol_mg": 42
+   }
+  },
+  {
+   "id": "f883053be3b6",
+   "title": "Caribbean Pink Beans",
+   "description": "This dish stays healthy by using beans prepared without lard or other fat.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/caribbean-pink-beans",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 1 hour",
+   "servings": "16",
+   "materials": [
+    "1 lb dried pink beans",
+    "2 medium plantains, finely chopped",
+    "1 large tomato, rinsed and finely chopped",
+    "1 small red bell pepper, rinsed and finely chopped",
+    "1 medium white onion, finely chopped",
+    "1½ Tbsp garlic, minced (about 3 cloves)",
+    "1½ tsp salt"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 133,
+    "protein_g": 6,
+    "total_fat_g": 0,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 28,
+    "fiber_g": 5,
+    "sodium_mg": 205,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "856c7f935127",
+   "title": "Chicken and Mushroom Fricassee",
+   "description": "Fat-free sour cream, vegetables, and herbs make this rich and hearty dish guilt free.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/chicken-and-mushroom-fricassee",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 30 minutes",
+   "servings": "4",
+   "materials": [
+    "1 Tbsp olive oil",
+    "1 carton (10 oz) white button mushrooms, rinsed and quartered",
+    "1 C leeks, split into quarters, then sliced into small squares and rinsed well",
+    "1 C potatoes, peeled and diced",
+    "1 C celery, rinsed and diced",
+    "1 C pearl onions, raw or frozen",
+    "3 C low-sodium chicken broth",
+    "1 lb skinless chicken legs or thighs (4 whole legs, split, or 8 thighs)",
+    "2 Tbsp each fresh herbs (such as parsley and chives), rinsed, dried, and minced (or 2 tsp dried)",
+    "1 Tbsp lemon juice",
+    "1 Tbsp cornstarch",
+    "2 Tbsp fat-free sour cream",
+    "½ tsp salt",
+    "¼ tsp ground black pepper"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 242,
+    "protein_g": 20,
+    "total_fat_g": 9,
+    "saturated_fat_g": 2,
+    "carbohydrates_g": 24,
+    "fiber_g": 3,
+    "sodium_mg": 430,
+    "cholesterol_mg": 42
+   }
+  },
+  {
+   "id": "30722d0d01fb",
+   "title": "Chicken Chile Stew",
+   "description": "The ultimate comfort food, with lower saturated fat and cholesterol.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/chicken-chile-stew",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 20 minutes, cook 1 hour",
+   "servings": "10",
+   "materials": [
+    "Nonstick cooking spray",
+    "3 lb boneless, skinless chicken (breast or leg), cubed",
+    "3 stalks celery, chopped",
+    "1 medium tomato, diced",
+    "7 green chilies, roasted, peeled, seeded, and chopped",
+    "4 cloves garlic, peeled and crushed",
+    "Ground black pepper to taste"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 189,
+    "protein_g": 30,
+    "total_fat_g": 5,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 5,
+    "fiber_g": 1,
+    "sodium_mg": 90,
+    "cholesterol_mg": 82
+   }
+  },
+  {
+   "id": "587a52c9c7c8",
+   "title": "Chicken Picadillo",
+   "description": "This zesty one-pot meal is easy to throw together on a busy weeknight.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/chicken-picadillo",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 25 minutes",
+   "servings": "6",
+   "materials": [
+    "2 tsp olive oil",
+    "1 large yellow onion, finely chopped",
+    "1 medium green bell pepper, rinsed and finely chopped",
+    "1 medium red bell pepper, rinsed and finely chopped",
+    "1½ Tbsp garlic, mashed (about 3 cloves)",
+    "12 oz boneless, skinless chicken breast, cut into thin strips",
+    "⅓ C no-salt-added tomato sauce",
+    "⅓ C low-sodium chicken broth",
+    "⅓ C lemon juice",
+    "¼ tsp ground cumin",
+    "2 bay leaves",
+    "⅓ C water",
+    "¼ C golden seedless raisins",
+    "For garnish: 1 Tbsp fresh cilantro, rinsed, dried, and chopped (or substitute 1 tsp dried coriander) 1 Tbsp capers…",
+    "1 Tbsp fresh cilantro, rinsed, dried, and chopped (or substitute 1 tsp dried coriander)",
+    "1 Tbsp capers, drained",
+    "2 Tbsp green olives, chopped"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 162,
+    "protein_g": 18,
+    "total_fat_g": 5,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 13,
+    "fiber_g": 2,
+    "sodium_mg": 133,
+    "cholesterol_mg": 46
+   }
+  },
+  {
+   "id": "1350baa93b65",
+   "title": "Chicken Salad",
+   "description": "Flavorful, fast, and a great way to use leftover chicken!",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/chicken-salad",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 20 minutes",
+   "servings": "5",
+   "materials": [
+    "3¼ C boneless, skinless chicken breast",
+    "¼ C chopped celery",
+    "1 Tbsp lemon juice",
+    "½ tsp onion powder",
+    "⅛ tsp salt",
+    "3 Tbsp reduced-fat mayonnaise"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 176,
+    "protein_g": 27,
+    "total_fat_g": 6,
+    "saturated_fat_g": 2,
+    "carbohydrates_g": 2,
+    "fiber_g": 0,
+    "sodium_mg": 179,
+    "cholesterol_mg": 77
+   }
+  },
+  {
+   "id": "d412c019cb4f",
+   "title": "Cold Fusilli Pasta with Summer Vegetables",
+   "description": "A whole new twist on pasta salad!",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/cold-fusilli-pasta-summer",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 20 minutes, cook 10 minutes",
+   "servings": "4",
+   "materials": [
+    "8 oz whole-wheat fusilli (spiral) pasta",
+    "2 C cherry tomatoes, rinsed and halved",
+    "1 large green bell pepper, rinsed and sliced in pieces ¼ inch wide by 2 inches long",
+    "½ C red onion, thinly sliced",
+    "1 medium zucchini, rinsed and shredded finely or sliced into small chunks (about 1 C)",
+    "1 can (15½ oz) low-sodium chickpeas (or garbanzo beans), drained and rinsed",
+    "1 Tbsp fresh basil, rinsed, dried, and cut into thin strips (or 1 tsp dried)",
+    "¼ tsp salt",
+    "⅛ tsp ground black pepper",
+    "1 Tbsp extra virgin olive oil",
+    "2 Tbsp balsamic vinegar",
+    "½ C shredded parmesan cheese"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 418,
+    "protein_g": 21,
+    "total_fat_g": 11,
+    "saturated_fat_g": 3,
+    "carbohydrates_g": 63,
+    "fiber_g": 13,
+    "sodium_mg": 455,
+    "cholesterol_mg": 10
+   }
+  },
+  {
+   "id": "ebdc26642e14",
+   "title": "Couscous With Carrots, Walnuts, and Raisins",
+   "description": "This quick-cooking grain dish has a touch of sweet and nutty flavors to go with most main dishes.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/couscous-carrots-walnuts-and",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 5 minutes, cook 12 minutes",
+   "servings": "4",
+   "materials": [
+    "1 C couscous (try whole-wheat couscous)",
+    "1 tsp olive oil",
+    "2 Tbsp walnuts, coarsely chopped",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "½ tsp pumpkin pie spice or cinnamon",
+    "1⅓ C water",
+    "2 Tbsp raisins",
+    "½ C carrots, rinsed, peeled, and shredded or thinly sliced; cut in half"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 218,
+    "protein_g": 6,
+    "total_fat_g": 4,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 39,
+    "fiber_g": 3,
+    "sodium_mg": 155,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "0abb55131584",
+   "title": "Creamy Squash Soup With Shredded Apples",
+   "description": "This easy-to-make soup will warm you up with flavor. Serve with a green salad and whole-wheat bread.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/creamy-squash-soup-shredded-apples",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 20 minutes",
+   "servings": "4",
+   "materials": [
+    "2 boxes (16 oz each) frozen pureed winter (butternut) squash",
+    "2 medium apples (try Golden Delicious or Gala)",
+    "1 Tbsp olive oil",
+    "½ tsp pumpkin pie spice",
+    "2 cans (12 oz each) fat-free evaporated milk",
+    "¼ tsp salt",
+    "⅛ tsp ground black pepper"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 334,
+    "protein_g": 18,
+    "total_fat_g": 4,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 62,
+    "fiber_g": 5,
+    "sodium_mg": 370,
+    "cholesterol_mg": 7
+   }
+  },
+  {
+   "id": "f6e13f5087bb",
+   "title": "Flavorful Green Beans",
+   "description": "The seasonings are perfect companions to the green beans.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/flavorful-green-beans",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 40 minutes",
+   "servings": "7",
+   "materials": [
+    "2 lb fresh green beans",
+    "½ C cold water",
+    "Nonstick cooking spray",
+    "⅓ C chopped onions",
+    "4 cloves garlic, chopped",
+    "½ tsp ground black pepper",
+    "½ tsp dried basil",
+    "½ tsp dried oregano"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 40,
+    "protein_g": 2,
+    "total_fat_g": 0,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 9,
+    "fiber_g": 4,
+    "sodium_mg": 12,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "ac89aaf67cdc",
+   "title": "Fresh Lumpia (Lumpiang Sariwa)",
+   "description": "These delicious spring rolls are a traditional Filipino dish.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/fresh-lumpia-lumpiang-sariwa",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 30 minutes, cook 20 minutes",
+   "servings": "8",
+   "materials": [
+    "1 Tbsp olive oil",
+    "½ C ground chicken breast or lean pork",
+    "½ C shrimp, peeled and deveined",
+    "2 cloves garlic, chopped",
+    "½ C cabbage, julienned",
+    "½ C green beans, julienned",
+    "½ C carrots, julienned",
+    "¼ C celery, julienned",
+    "¼ C jicama, julienned",
+    "½ C low-sodium chicken broth",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 C broth from preparing the filling",
+    "1 Tbsp lite soy sauce",
+    "1 Tbsp brown sugar",
+    "3 cloves garlic, minced",
+    "1 tsp cornstarch",
+    "2 Tbsp cold water",
+    "8 Vietnamese spring-roll wrappers or lumpia wrappers",
+    "8 pieces red leaf lettuce",
+    "⅓ C dry roasted peanuts, chopped"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 160,
+    "protein_g": 10,
+    "total_fat_g": 4,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 21,
+    "fiber_g": 2,
+    "sodium_mg": 150,
+    "cholesterol_mg": 55
+   }
+  },
+  {
+   "id": "f05be8f22810",
+   "title": "Garden Potato Salad",
+   "description": "Low-fat cottage cheese is the secret to the dressing in this delicious low-fat, low-cholesterol, and low-sodium mixture of vegetables and herbs.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/garden-potato-salad",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 0 minutes",
+   "servings": "10",
+   "materials": [
+    "3 lb potatoes (about 6 large), boiled in jackets, peeled and cut into ½-inch cubes",
+    "1 C chopped celery",
+    "½ C sliced green onion",
+    "2 Tbsp chopped parsley",
+    "1 C low-fat (1 percent) cottage cheese",
+    "¾ C low-fat (1 percent) milk",
+    "3 Tbsp lemon juice",
+    "2 Tbsp cider vinegar",
+    "½ tsp celery seed",
+    "½ tsp dill weed",
+    "½ tsp dry mustard",
+    "½ tsp white pepper"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 151,
+    "total_fat_g": 1,
+    "saturated_fat_g": 1,
+    "sodium_mg": 118,
+    "cholesterol_mg": 2
+   }
+  },
+  {
+   "id": "8cd9f929df60",
+   "title": "Grapesicles",
+   "description": "Try this snack on a hot summer day!",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/grapesicles",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 5 minutes, cook 30 minutes",
+   "servings": "4",
+   "materials": [
+    "48 green seedless grapes, rinsed",
+    "48 red seedless grapes, rinsed",
+    "6-inch wooden skewers"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 83,
+    "protein_g": 1,
+    "total_fat_g": 0,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 22,
+    "fiber_g": 1,
+    "sodium_mg": 2,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "c007c7e16527",
+   "title": "Grilled Tuna With Chickpea and Spinach Salad",
+   "description": "Tuna is a sturdy fish that is easy to grill or broil.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/grilled-tuna-chickpea-and-spinach",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 25 minutes, cook 20 minutes",
+   "servings": "4",
+   "materials": [
+    "1 Tbsp olive or canola oil",
+    "1 Tbsp garlic, minced (about 2–3 cloves)",
+    "2 Tbsp lemon juice",
+    "1 Tbsp oregano, minced (or 1 tsp dried)",
+    "12 oz tuna steak, cut into 4 portions (3 oz each)",
+    "For salad: ½ can (15½ oz) low-sodium chickpeas (or garbanzo beans), drained and rinsed ½ bag (10 oz) leaf spinach…",
+    "½ can (15½ oz) low-sodium chickpeas (or garbanzo beans), drained and rinsed",
+    "½ bag (10 oz) leaf spinach, rinsed and dried",
+    "1 Tbsp lemon juice",
+    "1 medium tomato, rinsed and cut into wedges",
+    "⅛ tsp salt",
+    "⅛ tsp ground black pepper"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 282,
+    "protein_g": 31,
+    "total_fat_g": 10,
+    "saturated_fat_g": 2,
+    "carbohydrates_g": 15,
+    "fiber_g": 5,
+    "sodium_mg": 418,
+    "cholesterol_mg": 42
+   }
+  },
+  {
+   "id": "92ec57e37218",
+   "title": "Hawaiian Huli Huli Chicken",
+   "description": "So fun to eat and healthy too!",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/hawaiian-huli-huli-chicken",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 30 minutes",
+   "servings": "4",
+   "materials": [
+    "12 oz boneless, skinless chicken breast, cut into 1-inch cubes (24 cubes) (about 2 large breasts)",
+    "1 C fresh pineapple, diced (24 pieces) (or canned pineapple chunks in juice)",
+    "8 6-inch wooden skewers",
+    "For sauce: 2 Tbsp ketchup 2 Tbsp lite soy sauce 2 Tbsp honey 2 tsp orange juice 1 tsp garlic, minced (about 1 clove) 1…",
+    "2 Tbsp ketchup",
+    "2 Tbsp lite soy sauce",
+    "2 Tbsp honey",
+    "2 tsp orange juice",
+    "1 tsp garlic, minced (about 1 clove)",
+    "1 tsp ginger, minced"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy",
+    "Deliciously Healthy Family Meals Ingredients 12 oz"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 156,
+    "protein_g": 18,
+    "total_fat_g": 2,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 16,
+    "fiber_g": 0,
+    "sodium_mg": 320,
+    "cholesterol_mg": 47
+   }
+  },
+  {
+   "id": "e8769a6a4d0b",
+   "title": "Heavenly Chicken With Angel Hair Pasta",
+   "description": "A mildly spicy sauce complements this simple, but heavenly, chicken and pasta dish.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/heavenly-chicken-angel-hair-pasta",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 15 minutes",
+   "servings": "4",
+   "materials": [
+    "1 C onion, finely chopped",
+    "1 Tbsp garlic, minced or pressed (about 2–3 cloves)",
+    "4 C broccoli florets, rinsed (about 1 lb)",
+    "1 Tbsp olive oil",
+    "8 oz very thinly sliced chicken breast, cut in ½-inch strips",
+    "1 jar (26 oz) no-salt-added pasta sauce",
+    "¼ tsp ground cayenne pepper",
+    "½ tsp salt",
+    "8 oz whole-wheat angel hair pasta",
+    "Cooking spray"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 452,
+    "protein_g": 31,
+    "total_fat_g": 10,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 66,
+    "fiber_g": 13,
+    "sodium_mg": 412,
+    "cholesterol_mg": 48
+   }
+  },
+  {
+   "id": "d3e318adcc88",
+   "title": "Homemade Turkey Soup",
+   "description": "Use your leftover holiday turkey to make this flavorful, from-scratch soup!",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/homemade-turkey-soup",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 3 hours",
+   "servings": "16",
+   "materials": [
+    "1 turkey carcass—it should have some meat (at least 2 C) remaining",
+    "2 medium onions",
+    "3 stalks of celery",
+    "1 tsp dried thyme",
+    "½ tsp dried rosemary",
+    "½ tsp dried sage",
+    "1 tsp dried basil",
+    "½ tsp dried marjoram",
+    "½ tsp dried tarragon",
+    "½ tsp salt",
+    "Ground black pepper, to taste",
+    "½ lb Italian pastina or other small pasta"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 226,
+    "total_fat_g": 5,
+    "saturated_fat_g": 1,
+    "sodium_mg": 217,
+    "cholesterol_mg": 93
+   }
+  },
+  {
+   "id": "520b2a0c41c5",
+   "title": "Lentil Soup",
+   "description": "There's no better way to warm up on a cold day than with this hearty, delicious soup.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/lentil-soup",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 1 hour",
+   "servings": "11",
+   "materials": [
+    "2 Tbsp olive oil",
+    "2 medium carrots, diced",
+    "2 medium stalks celery, chopped",
+    "1 small yellow onion, chopped",
+    "2 cloves garlic, minced",
+    "1 tsp dried oregano",
+    "1 tsp dried basil",
+    "½ tsp ground black pepper",
+    "2 C dry lentils",
+    "1 can (14½ oz) crushed tomatoes",
+    "2 C vegetable broth",
+    "6½ C water"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 151,
+    "protein_g": 9,
+    "total_fat_g": 3,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 24,
+    "fiber_g": 7,
+    "sodium_mg": 248,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "ae7557740344",
+   "title": "Mango Shake",
+   "description": "People love the creamy sweet taste of this drink.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/mango-shake",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 5 minutes, cook 0 minutes",
+   "servings": "4",
+   "materials": [
+    "2 C low-fat (1 percent) milk",
+    "4 Tbsp frozen mango juice (or 1 fresh pitted mango)",
+    "1 small banana",
+    "2 ice cubes"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 106,
+    "protein_g": 5,
+    "total_fat_g": 2,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 20,
+    "fiber_g": 2,
+    "sodium_mg": 63,
+    "cholesterol_mg": 5
+   }
+  },
+  {
+   "id": "e58dc0bec576",
+   "title": "Marinated Chicken (Adobong Manok)",
+   "description": "A heart healthy spin on a favorite Filipino dish, slowly simmered and richly flavored.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/marinated-chicken-adobong-manok",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 1 hour",
+   "servings": "4",
+   "materials": [
+    "1 tsp olive oil",
+    "2 cloves fresh garlic, crushed",
+    "2 medium onions, chopped",
+    "1 lb boneless, skinless chicken breasts",
+    "2 Tbsp lite soy sauce",
+    "¼ C vinegar",
+    "1 tsp paprika",
+    "2 Tbsp ground black pepper",
+    "1 bay leaf, broken in half",
+    "1 medium red tomato (optional)"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 190,
+    "protein_g": 26,
+    "total_fat_g": 5,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 10,
+    "fiber_g": 2,
+    "sodium_mg": 330,
+    "cholesterol_mg": 70
+   }
+  },
+  {
+   "id": "d9cb0e3a8d18",
+   "title": "Minestrone Soup",
+   "description": "A cholesterol-free version of this classic Italian vegetable soup — brimming with fiber-rich beans, peas, and carrots.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/minestrone-soup",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 1 hour",
+   "servings": "16",
+   "materials": [
+    "¼ C olive oil",
+    "1 clove garlic, minced, or ⅛ tsp garlic powder",
+    "1⅓ C coarsely chopped onion",
+    "1½ C coarsely chopped celery and leaves",
+    "1 can (6 oz) no-salt-added tomato paste",
+    "1 Tbsp chopped fresh parsley",
+    "1 C sliced carrots, fresh or frozen",
+    "4¾ C shredded cabbage",
+    "1 can (1 lb) no-salt-added tomatoes, cut up",
+    "1 can (15½ oz) low-sodium red kidney beans, drained and rinsed",
+    "1½ C frozen peas",
+    "1½ C fresh green beans",
+    "Dash hot sauce",
+    "11 C water",
+    "2 C spaghetti, finely broken, uncooked"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 153,
+    "total_fat_g": 4,
+    "saturated_fat_g": 0,
+    "sodium_mg": 191,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "b780eb018ef7",
+   "title": "Mushroom Penne",
+   "description": "A mushroom lover’s dish that makes a quick and cozy meal at home or an elegant dish for company.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/mushroom-penne",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 15 minutes",
+   "servings": "4",
+   "materials": [
+    "8 oz whole-wheat penne pasta",
+    "2 Tbsp olive oil",
+    "8 oz white mushrooms, rinsed and sliced",
+    "½ C onion, thinly sliced",
+    "1 Tbsp garlic, minced or pressed (about 2–3 cloves)",
+    "6 Tbsp dry red wine",
+    "1 C low-sodium chicken broth",
+    "¼ tsp salt",
+    "¼ tsp ground black pepper",
+    "1 tsp dried thyme",
+    "4 Tbsp shredded parmesan cheese"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 418,
+    "protein_g": 9,
+    "total_fat_g": 10,
+    "saturated_fat_g": 2,
+    "carbohydrates_g": 26,
+    "fiber_g": 4,
+    "sodium_mg": 436,
+    "cholesterol_mg": 6
+   }
+  },
+  {
+   "id": "e5baef0d70a2",
+   "title": "New Orleans Red Beans",
+   "description": "Enjoy this cholesterol-free and virtually fat-free take on a very tasty New Orleans tradition!",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/new-orleans-red-beans",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 2 hours",
+   "servings": "8",
+   "materials": [
+    "1 lb dry red beans",
+    "8 C (2 quarts) water",
+    "1½ C chopped onion",
+    "1 C chopped celery",
+    "4 bay leaves",
+    "1 C chopped green pepper",
+    "3 Tbsp chopped garlic",
+    "3 Tbsp chopped parsley",
+    "2 tsp dried thyme, crushed",
+    "1 tsp salt",
+    "1 tsp ground black pepper"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 171,
+    "total_fat_g": 0,
+    "saturated_fat_g": 0,
+    "sodium_mg": 285,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "abb92d2ec57f",
+   "title": "Oven-Fried Yucca",
+   "description": "Crispy and delicious! Use cooking spray to cut back on fat.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/oven-fried-yucca",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 45 minutes",
+   "servings": "6",
+   "materials": [
+    "1 pound fresh yucca (cassava), cut into 3-inch sections and peeled (or 1 pound peeled frozen yucca)",
+    "Nonstick cooking spray"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 93,
+    "protein_g": 2,
+    "total_fat_g": 1,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 20,
+    "fiber_g": 1,
+    "sodium_mg": 3,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "99f66d2ad102",
+   "title": "Pinto Beans",
+   "description": "A heart-healthy take on a staple dish.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/pinto-beans",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 20 minutes, cook 45 minutes",
+   "servings": "16",
+   "materials": [
+    "3 C dried pinto beans, cooked",
+    "Nonstick cooking spray",
+    "½ C chopped celery",
+    "½ C chopped onion",
+    "1 large green bell pepper, chopped",
+    "2 medium tomatoes, chopped",
+    "1 C water",
+    "2 garlic cloves, chopped",
+    "⅛ tsp ground black pepper"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 133,
+    "protein_g": 6,
+    "total_fat_g": 0,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 20,
+    "fiber_g": 6,
+    "sodium_mg": 205,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "277be42f1c40",
+   "title": "Pita Pizzas",
+   "description": "Personal pita pizzas are fun to make, and even more fun to eat!",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/pita-pizzas",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "breadmaking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 8 minutes",
+   "servings": "4",
+   "materials": [
+    "1 C chunky tomato sauce",
+    "1 C grilled boneless, skinless chicken breast, diced (about 2 small breasts)",
+    "1 C broccoli, rinsed, chopped, and cooked",
+    "2 Tbsp grated parmesan cheese",
+    "1 Tbsp fresh basil, rinsed, dried, and chopped (or 1 tsp dried)",
+    "4 (6½-inch) whole-wheat pitas"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy",
+    "Deliciously Healthy Family Meals Ingredients 1 C"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 275,
+    "protein_g": 20,
+    "total_fat_g": 5,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 41,
+    "fiber_g": 7,
+    "sodium_mg": 486,
+    "cholesterol_mg": 32
+   }
+  },
+  {
+   "id": "51485a0e57b6",
+   "title": "Rainbow Fruit Salad",
+   "description": "Makes a great side dish or dessert!",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/rainbow-fruit-salad",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 20 minutes, cook 0 minutes",
+   "servings": "12",
+   "materials": [
+    "For salad: 1 large mango, peeled and diced 2 C fresh blueberries 2 bananas, sliced 2 C fresh strawberries, halved 2 C…",
+    "1 large mango, peeled and diced",
+    "2 C fresh blueberries",
+    "2 bananas, sliced",
+    "2 C fresh strawberries, halved",
+    "2 C seedless grapes",
+    "2 nectarines, peeled and sliced",
+    "1 kiwi fruit, peeled and sliced",
+    "For honey orange sauce: ⅓ C unsweetened orange juice 2 Tbsp lemon juice 1½ Tbsp honey ¼ tsp ground ginger Dash nutmeg",
+    "⅓ C unsweetened orange juice",
+    "2 Tbsp lemon juice",
+    "1½ Tbsp honey",
+    "¼ tsp ground ginger",
+    "Dash nutmeg"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 96,
+    "total_fat_g": 1,
+    "saturated_fat_g": 0,
+    "sodium_mg": 4,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "85bbc4a63bce",
+   "title": "Red Beans and Rice",
+   "description": "This quick and easy classic Cajun dish is great for a weeknight meal at home, or fun to serve at a party.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/red-beans-and-rice",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 5 minutes, cook 25 minutes",
+   "servings": "4",
+   "materials": [
+    "1 Tbsp olive oil",
+    "1 C onion, cut into ½-inch pieces",
+    "1 C green bell pepper, rinsed and diced",
+    "1 Tbsp garlic, minced or pressed (about 2–3 cloves)",
+    "1½ tsp ground cumin",
+    "1½ tsp dried oregano",
+    "1 can (14½ oz) low-sodium chicken broth or vegetable broth",
+    "½ C instant brown rice, uncooked",
+    "2 cans (15 oz each) low-sodium red kidney beans, drained and rinsed"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 344,
+    "protein_g": 18,
+    "total_fat_g": 5,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 57,
+    "fiber_g": 9,
+    "sodium_mg": 331,
+    "cholesterol_mg": 2
+   }
+  },
+  {
+   "id": "24d4a37c01a3",
+   "title": "Roasted Beets with Orange Sauce",
+   "description": "This colorful side dish comes alive with orange flavor.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/roasted-beets-orange-sauce",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 45 minutes",
+   "servings": "4",
+   "materials": [
+    "1½ lb small beets, leaves trimmed, each peeled and cut into four chunks",
+    "1 tsp olive oil",
+    "1 orange, rinsed (for peel and juice)",
+    "½ tsp anise seeds (optional)"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 59,
+    "protein_g": 2,
+    "total_fat_g": 0,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 12,
+    "fiber_g": 4,
+    "sodium_mg": 88,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "641b4c6783e5",
+   "title": "Savory Potato Salad",
+   "description": "Here’s a potato salad that’s both traditional and new — with great taste and a low-fat twist.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/savory-potato-salad",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 20 minutes, cook 30 minutes",
+   "servings": "10",
+   "materials": [
+    "6 medium potatoes (about 2 lb)",
+    "2 stalks celery, finely chopped",
+    "2 scallions, finely chopped",
+    "¼ C red bell pepper, coarsely chopped",
+    "¼ C green bell pepper, coarsely chopped",
+    "1 Tbsp onion, finely chopped",
+    "1 egg, hard boiled, chopped",
+    "6 Tbsp reduced-fat mayonnaise",
+    "1 tsp mustard",
+    "½ tsp salt",
+    "¼ tsp ground black pepper",
+    "¼ tsp dried dill weed"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 98,
+    "protein_g": 2,
+    "total_fat_g": 2,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 18,
+    "fiber_g": 2,
+    "sodium_mg": 212,
+    "cholesterol_mg": 21
+   }
+  },
+  {
+   "id": "02d4270f546c",
+   "title": "Spicy Southern Barbecued Chicken",
+   "description": "Let yourself fall under the spell of this Southern style, sweet barbecue sauce.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/spicy-southern-barbecued-chicken",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 1 hour",
+   "servings": "6",
+   "materials": [
+    "5 Tbsp tomato paste",
+    "1 tsp ketchup",
+    "2 tsp honey",
+    "1 tsp molasses",
+    "1 tsp Worcestershire sauce",
+    "4 tsp white vinegar",
+    "¾ tsp cayenne pepper",
+    "⅛ tsp ground black pepper",
+    "¼ tsp onion powder",
+    "⅛ tsp grated ginger",
+    "2 cloves garlic, minced",
+    "8 pieces skinless chicken (4 breasts, 4 drumsticks)"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 176,
+    "protein_g": 27,
+    "total_fat_g": 4,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 7,
+    "fiber_g": 1,
+    "sodium_mg": 199,
+    "cholesterol_mg": 81
+   }
+  },
+  {
+   "id": "402597bd6ecc",
+   "title": "Strawberry Banana Yogurt Parfait",
+   "description": "This nutritious treat will add color and joy to your celebrations.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/strawberry-banana-yogurt-parfait",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 0 minutes",
+   "servings": "8",
+   "materials": [
+    "4 C fat-free, no-sugar-added vanilla yogurt",
+    "2 large bananas, sliced (about 2 C)",
+    "2 C fresh strawberries, sliced (or use thawed frozen fruit)",
+    "2 C crumbled graham crackers",
+    "½ C fat-free whipped topping (optional)",
+    "4 8-oz wine or parfait glasses"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 179,
+    "protein_g": 6,
+    "total_fat_g": 2,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 36,
+    "fiber_g": 2,
+    "sodium_mg": 190,
+    "cholesterol_mg": 3
+   }
+  },
+  {
+   "id": "b9d1104205dc",
+   "title": "Summer Breeze Smoothie",
+   "description": "Here’s a perfect low-fat thirst quencher.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/summer-breeze-smoothie",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 5 minutes, cook 0 minutes",
+   "servings": "3",
+   "materials": [
+    "1 C nonfat plain yogurt",
+    "6 medium strawberries",
+    "1 C pineapple, crushed, canned in juice",
+    "1 medium banana",
+    "1 tsp vanilla extract",
+    "4 ice cubes"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 121,
+    "protein_g": 6,
+    "total_fat_g": 0,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 24,
+    "fiber_g": 2,
+    "sodium_mg": 64,
+    "cholesterol_mg": 1
+   }
+  },
+  {
+   "id": "c59ec3232ff0",
+   "title": "Sweet Potato Custard",
+   "description": "A flavorful custard that's tasty and healthy.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/sweet-potato-custard",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 45 minutes",
+   "servings": "6",
+   "materials": [
+    "Nonstick cooking spray",
+    "1 C mashed cooked sweet potato",
+    "½ C mashed banana (about 2 small)",
+    "1 C evaporated skim milk",
+    "2 Tbsp packed brown sugar",
+    "2 beaten egg yolks (or ⅓ C egg substitute; if using egg substitite, cholesterol will be lower)",
+    "½ tsp salt",
+    "¼ C raisins",
+    "1 Tbsp sugar",
+    "1 tsp ground cinnamon"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 144,
+    "total_fat_g": 2,
+    "saturated_fat_g": 1,
+    "sodium_mg": 235,
+    "cholesterol_mg": 92
+   }
+  },
+  {
+   "id": "973134febf12",
+   "title": "Tropical Fruit Compote",
+   "description": "Fresh or cooked fruits make a great low-calorie dessert.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/tropical-fruit-compote",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 20 minutes",
+   "servings": "8",
+   "materials": [
+    "¾ C water",
+    "½ C sugar",
+    "2 tsp fresh lemon juice",
+    "1 piece lemon peel",
+    "½ tsp rum or vanilla extract (optional)",
+    "1 pineapple, cored and peeled, cut into 8 slices",
+    "2 mangos, peeled and pitted, cut into 8 pieces",
+    "3 bananas, peeled, cut into 8 diagonal pieces",
+    "Fresh mint leaves (optional)"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 148,
+    "total_fat_g": 0,
+    "saturated_fat_g": 0,
+    "sodium_mg": 3,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "2d8cc5ee9a62",
+   "title": "Turkey and Beef Meatballs with Whole-Wheat Spaghetti",
+   "description": "Easy and delicious!",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/turkey-and-beef-meatballs-whole",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 20 minutes, cook 20 minutes",
+   "servings": "4",
+   "materials": [
+    "8 oz dry whole-wheat spaghetti",
+    "2 C chunky tomato sauce",
+    "1 Tbsp fresh basil, rinsed, dried, and chopped (or 1 tsp dried)",
+    "4 tsp grated parmesan cheese",
+    "For turkey meatballs: 6 oz 99 percent lean ground turkey ¼ C whole-wheat breadcrumbs 2 Tbsp fat-free evaporated milk 1…",
+    "6 oz 99 percent lean ground turkey",
+    "¼ C whole-wheat breadcrumbs",
+    "2 Tbsp fat-free evaporated milk",
+    "1 Tbsp grated parmesan cheese",
+    "½ Tbsp fresh chives, rinsed, dried, and chopped (or 1 tsp dried)",
+    "½ Tbsp fresh parsley, rinsed, dried, and chopped (or 1 tsp dried)",
+    "For beef meatballs: 6 oz 93 percent lean ground beef ¼ C whole-wheat breadcrumbs 2 Tbsp fat-free evaporated milk 1 Tbsp…",
+    "6 oz 93 percent lean ground beef"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 299,
+    "protein_g": 28,
+    "total_fat_g": 5,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 37,
+    "fiber_g": 5,
+    "sodium_mg": 277,
+    "cholesterol_mg": 41
+   }
+  },
+  {
+   "id": "facc1d072d08",
+   "title": "Turkey Bolognese With Shell Pasta",
+   "description": "Anise seed makes turkey taste like Italian sausage, with none of the saturated fat; the red wine and dried mushrooms make this a uniquely delicious dish.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/turkey-bolognese-shell-pasta",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 5 minutes, cook 35 minutes",
+   "servings": "4",
+   "materials": [
+    "1½ C dry red wine (optional)",
+    "½ oz dried porcini mushrooms (optional)",
+    "1 C onion, chopped",
+    "½ C celery, rinsed and chopped",
+    "1 C carrots, rinsed and thinly sliced or shredded",
+    "1 Tbsp garlic, pressed or finely chopped (about 2–3 cloves)",
+    "1 Tbsp olive oil",
+    "12 oz 99 percent lean ground turkey",
+    "1 tsp anise seed",
+    "¼ tsp salt",
+    "8 oz medium shell pasta",
+    "4 Tbsp no-salt-added tomato paste",
+    "½ C shredded parmesan cheese"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 463,
+    "protein_g": 35,
+    "total_fat_g": 9,
+    "saturated_fat_g": 3,
+    "carbohydrates_g": 47,
+    "fiber_g": 5,
+    "sodium_mg": 465,
+    "cholesterol_mg": 63
+   }
+  },
+  {
+   "id": "011c21f2f938",
+   "title": "Turkey Club Burger",
+   "description": "Lighten up your traditional hamburger with lean ground turkey — less saturated fat, without less flavor.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/turkey-club-burger",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 20 minutes, cook 20 minutes",
+   "servings": "4",
+   "materials": [
+    "12 oz 99 percent fat-free ground turkey",
+    "½ C scallions (green onions), rinsed and sliced",
+    "¼ tsp ground black pepper",
+    "1 large egg",
+    "1 Tbsp olive oil",
+    "2 Tbsp light mayonnaise",
+    "1 Tbsp Dijon mustard",
+    "4 oz spinach or arugula, rinsed and dried",
+    "4 oz portabella mushroom, rinsed, grilled or broiled, and sliced (optional)",
+    "4 whole-wheat hamburger buns"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 299,
+    "protein_g": 29,
+    "total_fat_g": 11,
+    "saturated_fat_g": 2,
+    "carbohydrates_g": 26,
+    "fiber_g": 5,
+    "sodium_mg": 393,
+    "cholesterol_mg": 89
+   }
+  },
+  {
+   "id": "b103d4598067",
+   "title": "Tuscan Beans With Tomatoes and Oregano",
+   "description": "Dine outside on a warm summer evening with this cool and satisfying salad.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/tuscan-beans-tomatoes-and-oregano",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 0 minutes",
+   "servings": "4",
+   "materials": [
+    "1 can (15½ oz) low-sodium chickpeas (or garbanzo beans), drained and rinsed",
+    "2 C cherry tomatoes, rinsed and halved",
+    "1 Tbsp olive oil",
+    "1 tsp balsamic vinegar",
+    "2 Tbsp fresh oregano, minced (or 1 teaspoon dried)",
+    "⅛ tsp ground black pepper",
+    "½ tsp salt-free seasoning blend",
+    "4 whole inner leaves of romaine lettuce, rinsed and dried"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 265,
+    "protein_g": 12,
+    "total_fat_g": 10,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 35,
+    "fiber_g": 10,
+    "sodium_mg": 116,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "7ab99822cb42",
+   "title": "Vegetable Stew",
+   "description": "Here’s a great new way to use summer vegetables.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/vegetable-stew",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 20 minutes, cook 45 minutes",
+   "servings": "8",
+   "materials": [
+    "3 C water",
+    "1 cube (1 tsp) low-sodium vegetable bouillon",
+    "2 C white potatoes, cut into 2-inch strips",
+    "2 C carrots, sliced",
+    "4 C summer squash, cut into 1-inch squares",
+    "1 C summer squash, cut into 4 large chunks",
+    "1 can (15 oz) sweet corn, rinsed and drained (or 2 ears fresh corn, 1½ C)",
+    "1 tsp dried thyme",
+    "2 cloves garlic, minced",
+    "1 stalk scallion (green onion), chopped",
+    "½ small hot pepper, chopped",
+    "1 C coarsely chopped onion",
+    "1 C diced tomatoes"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 119,
+    "protein_g": 4,
+    "total_fat_g": 1,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 27,
+    "fiber_g": 4,
+    "sodium_mg": 196,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "091326563edf",
+   "title": "Vietnamese Fresh Spring Rolls (Gỏi Cuốn)",
+   "description": "Quick and refreshing — the perfect appetizer.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/vietnamese-fresh-spring-rolls-goi",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "breadmaking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 0 minutes",
+   "servings": "8",
+   "materials": [
+    "1 C carrots, cut into long, thin strips",
+    "2 C bean sprouts",
+    "2 C cucumber, seeded and cut into long, thin strips",
+    "1 C minced scallions",
+    "½ C chopped fresh cilantro",
+    "¼ C chopped fresh mint",
+    "8 rice paper wrappers"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 70,
+    "protein_g": 3,
+    "total_fat_g": 1,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 16,
+    "fiber_g": 2,
+    "sodium_mg": 28,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "5bfa9464c128",
+   "title": "Wiki (Fast) Rice",
+   "description": "Wiki means \"fast\" in Hawaiian, and this dish fits the bill—it's quick and easy to make.",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/wiki-fast-rice",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 10 minutes, cook 15 minutes",
+   "servings": "4",
+   "materials": [
+    "1 Tbsp fresh garlic, minced (about 3 cloves) (or 1 tsp dried)",
+    "1 tsp fresh ginger, minced (or ¼ tsp dried)",
+    "1 Tbsp scallions (green onions), rinsed and minced",
+    "1 Tbsp olive or canola oil",
+    "½ C canned sliced water chestnuts, drained",
+    "2 C cooked mixed vegetables (or ½ bag frozen stir-fry vegetable mix) (Leftover Friendly)",
+    "2 C cooked brown rice (Leftover Friendly)",
+    "1 Tbsp lite soy sauce",
+    "1 tsp sesame oil"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 179,
+    "protein_g": 4,
+    "total_fat_g": 6,
+    "saturated_fat_g": 1,
+    "carbohydrates_g": 29,
+    "fiber_g": 2,
+    "sodium_mg": 113,
+    "cholesterol_mg": 0
+   }
+  },
+  {
+   "id": "f408ec2c1a79",
+   "title": "Zucchini Medley",
+   "description": "Your family will love this tasty vegetable side dish!",
+   "url": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/zucchini-medley",
+   "source": "nhlbi-recipes",
+   "source_name": "NHLBI Healthy Eating Recipes",
+   "creator": {
+    "name": "National Heart, Lung, and Blood Institute",
+    "url": "https://www.nhlbi.nih.gov/"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "cooking",
+   "project_type": "recipe",
+   "difficulty": null,
+   "estimated_time": "Prep 15 minutes, cook 10 minutes",
+   "servings": "4",
+   "materials": [
+    "3 C zucchini chunks",
+    "1 small yellow onion, sliced",
+    "1 medium tomato, diced",
+    "½ C chopped mushroom",
+    "½ tsp dried basil",
+    "½ C (2 oz) low-fat cheddar cheese, shredded"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Heart-healthy"
+   ],
+   "published": null,
+   "updated": null,
+   "image_url": "https://www.nhlbi.nih.gov/themes/custom/nhlbi/images/NHLBI_Meta_Image.png",
+   "license": "Work of the US federal government (National Heart, Lung, and Blood Institute, NIH): public domain in the US. Craftbook stores the title, summary, servings, times, ingredient names, nutrition facts per serving, picture link and link.",
+   "first_seen": "2026-12-11T07:38:53Z",
+   "last_checked": "2026-12-11T07:38:53Z",
+   "nutrition": {
+    "calories": 52,
+    "protein_g": 3,
+    "total_fat_g": 1,
+    "saturated_fat_g": 0,
+    "carbohydrates_g": 6,
+    "fiber_g": 2,
+    "sodium_mg": 93,
+    "cholesterol_mg": 3
+   }
+  }
+ ]
+}
