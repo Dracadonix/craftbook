@@ -1,5 +1,5 @@
 {
- "count": 2069,
+ "count": 2086,
  "sources": {
   "wikibooks-cookbook": {
    "name": "Wikibooks Cookbook",
@@ -115,6 +115,528 @@
  ],
  "cuisines": [],
  "items": [
+  {
+   "id": "0202804bc1df",
+   "title": "Toyota Yaris 3 Headlight Height Adjustment",
+   "description": "Toyota Yaris 3 Hybrid Phase 1 - June 2014:...",
+   "url": "https://www.ifixit.com/Guide/Toyota+Yaris+3+Headlight+Height+Adjustment/248177",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "CosinusTangente",
+    "url": "https://www.ifixit.com/User/6126357"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 15 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Technique",
+    "Toyota",
+    "Toyota Yaris"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/XpHgymfVTYeDYAjV.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "18bd334d5c67",
+   "title": "Motorcycle Plastic part nut Replacement",
+   "description": "",
+   "url": "https://www.ifixit.com/Guide/Motorcycle+Plastic+part+nut+Replacement/255696",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Tho. Hummet",
+    "url": "https://www.ifixit.com/User/2455320"
+   },
+   "category": "vehicle-repair",
+   "hobby": "motorcycle-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 2 hours",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Motorcycle"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/3XSaIYDFwECmYSO6.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "c5524433b16b",
+   "title": "How to Check a Car MOT History Before Buying",
+   "description": "Before you buy a used car in the UK, its MOT...",
+   "url": "https://www.ifixit.com/Guide/How+to+Check+a+Car+MOT+History+Before+Buying/255265",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "JamesTurnerMOT",
+    "url": "https://www.ifixit.com/User/6260358"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Technique",
+    "Car and Truck"
+   ],
+   "image_url": null,
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "9a2c33d25e8d",
+   "title": "Device Replacement",
+   "description": "",
+   "url": "https://www.ifixit.com/Guide/Device+Replacement/241102",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Luis Morales Godoy",
+    "url": "https://www.ifixit.com/User/6007806"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Volkswagen",
+    "Volkswagen Golf VII"
+   ],
+   "image_url": null,
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "d75302b8cd65",
+   "title": "2026 Hyundai Elantra Key Fob Battery Replacement",
+   "description": "Use this guide to replace a dead or low-voltage...",
+   "url": "https://www.ifixit.com/Guide/2026+Hyundai+Elantra+Key+Fob+Battery+Replacement/244028",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "HAMZA",
+    "url": "https://www.ifixit.com/User/6027917"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 5 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Hyundai",
+    "Hyundai Elantra"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/sFYMJCMxqPDJDa4V.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "d1e42b597ddc",
+   "title": "2024-2026 Lexus TX350 Cabin Air Filter Replacement",
+   "description": "Use this guide to replace the cabin air filter...",
+   "url": "https://www.ifixit.com/Guide/2024+2025+2026+Lexus+TX350+Cabin+Air+Filter+Replacement/243201",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Le Tran",
+    "url": "https://www.ifixit.com/User/6032294"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 10 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Lexus"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/Qm2ATYLCYc5BJsWP.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "994243c35c52",
+   "title": "2024 Ford Mustang GT Engine Air Filters Replacement",
+   "description": "This guide explains how to replace the two...",
+   "url": "https://www.ifixit.com/Guide/2024+Ford+Mustang+GT+Engine+Air+Filters+Replacement/246069",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Alexander Bourdeth",
+    "url": "https://www.ifixit.com/User/6030695"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 15 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Ford",
+    "Ford Mustang"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/3vsmL6HOrGfswKxW.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "23f38e4655cd",
+   "title": "2022-2026 Toyota GR86 Cabin Air Filter Replacement",
+   "description": "If the air from your 2022-2026 Toyota GR86's...",
+   "url": "https://www.ifixit.com/Guide/2022+2023+2024+2025+2026+Toyota+GR86+Cabin+Air+Filter+Replacement/244045",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Kai Yang Hao",
+    "url": "https://www.ifixit.com/User/6025148"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 10 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/UAG1CWdJ6KhlXHKW.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "ae0c9fbcfa00",
+   "title": "2018-2022 Honda Accord Windshield Wipers Replacement",
+   "description": "Use this guide to replace the rubber wiper...",
+   "url": "https://www.ifixit.com/Guide/2018+2019+2020+2021+2022+Honda+Accord+Windshield+Wipers+Replacement/254402",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "DavidTFakunle",
+    "url": "https://www.ifixit.com/User/6123372"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 10 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Honda",
+    "2018-2022 Honda Accord"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/JQXOe4WYGQsIJarf.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "ec7a2f318c87",
+   "title": "2018 Chevrolet Colorado Taillight Replacement",
+   "description": "This guide explains how to replace a taillight...",
+   "url": "https://www.ifixit.com/Guide/2018+Chevrolet+Colorado+Taillight+Replacement/248862",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Camden Korth",
+    "url": "https://www.ifixit.com/User/6112111"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 10 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Chevrolet"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/oODjBj4LpuK3uBAb.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "9e99cb5f4cd8",
+   "title": "2015-2020 Ford F-150 Front Bumper Replacement",
+   "description": "A bent face bar, a cracked end cap, or rust...",
+   "url": "https://www.ifixit.com/Guide/2015+2016+2017+2018+2019+2020+Ford+F-150+Front+Bumper+Replacement/255554",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Parts District",
+    "url": "https://www.ifixit.com/User/5843010"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 2 hours",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Ford",
+    "2015-2017 Ford F150"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/kHgub4nxlrMNBTMv.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "420d9c057de1",
+   "title": "2015-2017 Ford F-150 Windshield Washer Reservoir Replacement",
+   "description": "If your F-150 leaves a puddle of blue fluid...",
+   "url": "https://www.ifixit.com/Guide/2015+2016+2017+Ford+F-150+Windshield+Washer+Reservoir+Replacement/255843",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Parts District",
+    "url": "https://www.ifixit.com/User/5843010"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 2 hours",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Ford",
+    "2015-2017 Ford F150"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/ck1UpEdJiRMOCHq2.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "bf53743683d4",
+   "title": "2014-2018 Chevrolet Silverado 1500 Side Mirror Replacement",
+   "description": "A cracked mirror housing, a floppy mirror head...",
+   "url": "https://www.ifixit.com/Guide/2014+2015+2016+2017+2018+Chevrolet+Silverado+1500+Side+Mirror+Replacement/255512",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Parts District",
+    "url": "https://www.ifixit.com/User/5843010"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 45 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Chevrolet",
+    "Chevrolet Silverado"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/NkgL6fmF5G2PiRsu.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "568c7e65d13d",
+   "title": "2007-2012 Jeep Wrangler Headlight Assembly Replacement",
+   "description": "The JK Wrangler kept the same round 7-inch...",
+   "url": "https://www.ifixit.com/Guide/2007+2008+2009+2010+2011+2012+Jeep+Wrangler+Headlight+Assembly+Replacement/255685",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Parts District",
+    "url": "https://www.ifixit.com/User/5843010"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 45 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Jeep",
+    "2007-2012 Jeep Wrangler"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/4I6KWZd1h4XBZDgh.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "8accbfcd4d23",
+   "title": "2007-2011 Toyota Camry Low Beam H11 to H9 Modification Replacement",
+   "description": "This guide addresses the poor performance of...",
+   "url": "https://www.ifixit.com/Guide/2007+2008+2009+2010+2011+Toyota+Camry+Low+Beam+H11+to+H9+Modification+Replacement/255211",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Robin Taylor",
+    "url": "https://www.ifixit.com/User/2820232"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 2 hours",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota",
+    "2007-2011 Toyota Camry"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/pbx5HKCeIThFRUJf.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "b9ae92628394",
+   "title": "2003-2007 Chevrolet Silverado 1500 Front Fender Replacement",
+   "description": "Rust bubbling over the front wheel arch is the...",
+   "url": "https://www.ifixit.com/Guide/2003+2004+2005+2006+2007+Chevrolet+Silverado+1500+Front+Fender+Replacement/255449",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Parts District",
+    "url": "https://www.ifixit.com/User/5843010"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 2 hours",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Chevrolet",
+    "1999-2007 Chevrolet Silverado"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/rGXIZM6esMxxXgQL.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "227a8006c675",
+   "title": "1986-1993 Volvo 240 Instrument Cluster Backlight Bulb Replacement",
+   "description": "If you're having a hard time seeing the...",
+   "url": "https://www.ifixit.com/Guide/1986+1987+1988+1989+1990+1991+1992+1993+Volvo+240+Instrument+Cluster+Backlight+Bulb+Replacement/248874",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Julian Hightower",
+    "url": "https://www.ifixit.com/User/6112123"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 20 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Volvo",
+    "1986-1993 Volvo 240"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/DIrr15AvtONwkGIZ.standard",
+   "first_seen": "2026-12-21T16:56:35Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
   {
    "id": "47a090c9b952",
    "title": "2018-Present Toyota Corolla Engine Air Filter Replacement",
@@ -10029,7 +10551,7 @@
   {
    "id": "9097ae98309f",
    "title": "Mercedes W123 High-pressure Power Steering Hose Replacement",
-   "description": "The high-pressure power steering hose uses \" fi...",
+   "description": "The high-pressure power steering hose uses \"fie...",
    "url": "https://www.ifixit.com/Guide/Mercedes+W123+High-pressure+Power+Steering+Hose+Replacement/117267",
    "source": "ifixit-vehicles",
    "creator": {
@@ -21501,7 +22023,7 @@
   {
    "id": "3527ab06d84c",
    "title": "Halogen Headlight Bulbs Replacement",
-   "description": "but the headlights look great using a simple h...",
+   "description": "Did you know that halogen headlights deteriorat...",
    "url": "https://www.ifixit.com/Guide/Halogen+Headlight+Bulbs+Replacement/245374",
    "source": "ifixit-vehicles",
    "creator": {
@@ -46876,7 +47398,7 @@
   {
    "id": "4d0125e8c079",
    "title": "2005-2010 Chrysler 300C Rear Licence Plate Light Replacement",
-   "description": "While the official Service Manual p381 \" is if ...",
+   "description": "While the official Service Manual p381 \"explain...",
    "url": "https://www.ifixit.com/Guide/2005+2006+2007+2008+2009+2010+Chrysler+300C+Rear+Licence+Plate+Light+Replacement/210236",
    "source": "ifixit-vehicles",
    "creator": {
