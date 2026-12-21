@@ -246,7 +246,10 @@
           "\\bntrs\\b",
           "\\bnaca\\b",
           "\\w \\bv\\. \\w",
-          "\\bco\\. v\\."
+          "\\bco\\. v\\.",
+          "\\bbanjo\\b",
+          "\\bnotation\\b",
+          "\\btwo[- ]step\\b"
         ],
         "dated_by_publication": true
       }
