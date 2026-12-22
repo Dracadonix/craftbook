@@ -87,6 +87,16 @@ class DataStore:
         write_json(self.dir / "runs.json", log)
 
 
+def _union(first, second):
+    seen, out = set(), []
+    for tag in list(first) + list(second):
+        key = tag.lower() if isinstance(tag, str) else tag
+        if key not in seen:
+            seen.add(key)
+            out.append(tag)
+    return out
+
+
 def merge(existing, found, rejected, timestamp):
     """
     Combine newly found entries into the saved ones.
@@ -114,7 +124,12 @@ def merge(existing, found, rejected, timestamp):
         for key, value in item.items():
             if key in ("first_seen", "last_checked"):
                 continue
-            if value not in (None, "", [], {}) and not (key == "creator" and not value.get("name")):
+            if key == "tags" and isinstance(value, list):
+                # Tags come from several places (category listings, the page
+                # itself) and a run may not see all of them, e.g. an unchanged
+                # page isn't re-read. Keep every tag ever found.
+                combined[key] = _union(old.get("tags") or [], value)
+            elif value not in (None, "", [], {}) and not (key == "creator" and not value.get("name")):
                 combined[key] = value
         combined["last_checked"] = timestamp
         changed = {k: v for k, v in combined.items() if k != "last_checked"} != \
