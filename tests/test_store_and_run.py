@@ -31,6 +31,12 @@ class MergeTests(unittest.TestCase):
         merged, _ = merge(existing, [item("a", description="", tags=[])], set(), "now")
         self.assertEqual((merged["a"]["description"], merged["a"]["tags"]), ("keep me", ["t"]))
 
+    def test_saved_tags_are_kept_when_a_run_sees_fewer(self):
+        # An unchanged page isn't re-read, so a run may only see the listing's tags.
+        existing = {"a": item("a", tags=["United States recipes", "Recipes using bacon"])}
+        merged, _ = merge(existing, [item("a", tags=["Easy recipes", "united states recipes"])], set(), "now")
+        self.assertEqual(merged["a"]["tags"], ["United States recipes", "Recipes using bacon", "Easy recipes"])
+
     def test_nothing_is_deleted(self):
         merged, _ = merge({"a": item("a")}, [], set(), "now")
         self.assertIn("a", merged)
