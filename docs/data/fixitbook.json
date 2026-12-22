@@ -1,5 +1,5 @@
 {
- "count": 2086,
+ "count": 2097,
  "sources": {
   "wikibooks-cookbook": {
    "name": "Wikibooks Cookbook",
@@ -115,6 +115,345 @@
  ],
  "cuisines": [],
  "items": [
+  {
+   "id": "561953ffcf86",
+   "title": "2025-Present Toyota Camry Cabin Air Filter Replacement",
+   "description": "As cars get older, their cabin air filters can...",
+   "url": "https://www.ifixit.com/Guide/2025+2026+Toyota+Camry+Cabin+Air+Filter+Replacement/245270",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Vivian Mai",
+    "url": "https://www.ifixit.com/User/6022069"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 5 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota",
+    "2025-Present Toyota Camry"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/Q6oG4wf2smbFWVkT.standard",
+   "first_seen": "2026-12-21T21:22:13Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "48b83c73dfb3",
+   "title": "2018-2026 Volvo XC-60 Cabin Air Filter Replacement",
+   "description": "If you have a 2019-2026 Volvo XC-60 and have...",
+   "url": "https://www.ifixit.com/Guide/2018+2019+2020+2021+2022+2023+2024+2025+2026+Volvo+XC-60+Cabin+Air+Filter+Replacement/245621",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Arda Acimis",
+    "url": "https://www.ifixit.com/User/6021742"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 20 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Volvo"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/5gUw2E5sTFmSIv5H.standard",
+   "first_seen": "2026-12-21T21:22:13Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "25b2c4cd60e6",
+   "title": "2018 Honda Fit LX Cabin Air Filter Replacement",
+   "description": "This guide explains how to replace the cabin...",
+   "url": "https://www.ifixit.com/Guide/2018+Honda+Fit+LX+Cabin+Air+Filter+Replacement/248656",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Aislinn Keohan",
+    "url": "https://www.ifixit.com/User/6095846"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 5 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Honda",
+    "Honda fit"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/2O6cpRpeEVjwngYv.standard",
+   "first_seen": "2026-12-21T21:22:13Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "a9a3d6396cde",
+   "title": "2014-Present Kia Soul Brake Light Replacement",
+   "description": "If you become aware that the brake light of...",
+   "url": "https://www.ifixit.com/Guide/2014-Present+Kia+Soul+Brake+Light+Replacement/141884",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Jean Guerrier",
+    "url": "https://www.ifixit.com/User/3894173"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 2 hours",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Kia",
+    "2014-Present Kia Soul"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/stGnlA3AUlMHHFhu.standard",
+   "first_seen": "2026-12-21T21:22:13Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "d82340b65679",
+   "title": "2014 Chevrolet Impala Left Rear Taillight Replacement",
+   "description": "In this guide, I will walk through the...",
+   "url": "https://www.ifixit.com/Guide/2014+Chevrolet+Impala+Left+Rear+Taillight+Replacement/249266",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Quenterious",
+    "url": "https://www.ifixit.com/User/6122539"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 20 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Chevrolet"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/4SWBZWTLdhKhXrnb.standard",
+   "first_seen": "2026-12-21T21:22:13Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "bb1e481f5ace",
+   "title": "2010-2024 Toyota 4Runner Cabin Air Filter Replacement",
+   "description": "After long periods of use, cabin air filters...",
+   "url": "https://www.ifixit.com/Guide/2010+2011+2012+2013+2014+2015+2016+2017+2018+2019+2020+2021+2022+2023+2024+Toyota+4Runner+Cabin+Air+Filter+Replacement/244935",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Eric Banks",
+    "url": "https://www.ifixit.com/User/6021722"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 5 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota",
+    "2010-Present Toyota 4Runner"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/MOOvEDoiJxAWbBYH.standard",
+   "first_seen": "2026-12-21T21:22:13Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "326faa392f6f",
+   "title": "2010-2014 Subaru Outback Rear Signal Bulb Replacement",
+   "description": "Driving your car without a working signal light...",
+   "url": "https://www.ifixit.com/Guide/2010+2011+2012+2013+2014+Subaru+Outback+Rear+Signal+Bulb+Replacement/245159",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Kent Ikegami",
+    "url": "https://www.ifixit.com/User/6022087"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 20 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Subaru",
+    "2010-2014 Subaru Outback"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/ALkxN2MnYt6X5kAP.standard",
+   "first_seen": "2026-12-21T21:22:13Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "bf12ccd9b1db",
+   "title": "2007–2021 Toyota Tundra Engine Air Filter Replacement",
+   "description": "This guide will show you how to replace the...",
+   "url": "https://www.ifixit.com/Guide/2007%E2%80%932021+Toyota+Tundra+Engine+Air+Filter+Replacement/249292",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Bruce-Tyrone Walker",
+    "url": "https://www.ifixit.com/User/6127507"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 5 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota",
+    "2007–2021 Toyota Tundra"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/KPWc3QCYVLvvc3HD.standard",
+   "first_seen": "2026-12-21T21:22:13Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "241c5c7f4adb",
+   "title": "2006-2010 Kia Optima Windshield Wipers Replacement",
+   "description": "This is a step by step guide on how to replace...",
+   "url": "https://www.ifixit.com/Guide/2006+2007+2008+2009+2010+Kia+Optima+Windshield+Wipers+Replacement/249571",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "lea Acuna",
+    "url": "https://www.ifixit.com/User/6108985"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 5 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Kia",
+    "2006-2010 Kia Optima"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/hnnNMcZ3JTXHr2rC.standard",
+   "first_seen": "2026-12-21T21:22:13Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "4eb85a585796",
+   "title": "2006 Lexus ES 330 Starter Replacement",
+   "description": "A beginner-friendly guide on how to replace a...",
+   "url": "https://www.ifixit.com/Guide/2006+Lexus+ES+330+Starter+Replacement/249255",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Timothy",
+    "url": "https://www.ifixit.com/User/6125354"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 3 hours",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Lexus",
+    "2001-2006 Lexus ES"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/N4D2e4gG6xChhtqN.standard",
+   "first_seen": "2026-12-21T21:22:13Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "756f3d9b2cbc",
+   "title": "2005-2011 Volkswagen Jetta Headlight Replacement",
+   "description": "Use this guide to replace a front headlight...",
+   "url": "https://www.ifixit.com/Guide/2005+2006+2007+2008+2009+2010+2011+Volkswagen+Jetta+Headlight+Replacement/245196",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Tanner Gray",
+    "url": "https://www.ifixit.com/User/6021733"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 15 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Volkswagen",
+    "2005-2011 Volkswagen Jetta"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/1KPA2pXxatJEGxKj.standard",
+   "first_seen": "2026-12-21T21:22:13Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
   {
    "id": "0202804bc1df",
    "title": "Toyota Yaris 3 Headlight Height Adjustment",
