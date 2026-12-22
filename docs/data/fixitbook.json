@@ -1,5 +1,5 @@
 {
- "count": 2097,
+ "count": 2105,
  "sources": {
   "wikibooks-cookbook": {
    "name": "Wikibooks Cookbook",
@@ -115,6 +115,252 @@
  ],
  "cuisines": [],
  "items": [
+  {
+   "id": "d2ecf1bbcd64",
+   "title": "How to Replace a USB Module in a 2023 Toyota GR86",
+   "description": "Hi! This is a guide to show you how to replace...",
+   "url": "https://www.ifixit.com/Guide/How+to+Replace+a+USB+Module+in+a+2023+Toyota+GR86/242768",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Timothy Nguyen",
+    "url": "https://www.ifixit.com/User/5987058"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 30 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/SJYZJqNsQpOvvFm5.standard",
+   "first_seen": "2026-12-22T21:19:10Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "cdb3c0a11367",
+   "title": "How to Apply Ceramic Coating for Car Paint Protection",
+   "description": "The intense Texas sun and heat can take a toll...",
+   "url": "https://www.ifixit.com/Guide/How+to+Apply+Ceramic+Coating+for+Car+Paint+Protection/243036",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Aliaksandra Palei",
+    "url": "https://www.ifixit.com/User/6017653"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Very easy",
+   "estimated_time": "Up to 3 hours",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Technique",
+    "Car and Truck"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/VJlTR2diGRLVBAtd.standard",
+   "first_seen": "2026-12-22T21:19:10Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "b763eb8bd5d7",
+   "title": "2025-Present Toyota Camry Cabin Air Filter Replacement",
+   "description": "As cars get older, their cabin air filters can...",
+   "url": "https://www.ifixit.com/Guide/2025-Present+Toyota+Camry+Cabin+Air+Filter+Replacement/245270",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Vivian Mai",
+    "url": "https://www.ifixit.com/User/6022069"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 5 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota",
+    "2025-Present Toyota Camry"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/Q6oG4wf2smbFWVkT.standard",
+   "first_seen": "2026-12-22T21:19:10Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "0d8d80d104ed",
+   "title": "2019 Acura ILX Tail Light Bulb Replacement",
+   "description": "Taillights on cars go out all the time, and...",
+   "url": "https://www.ifixit.com/Guide/2019+Acura+ILX+Tail+Light+Bulb+Replacement/243186",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Leah Legkiy",
+    "url": "https://www.ifixit.com/User/5997704"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 25 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Acura",
+    "Acura ILX"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/vIqvqLNwUdxiP25r.standard",
+   "first_seen": "2026-12-22T21:19:10Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "aa60b86c4978",
+   "title": "2018-2024 Toyota Camry Spark Plugs Replacement",
+   "description": "In a 2018-2024 Toyota Camry LE with a 2.5L...",
+   "url": "https://www.ifixit.com/Guide/2018+2019+2020+2021+2022+2023+2024+Toyota+Camry+Spark+Plugs+Replacement/242828",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "HoangVuong",
+    "url": "https://www.ifixit.com/User/5995013"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 1 hour",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota",
+    "2018-2024 Toyota Camry"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/bxaotaBXvRVu6rNo.standard",
+   "first_seen": "2026-12-22T21:19:10Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "c46d1065a511",
+   "title": "2018-2020 Ford F-150 Grille Replacement",
+   "description": "A cracked or stone-chipped grille is usually...",
+   "url": "https://www.ifixit.com/Guide/2018+2019+2020+Ford+F-150+Grille+Replacement/255884",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Parts District",
+    "url": "https://www.ifixit.com/User/5843010"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 2 hours",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Ford",
+    "2015-2017 Ford F150"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/CqywvhFmkwu5xoE3.standard",
+   "first_seen": "2026-12-22T21:19:10Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "85f18b31c5db",
+   "title": "2016–2020 Honda Civic Shift Boot Collar Replacement",
+   "description": "Use this guide to replace the shift boot collar...",
+   "url": "https://www.ifixit.com/Guide/2016%E2%80%932020+Honda+Civic+Shift+Boot+Collar+Replacement/246280",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Cooper Chandler",
+    "url": "https://www.ifixit.com/User/6025192"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Moderate",
+   "estimated_time": "Up to 2 hours",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Honda",
+    "Honda civic 2016"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/XOZjurdCwUVhZvjv.standard",
+   "first_seen": "2026-12-22T21:19:10Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
+  {
+   "id": "1fdec33e3378",
+   "title": "2007-2011 Toyota Camry Mass Air Flow Sensor Cleaning/Replacement",
+   "description": "A properly working mass airflow(MAF) sensor...",
+   "url": "https://www.ifixit.com/Guide/2007+2008+2009+2010+2011+Toyota+Camry+Mass+Air+Flow+Sensor+Cleaning-Replacement/243224",
+   "source": "ifixit-vehicles",
+   "creator": {
+    "name": "Gavin Blackburn",
+    "url": "https://www.ifixit.com/User/5995367"
+   },
+   "category": "vehicle-repair",
+   "hobby": "car-repair",
+   "project_type": "guide",
+   "difficulty": "Easy",
+   "estimated_time": "Up to 35 minutes",
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Replacement",
+    "Toyota",
+    "2007-2011 Toyota Camry"
+   ],
+   "image_url": "https://guide-images.cdn.ifixit.com/igi/WoUMJeZNRxfgSLu4.standard",
+   "first_seen": "2026-12-22T21:19:10Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": null,
+   "nutrition": null
+  },
   {
    "id": "561953ffcf86",
    "title": "2025-Present Toyota Camry Cabin Air Filter Replacement",
