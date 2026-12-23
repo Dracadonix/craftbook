@@ -544,7 +544,8 @@
         "allowed_hobbies": [
           "car-repair",
           "motorcycle-repair"
-        ]
+        ],
+        "same_page_pattern": "ifixit\\.com/Guide/[^/]+/(\\d+)$"
       }
     },
     {

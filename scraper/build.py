@@ -4,6 +4,7 @@ Builds the files the website reads (docs/data/) from the saved data (data/).
 The website only ever reads these generated files; it never contacts any other site.
 catalog.json is Craftbook; fixitbook.json is Fixitbook (car and motorcycle repair).
 """
+import re
 from pathlib import Path
 
 from .allergens import AllergenMatcher, load_allergens
@@ -22,6 +23,23 @@ FOOD_CATEGORY = "cooking-and-baking"
 SECTIONS = {"craftbook": "catalog.json", "fixitbook": "fixitbook.json"}
 
 
+def _drop_renamed_copies(items, same_page):
+    newest = {}
+    for item in items:
+        pattern = same_page.get(item["source"])
+        match = re.search(pattern, item.get("url") or "") if pattern else None
+        if not match:
+            continue
+        key = (item["source"], match.group(1))
+        best = newest.get(key)
+        if best is None or (item.get("last_checked") or "", item.get("first_seen") or "") > \
+                (best.get("last_checked") or "", best.get("first_seen") or ""):
+            newest[key] = item
+    keep = {id(i) for i in newest.values()}
+    return [i for i in items if not (same_page.get(i["source"]) and re.search(same_page[i["source"]], i.get("url") or "")
+                                     and id(i) not in keep)]
+
+
 def build_site_data(store=None, out_dir=SITE_DATA_DIR):
     store = store or DataStore()
     rejected = store.rejected_ids()
@@ -38,6 +56,11 @@ def build_site_data(store=None, out_dir=SITE_DATA_DIR):
     for item in items:
         if force_type.get(item["source"]):
             item["project_type"] = force_type[item["source"]]
+    # A source can say how to spot the same page under two addresses, e.g. iFixit
+    # renames a guide's URL but keeps its number: "same_page_pattern" is a regex
+    # whose first group is that stable key. Only the most recently checked copy is shown.
+    same_page = {s["key"]: s.get("settings", {}).get("same_page_pattern") for s in store.sources_config()["sources"]}
+    items = _drop_renamed_copies(items, same_page)
     items.sort(key=lambda i: (i.get("first_seen") or "", i["title"].lower()), reverse=True)
     categories = read_json(store.dir / "categories.json", {"categories": []})["categories"]
     regions = load_cuisines(store.dir)
