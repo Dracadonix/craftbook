@@ -1,5 +1,5 @@
 {
- "count": 2105,
+ "count": 2069,
  "sources": {
   "wikibooks-cookbook": {
    "name": "Wikibooks Cookbook",
@@ -362,37 +362,6 @@
    "nutrition": null
   },
   {
-   "id": "561953ffcf86",
-   "title": "2025-Present Toyota Camry Cabin Air Filter Replacement",
-   "description": "As cars get older, their cabin air filters can...",
-   "url": "https://www.ifixit.com/Guide/2025+2026+Toyota+Camry+Cabin+Air+Filter+Replacement/245270",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Vivian Mai",
-    "url": "https://www.ifixit.com/User/6022069"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Easy",
-   "estimated_time": "Up to 5 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Toyota",
-    "2025-Present Toyota Camry"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/Q6oG4wf2smbFWVkT.standard",
-   "first_seen": "2026-12-21T21:22:13Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
    "id": "48b83c73dfb3",
    "title": "2018-2026 Volvo XC-60 Cabin Air Filter Replacement",
    "description": "If you have a 2019-2026 Volvo XC-60 and have...",
@@ -447,37 +416,6 @@
     "Honda fit"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/2O6cpRpeEVjwngYv.standard",
-   "first_seen": "2026-12-21T21:22:13Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "a9a3d6396cde",
-   "title": "2014-Present Kia Soul Brake Light Replacement",
-   "description": "If you become aware that the brake light of...",
-   "url": "https://www.ifixit.com/Guide/2014-Present+Kia+Soul+Brake+Light+Replacement/141884",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Jean Guerrier",
-    "url": "https://www.ifixit.com/User/3894173"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 2 hours",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Kia",
-    "2014-Present Kia Soul"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/stGnlA3AUlMHHFhu.standard",
    "first_seen": "2026-12-21T21:22:13Z",
    "cuisine": null,
    "allergens": null,
@@ -1285,37 +1223,6 @@
    "nutrition": null
   },
   {
-   "id": "7423c04cc3aa",
-   "title": "2015-Present Audi A4 (B9) Engine Replacement",
-   "description": "",
-   "url": "https://www.ifixit.com/Guide/2015-Present+Audi+A4+(B9)+Engine+Replacement/249681",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Riyan Khan",
-    "url": "https://www.ifixit.com/User/6150831"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 55 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Audi",
-    "2015-Present Audi A4 (B9)"
-   ],
-   "image_url": null,
-   "first_seen": "2026-12-11T08:33:24Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
    "id": "2046fda3d8e3",
    "title": "2014-Present Kia Soul Side Mirror Replacement",
    "description": "Use this guide to replace a damaged side view...",
@@ -1340,37 +1247,6 @@
     "2014-Present Kia Soul"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/xsSTYkyYKZFuVoMA.standard",
-   "first_seen": "2026-12-11T08:33:24Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "76a9496efa6e",
-   "title": "2013-Present Nissan Sentra Windshield Wiper Blades Replacement",
-   "description": "This guide provides a step-by-step instructions...",
-   "url": "https://www.ifixit.com/Guide/2013-Present+Nissan+Sentra+Windshield+Wiper+Blades+Replacement/169415",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Victor Kwan",
-    "url": "https://www.ifixit.com/User/4445519"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Easy",
-   "estimated_time": "Up to 5 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Nissan",
-    "2013-Present Nissan Sentra"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/te5gZrbNIQMAX2y1.standard",
    "first_seen": "2026-12-11T08:33:24Z",
    "cuisine": null,
    "allergens": null,
@@ -1471,68 +1347,6 @@
    "nutrition": null
   },
   {
-   "id": "9e469e60d414",
-   "title": "2010-Present Toyota 4Runner Antenna and Antenna Ornament Replacement",
-   "description": "Use this guide to replace a damaged antenna...",
-   "url": "https://www.ifixit.com/Guide/2010-Present+Toyota+4Runner+Antenna+and+Antenna+Ornament+Replacement/224837",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Jacob Medel",
-    "url": "https://www.ifixit.com/User/5638398"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Very easy",
-   "estimated_time": "Up to 10 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Toyota",
-    "2010-Present Toyota 4Runner"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/OyZFa1x3SLySBrQC.standard",
-   "first_seen": "2026-12-11T08:33:24Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "948d2a0f8aa9",
-   "title": "2008-Present Dodge Challenger Windshield Wiper Replacement",
-   "description": "Replacing windshield wipers can be difficult if...",
-   "url": "https://www.ifixit.com/Guide/2008-Present+Dodge+Challenger+Windshield+Wiper+Replacement/174405",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Amy",
-    "url": "https://www.ifixit.com/User/4528377"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Very easy",
-   "estimated_time": "Up to 20 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Dodge",
-    "2008-2023 Dodge Challenger"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/ISTLSR1P6VWZ4aDb.standard",
-   "first_seen": "2026-12-11T08:33:24Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
    "id": "e4c444353b61",
    "title": "2018-Present Toyota Corolla 12V Battery Replacement",
    "description": "If your 2020 Toyota Corolla is struggling to...",
@@ -1557,37 +1371,6 @@
     "2018-Present Toyota Corolla"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/UNHQS2QtM4PvW1iU.standard",
-   "first_seen": "2026-12-11T06:24:02Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "6c8ed8617e06",
-   "title": "2010-Present Toyota 4Runner Windshield Wipers Replacement",
-   "description": "In this guide, I will be showing you how to...",
-   "url": "https://www.ifixit.com/Guide/2010-Present+Toyota+4Runner+Windshield+Wipers+Replacement/142464",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Alan Le",
-    "url": "https://www.ifixit.com/User/3891714"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Very easy",
-   "estimated_time": "Up to 10 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Toyota",
-    "2010-Present Toyota 4Runner"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/QVXLkUELLmuLKJYX.standard",
    "first_seen": "2026-12-11T06:24:02Z",
    "cuisine": null,
    "allergens": null,
@@ -1810,37 +1593,6 @@
    "nutrition": null
   },
   {
-   "id": "813300476eca",
-   "title": "How to fix the seat heater in a 2008-Present Dodge Caravan",
-   "description": "Most commonly in the driver seat, but...",
-   "url": "https://www.ifixit.com/Guide/How+to+fix+the+seat+heater+in+a+2008+2009+2010+2011+2012+2013+2014+2015+2016+2017+2018+2019+2020+2021+2022+2023+2024+2025+2026+Dodge+Caravan/157173",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "steve",
-    "url": "https://www.ifixit.com/User/1673630"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 35 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Technique",
-    "Dodge",
-    "2008-Present Dodge Caravan"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/J2uL4blAfTIgurU5.standard",
-   "first_seen": "2026-12-11T03:59:32Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
    "id": "d813404ddd96",
    "title": "How to Check a Car's Tire Pressure",
    "description": "Your car’s tires need the proper amount of air...",
@@ -1864,161 +1616,6 @@
     "Car and Truck"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/HMXH6Nwee2tJpQoN.standard",
-   "first_seen": "2026-12-11T03:59:32Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "e3dfca23fee6",
-   "title": "2018-Present Toyota Corolla Tail Light Bulb Replacement",
-   "description": "Replacing lights in the rear of a Toyota...",
-   "url": "https://www.ifixit.com/Guide/2018+2019+2020+2021+2022+2023+2024+2025+2026+Toyota+Corolla+Tail+Light+Bulb+Replacement/170887",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Cecil Mrstik",
-    "url": "https://www.ifixit.com/User/4467759"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Easy",
-   "estimated_time": "Up to 1 hour",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Toyota",
-    "2018-Present Toyota Corolla"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/Ypu3HxJyJCFbaJ5C.standard",
-   "first_seen": "2026-12-11T03:59:32Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "44fb144669b9",
-   "title": "2018-Present Toyota Corolla Cabin Air Filter Replacement",
-   "description": "Replacing the Cabin Air Filter may sound like...",
-   "url": "https://www.ifixit.com/Guide/2018+2019+2020+2021+2022+2023+2024+2025+2026+Toyota+Corolla+Cabin+Air+Filter+Replacement/165558",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Desiray Huerta",
-    "url": "https://www.ifixit.com/User/4388631"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Easy",
-   "estimated_time": "Up to 5 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Toyota",
-    "2018-Present Toyota Corolla"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/5TVFpl3JtK4Mw1Lg.standard",
-   "first_seen": "2026-12-11T03:59:32Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "c112c8ecf567",
-   "title": "2015-Present Subaru Impreza WRX Wheel Replacement",
-   "description": "In this guide, we are replacing the current...",
-   "url": "https://www.ifixit.com/Guide/2015+2016+2017+2018+2019+2020+2021+2022+2023+2024+2025+2026+Subaru+Impreza+WRX+Wheel+Replacement/149121",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Nick Ayers",
-    "url": "https://www.ifixit.com/User/4115988"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 2 hours",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Subaru",
-    "Subaru WRX"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/Spo2jhYrRZELTfuj.standard",
-   "first_seen": "2026-12-11T03:59:32Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "27efe060b8b8",
-   "title": "2015-Present Nissan Maxima Headlight Bulb(s) Replacement",
-   "description": "A non-functioning headlight can lead to...",
-   "url": "https://www.ifixit.com/Guide/2015+2016+2017+2018+2019+2020+2021+2022+2023+2024+2025+2026+Nissan+Maxima+Headlight+Bulb(s)+Replacement/155321",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Tyler Montgomery",
-    "url": "https://www.ifixit.com/User/4219065"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 30 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Nissan",
-    "2015-Present Nissan Maxima"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/j1Pj3QPlqvbSwAqd.standard",
-   "first_seen": "2026-12-11T03:59:32Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "e1b51575aaef",
-   "title": "2015-Present Hyundai Elantra I want to check why my rear left side indicator bulb is getting off suddenly and after tapping on i",
-   "description": "I want to check why my rear left side indicator...",
-   "url": "https://www.ifixit.com/Guide/2015-Present+Hyundai+Elantra+I+want+to+check+why+my+rear+left+side+indicator+bulb+is+getting+off+suddenly+and+after+tapping+on+i/233063",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Pradeep Dhanavade",
-    "url": "https://www.ifixit.com/User/5835073"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Hyundai",
-    "2015-Present Hyundai Elantra"
-   ],
-   "image_url": null,
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
@@ -2050,37 +1647,6 @@
     "2025-Present Kia Carnival MPV"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/VNtRPkwQErRVrkAT.standard",
-   "first_seen": "2026-12-11T03:59:32Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "f4891570d23c",
-   "title": "2014-Present Kia Sedona Cargo Lamp Assembly Replacement",
-   "description": "This guide shows how to remove and replace the...",
-   "url": "https://www.ifixit.com/Guide/2014+2015+2016+2017+2018+2019+2020+2021+2022+2023+2024+2025+2026+Kia+Sedona+Cargo+Lamp+Assembly+Replacement/205028",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "iRobot",
-    "url": "https://www.ifixit.com/User/1"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 20 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Kia",
-    "2025-Present Kia Carnival MPV"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/WuB6DAcADLpKZ4gB.standard",
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
@@ -2143,99 +1709,6 @@
     "2013-Present Nissan Rogue"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/XNQAZqx3SpKQb1dN.standard",
-   "first_seen": "2026-12-11T03:59:32Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "1582d2a6fef6",
-   "title": "2013-Present Nissan Rogue Cam shaft control solenoid Replacement",
-   "description": "This Guide is based on replacing the exhaust...",
-   "url": "https://www.ifixit.com/Guide/2013+2014+2015+2016+2017+2018+2019+2020+2021+2022+2023+2024+2025+2026+Nissan+Rogue+Cam+shaft+control+solenoid+Replacement/190640",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Robin Taylor",
-    "url": "https://www.ifixit.com/User/2820232"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 4 hours",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Nissan",
-    "2013-Present Nissan Rogue"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/ubWmHnQoUuEFaXMZ.standard",
-   "first_seen": "2026-12-11T03:59:32Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "0050768c7615",
-   "title": "2011-Present Dodge Charger Thermostat Replacement",
-   "description": "This guide demonstrates how to replace a...",
-   "url": "https://www.ifixit.com/Guide/2011+2012+2013+2014+2015+2016+2017+2018+2019+2020+2021+2022+2023+2024+2025+2026+Dodge+Charger+Thermostat+Replacement/167665",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "wyddrae",
-    "url": "https://www.ifixit.com/User/4406407"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 2 hours",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Dodge",
-    "2011-Present Dodge Charger"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/CNNYiGgcnTejGsQO.standard",
-   "first_seen": "2026-12-11T03:59:32Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "2960fb24f80c",
-   "title": "2010-Present Subaru Legacy Rear Door Reassembly",
-   "description": "This is a quick explanation on how to reconnect...",
-   "url": "https://www.ifixit.com/Guide/2010-Present+Subaru+Legacy+Rear+Door+Reassembly/24385",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Miroslav Djuric",
-    "url": "https://www.ifixit.com/User/17"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Technique",
-    "Subaru",
-    "2010-2014 Subaru Legacy"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/4w64KwhxlmjlEofG.standard",
    "first_seen": "2026-12-11T03:59:32Z",
    "cuisine": null,
    "allergens": null,
@@ -4319,37 +3792,6 @@
    "nutrition": null
   },
   {
-   "id": "42065eeb396d",
-   "title": "Verification of the car's air-conditioning. Did it lose its refrigerant gas? Chevrolet Aveo.",
-   "description": "",
-   "url": "https://www.ifixit.com/Guide/Verification+of+the+car's+air-conditioning.+Did+it+lose+its+refrigerant+gas-+Chevrolet+Aveo./162178",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Carlos López (España - Spain)",
-    "url": "https://www.ifixit.com/User/1252901"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 30 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Chevrolet",
-    "2002-2011 Chevrolet Aveo"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/HRiqP4BqKJkDsWJV.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
    "id": "9c58d1f99b46",
    "title": "Ventline PH Series RV Range Hood Fan Motor Replacement",
    "description": "If your Ventline PH Series RV range hood (model...",
@@ -4864,37 +4306,6 @@
     "Toyota Yaris key"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/VbnJPK4x1bcskPYs.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "1b396a8879db",
-   "title": "Toyota Yaris 3 Headlight Height Adjustment - June 2014",
-   "description": "Toyota Yaris 3 Hybrid Phase 1 - June 2014:...",
-   "url": "https://www.ifixit.com/Guide/Toyota+Yaris+3+Headlight+Height+Adjustment+-+June+2014/248177",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "CosinusTangente",
-    "url": "https://www.ifixit.com/User/6126357"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Easy",
-   "estimated_time": "Up to 15 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Technique",
-    "Toyota",
-    "Toyota Yaris"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/XpHgymfVTYeDYAjV.standard",
    "first_seen": "2026-12-10T11:49:26Z",
    "cuisine": null,
    "allergens": null,
@@ -8639,37 +8050,6 @@
    "nutrition": null
   },
   {
-   "id": "89bb00fd6029",
-   "title": "R1T Driver's side front door handle Replacement",
-   "description": "This guide is designed to help you replace the...",
-   "url": "https://www.ifixit.com/Guide/R1T+Driver's+side+front+door+handle+Replacement/204710",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Ian Larson",
-    "url": "https://www.ifixit.com/User/5152715"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 1 hour",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Rivian",
-    "R1T"
-   ],
-   "image_url": null,
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
    "id": "203e490fedd8",
    "title": "Purging air from the Coolant System",
    "description": "This Guide covers the simplest method to bleed...",
@@ -12088,37 +11468,6 @@
     "Mercedes W123"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/om4p6IdRDR3XHTQW.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "36c1ce4497b4",
-   "title": "Mercedes W123 Brake Line, Front Driver's Side Replacement",
-   "description": "The majority of your brake system is composed...",
-   "url": "https://www.ifixit.com/Guide/Mercedes+W123+Brake+Line+Front+Driver's+Side+Replacement/21518",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Nicolas Siemsen",
-    "url": "https://www.ifixit.com/User/742938"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 15 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Mercedes-Benz",
-    "Mercedes W123"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/vGhyJPNMEQcPRwWQ.standard",
    "first_seen": "2026-12-10T11:49:26Z",
    "cuisine": null,
    "allergens": null,
@@ -17357,37 +16706,6 @@
    "nutrition": null
   },
   {
-   "id": "10f5097f3831",
-   "title": "How to Repair Toyota Camry Driver's Side Windows, Seat Belt, and Lock",
-   "description": "After no clear guide on options for fixing this...",
-   "url": "https://www.ifixit.com/Guide/How+to+Repair+Toyota+Camry+Driver's+Side+Windows+Seat+Belt+and+Lock/33936",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Ricky",
-    "url": "https://www.ifixit.com/User/690045"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Technique",
-    "Toyota",
-    "Toyota Camry"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/L2lUCFUADLUDscD3.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
    "id": "40c130df3669",
    "title": "How to Repair the Rear Cup Holder in a 2005-2013 Nissan Frontier",
    "description": "Is there a broken rear cup holder in your...",
@@ -17999,36 +17317,6 @@
    "nutrition": null
   },
   {
-   "id": "ee44a64edcb0",
-   "title": "How to Remove Scratches from a Car's Interior",
-   "description": "Daily wear and tear from groceries, luggage and...",
-   "url": "https://www.ifixit.com/Guide/How+to+Remove+Scratches+from+a+Car's+Interior/139075",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Ryan Vogt",
-    "url": "https://www.ifixit.com/User/3692924"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Easy",
-   "estimated_time": "Up to 20 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Technique",
-    "Car and Truck"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/wSYUrT3ZVrn3vj4C.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
    "id": "eac7535f32bb",
    "title": "How to Remove Rust on Car Body",
    "description": "This is a tutorial on how to get rid of rust...",
@@ -18267,37 +17555,6 @@
     "Car and Truck"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/n3xFIuLNrCjPGMqB.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "e200c2043734",
-   "title": "How To Remove a Vehicle's Headliner (2002 Dodge Dakota Ext Cab)",
-   "description": "In this guide we will be learning how to remove...",
-   "url": "https://www.ifixit.com/Guide/How+To+Remove+a+Vehicle's+Headliner+(2002+Dodge+Dakota+Ext+Cab)/140685",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Daniel Ulyanchuk",
-    "url": "https://www.ifixit.com/User/3822615"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 30 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Dodge",
-    "1997-2004 Dodge Dakota"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/wei2FOUGZtt5lf4p.standard",
    "first_seen": "2026-12-10T11:49:26Z",
    "cuisine": null,
    "allergens": null,
@@ -18851,36 +18108,6 @@
     "Auto Part"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/3TycxP4xoLpIMKdY.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "4f7d0ceb0493",
-   "title": "How to know the manufacture's date of an automobile battery before buying it?",
-   "description": "",
-   "url": "https://www.ifixit.com/Guide/How+to+know+the+manufacture's+date+of+an+automobile+battery+before+buying+it-/157710",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Carlos López (España - Spain)",
-    "url": "https://www.ifixit.com/User/1252901"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Very easy",
-   "estimated_time": "Up to 5 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Technique",
-    "Car and Truck"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/BjsJ4E5kUuTVpUBy.standard",
    "first_seen": "2026-12-10T11:49:26Z",
    "cuisine": null,
    "allergens": null,
@@ -21090,36 +20317,6 @@
     "Mercedes W123"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/AfYAfmoCaMTVU2ap.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "f3144b9ee533",
-   "title": "How to Check a Car's Tire Pressure",
-   "description": "Your car’s tires need the proper amount of air...",
-   "url": "https://www.ifixit.com/Guide/How+to+Check+a+Car's+Tire+Pressure/122176",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Craig Lloyd",
-    "url": "https://www.ifixit.com/User/1500101"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Very easy",
-   "estimated_time": "Up to 5 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Technique",
-    "Car and Truck"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/HMXH6Nwee2tJpQoN.standard",
    "first_seen": "2026-12-10T11:49:26Z",
    "cuisine": null,
    "allergens": null,
@@ -29180,37 +28377,6 @@
    "nutrition": null
   },
   {
-   "id": "b96d14cea9f2",
-   "title": "2018-Present Toyota Corolla Engine Air Filter Replacement",
-   "description": "The following repair guide will present a clear...",
-   "url": "https://www.ifixit.com/Guide/2018+2019+2020+2021+2022+2023+2024+2025+2026+Toyota+Corolla+Engine+Air+Filter+Replacement/170220",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Quoc Nguyen",
-    "url": "https://www.ifixit.com/User/4457846"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Easy",
-   "estimated_time": "Up to 20 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Toyota",
-    "2018-Present Toyota Corolla"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/qExi4An6VWbAuRwb.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
    "id": "bcaa43aaf60e",
    "title": "2018-Present Toyota Corolla Cabin Air Filter Replacement",
    "description": "Replacing the Cabin Air Filter may sound like...",
@@ -29235,37 +28401,6 @@
     "2018-Present Toyota Corolla"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/5TVFpl3JtK4Mw1Lg.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "0d1f2c9335ae",
-   "title": "2018-Present Toyota Corolla 12V Battery Replacement",
-   "description": "If your 2020 Toyota Corolla is struggling to...",
-   "url": "https://www.ifixit.com/Guide/2018-Present+Toyota+Corolla+12V+Battery+Replacement/226153",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Samiullah Mukhlis",
-    "url": "https://www.ifixit.com/User/5595023"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Easy",
-   "estimated_time": "Up to 30 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Toyota",
-    "2018-Present Toyota Corolla"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/UNHQS2QtM4PvW1iU.standard",
    "first_seen": "2026-12-10T11:49:26Z",
    "cuisine": null,
    "allergens": null,
@@ -30008,37 +29143,6 @@
     "2018–2024 Chevrolet Equinox"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/PmSkoxDlUtZTAsQD.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "6ff69c359ff4",
-   "title": "2017-Present Subaru Impreza Tail Lamp Replacement",
-   "description": "Use this guide to replace your tail lamp or...",
-   "url": "https://www.ifixit.com/Guide/2017+2018+2019+2020+2021+2022+2023+2024+2025+2026+Subaru+Impreza+Tail+Lamp+Replacement/178534",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "belnap89",
-    "url": "https://www.ifixit.com/User/4601529"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 1 hour",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Subaru",
-    "2017-Present Subaru Impreza"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/rTMARwyhHURxQjOU.standard",
    "first_seen": "2026-12-10T11:49:26Z",
    "cuisine": null,
    "allergens": null,
@@ -32608,37 +31712,6 @@
    "nutrition": null
   },
   {
-   "id": "2cde1474c0af",
-   "title": "2014-Present Kia Soul Side Mirror Replacement",
-   "description": "Use this guide to replace a damaged side view...",
-   "url": "https://www.ifixit.com/Guide/2014+2015+2016+2017+2018+2019+2020+2021+2022+2023+2024+2025+2026+Kia+Soul+Side+Mirror+Replacement/170191",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Alex D",
-    "url": "https://www.ifixit.com/User/4457434"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 45 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Kia",
-    "2014-Present Kia Soul"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/xsSTYkyYKZFuVoMA.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
    "id": "42b323c77661",
    "title": "2014-Present Kia Soul Brake Light Replacement",
    "description": "If you become aware that the brake light of...",
@@ -32663,37 +31736,6 @@
     "2014-Present Kia Soul"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/stGnlA3AUlMHHFhu.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "618b35ba5edb",
-   "title": "2014-Present Kia Sedona Cargo Lamp Bulb Replacement",
-   "description": "This guide shows how to remove and replace the...",
-   "url": "https://www.ifixit.com/Guide/2014-Present+Kia+Sedona+Cargo+Lamp+Bulb+Replacement/205024",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Arthur Shi",
-    "url": "https://www.ifixit.com/User/2315556"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 20 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Kia",
-    "2025-Present Kia Carnival MPV"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/VNtRPkwQErRVrkAT.standard",
    "first_seen": "2026-12-10T11:49:26Z",
    "cuisine": null,
    "allergens": null,
@@ -33648,99 +32690,6 @@
     "2013-Present Nissan Sentra"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/te5gZrbNIQMAX2y1.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "452ffac60324",
-   "title": "2013-Present Nissan Sentra Lower Control Arm Replacement",
-   "description": "",
-   "url": "https://www.ifixit.com/Guide/2013+2014+2015+2016+2017+2018+2019+2020+2021+2022+2023+2024+2025+2026+Nissan+Sentra+Lower+Control+Arm+Replacement/135239",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "OneTrick",
-    "url": "https://www.ifixit.com/User/3172464"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 1 hour",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Nissan",
-    "2013-Present Nissan Sentra"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/tRuKNAImsMjn4hXr.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "0797ff4742f3",
-   "title": "2013-Present Nissan Rogue Rear tailgate Hatch Gas Struts / Lift Supports (Without Power) Replacement",
-   "description": "Like all lift supports, those on the Nissan...",
-   "url": "https://www.ifixit.com/Guide/2013-Present+Nissan+Rogue+Rear+tailgate+Hatch+Gas+Struts+-+Lift+Supports+(Without+Power)+Replacement/176978",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Robin Taylor",
-    "url": "https://www.ifixit.com/User/2820232"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Easy",
-   "estimated_time": "Up to 15 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Nissan",
-    "2013-Present Nissan Rogue"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/DJuqqSBSvBoMtVfY.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "67b7fab866a3",
-   "title": "2013-Present Nissan Rogue Rear Rotors(Discs) and Pads Replacement",
-   "description": "Note: I've replaced rotors and pads on both my...",
-   "url": "https://www.ifixit.com/Guide/2013-Present+Nissan+Rogue+Rear+Rotors(Discs)+and+Pads+Replacement/152536",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Robin Taylor",
-    "url": "https://www.ifixit.com/User/2820232"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Moderate",
-   "estimated_time": "Up to 6 hours",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Nissan",
-    "2013-Present Nissan Rogue"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/XNQAZqx3SpKQb1dN.standard",
    "first_seen": "2026-12-10T11:49:26Z",
    "cuisine": null,
    "allergens": null,
@@ -36871,37 +35820,6 @@
    "nutrition": null
   },
   {
-   "id": "e0eff2e0a8a2",
-   "title": "2011-Present Ford Explorer Driver Side Front Pillar Trim Replacement",
-   "description": "This step-by-step guide demonstrates how to...",
-   "url": "https://www.ifixit.com/Guide/2011+2012+2013+2014+2015+2016+2017+2018+2019+2020+2021+2022+2023+2024+2025+2026+Ford+Explorer+Driver+Side+Front+Pillar+Trim+Replacement/165777",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Rosa Lopez Catalan",
-    "url": "https://www.ifixit.com/User/4375461"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Easy",
-   "estimated_time": "Up to 40 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Ford",
-    "2011-2019 Ford Explorer"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/taTPVI6OEPjDTXwF.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
    "id": "8ec55dd91a37",
    "title": "2011-Present Dodge Charger Thermostat Replacement",
    "description": "This guide demonstrates how to replace a...",
@@ -36926,37 +35844,6 @@
     "2011-Present Dodge Charger"
    ],
    "image_url": "https://guide-images.cdn.ifixit.com/igi/CNNYiGgcnTejGsQO.standard",
-   "first_seen": "2026-12-10T11:49:26Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": null,
-   "nutrition": null
-  },
-  {
-   "id": "81b7ff7e675b",
-   "title": "2011-Present Dodge Charger Key Fob Battery Replacement",
-   "description": "Dodge Charger Key fobs are known to have their...",
-   "url": "https://www.ifixit.com/Guide/2011+2012+2013+2014+2015+2016+2017+2018+2019+2020+2021+2022+2023+2024+2025+2026+Dodge+Charger+Key+Fob+Battery+Replacement/171491",
-   "source": "ifixit-vehicles",
-   "creator": {
-    "name": "Edgard Zaragoza",
-    "url": "https://www.ifixit.com/User/4474659"
-   },
-   "category": "vehicle-repair",
-   "hobby": "car-repair",
-   "project_type": "guide",
-   "difficulty": "Very easy",
-   "estimated_time": "Up to 10 minutes",
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Replacement",
-    "Dodge",
-    "2011-Present Dodge Charger"
-   ],
-   "image_url": "https://guide-images.cdn.ifixit.com/igi/bODSHdddh5fLkQqV.standard",
    "first_seen": "2026-12-10T11:49:26Z",
    "cuisine": null,
    "allergens": null,
