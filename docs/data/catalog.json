@@ -400523,7 +400523,7 @@
   {
    "id": "da1930cad42f",
    "title": "Torta de Acelga (Chard Pie)",
-   "description": "",
+   "description": "Torta de acelga (chard pie) is believed to be based on a spinach pie eaten in parts of Italy and is also very similar to the Greek ' spanakopita '. A very similar pie is eaten in the Ligurian Region during Easter, called Torta Pascualina. This pie is traditionally eaten on Good Friday in Gibraltar.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Torta_de_Acelga_(Chard_Pie)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -400533,10 +400533,19 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 small package puff pastry",
+    "6 bunches of acelga (chard)",
+    "6 eggs",
+    "Breadcrumbs",
+    "Grated cheese",
+    "Parsley",
+    "2 teaspoons minced garlic",
+    "Seasoning to taste"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
@@ -400545,7 +400554,12 @@
     "Medium Difficulty recipes",
     "Recipes using bread crumb",
     "Recipes using egg",
-    "Recipes using puff pastry"
+    "Recipes using puff pastry",
+    "Recipes",
+    "Recipes for pies and tarts",
+    "Recipes for pastries",
+    "Recipes using chard",
+    "Recipes using cheese"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -400554,8 +400568,9 @@
     "name": "Other European"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "milk",
      "egg",
      "wheat"
     ],
@@ -400575,7 +400590,7 @@
   {
    "id": "da2081bd6676",
    "title": "Tonkotsu Ramen",
-   "description": "",
+   "description": "Tonkotsu ramen is a dish of ramen noodles served in rich and fatty pork broth usually garnished with a variation of toppings (most of the time pork cutlets, green onions, and hard-boiled eggs split in two). There are many variations to this recipe. Some people add some chicken bones or beef bones to create a unique combination of flavors. A lot of the ingredients aren't available in just any…",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tonkotsu_Ramen",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -400585,26 +400600,71 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Difficult",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "servings": "5–6",
+   "materials": [
+    "12 eggs in shells",
+    "1 lb diced pork hock meat",
+    "3 green onions , cut into 1- inch pieces",
+    "1 thumb-sized piece of ginger , sliced",
+    "2 large cloves of garlic , sliced",
+    "½ cup soy sauce",
+    "2 tbsp cooking wine / sake / sherry",
+    "2 tbsp sugar",
+    "½ cup water",
+    "6 pork hock bones",
+    "3 green onion",
+    "1 Fuji apple",
+    "2 medium-sized yellow onions",
+    "1½ tbsp fresh grated ginger or 2 tsp prepackaged ginger paste",
+    "3 cloves of garlic , quartered",
+    "2 tbsp sesame oil",
+    "12–16 cups water",
+    "500 grams all-purpose flour or medium-strength flour",
+    "5 grams powdered kansui (see notes)",
+    "200 ml water",
+    "Potato or corn starch",
+    "500 grams side pork",
+    "50 ml soy sauce",
+    "50 ml mirin",
+    "1 tbsp sugar",
+    "500 ml water"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Recipes with metric units",
     "Difficult recipes",
-    "Recipes using egg"
+    "Recipes using egg",
+    "Recipes",
+    "Recipes using pork",
+    "Soup recipes",
+    "Recipes for pasta",
+    "Japanese recipes",
+    "Recipes using apple",
+    "Recipes using sugar",
+    "Recipes using cornstarch",
+    "Recipes using all-purpose flour",
+    "Recipes using fresh ginger",
+    "Recipes using green onion",
+    "Recipes using kansui",
+    "Recipes using mirin"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "Asian",
+    "name": "Japanese"
+   },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "egg",
-     "wheat"
+     "wheat",
+     "soy",
+     "sesame"
     ],
     "may": {},
     "labelled_free": []
@@ -400629,10 +400689,22 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "Soy sauce",
+    "Sugar",
+    "Worcestershire sauce",
+    "Ketchup",
+    "2 pork cutlets (boneless pork loin chop), about 1 cm thick",
+    "½ teaspoon kosher salt",
+    "⅛ teaspoon black pepper",
+    "1 egg (beaten)",
+    "2 tablespoons flour",
+    "½ cup panko (Japanese bread crumbs )",
+    "Vegetable oil for frying"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
@@ -400641,16 +400713,32 @@
     "Medium Difficulty recipes",
     "Recipes using bread crumb",
     "Recipes using egg",
-    "Main course recipes"
+    "Main course recipes",
+    "Recipes",
+    "Japanese recipes",
+    "Recipes using pork",
+    "Fried recipes",
+    "Deep fried recipes",
+    "Recipes using sugar",
+    "Recipes using salt",
+    "Recipes using pepper",
+    "Recipes using wheat flour",
+    "Recipes using vegetable oil",
+    "Recipes using ketchup"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "Asian",
+    "name": "Japanese"
+   },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "egg",
-     "wheat"
+     "fish",
+     "wheat",
+     "soy"
     ],
     "may": {},
     "labelled_free": []
@@ -400665,7 +400753,7 @@
   {
    "id": "d7b3f0012b9b",
    "title": "Tomatoes with Cheese Stuffing",
-   "description": "",
+   "description": "The addition of cheese to the stuffing used in these stuffed tomatoes means added flavor, as well as nutritive value in the form of protein, the food substance in which the tomatoes themselves are lacking. The bread crumbs used for the stuffing supply a large amount of carbohydrate, so that the completed dish, besides being a very attractive one, contains all the food principles in fairly large…",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tomatoes_with_Cheese_Stuffing",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -400675,22 +400763,37 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "20 minutes",
+   "servings": "6",
+   "materials": [
+    "6 tomatoes",
+    "1 cup bread crumbs",
+    "1 cup grated cheese",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tbsp butter",
+    "¼ cup hot water"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Vegetarian recipes",
     "Easy recipes",
-    "Recipes using bread crumb"
+    "Recipes using bread crumb",
+    "Recipes",
+    "Recipes using tomato",
+    "Recipes using cheese",
+    "Side dish recipes",
+    "Recipes for stuffing and dressing",
+    "Baked recipes",
+    "Recipes using butter"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "milk",
      "wheat"
@@ -400711,7 +400814,7 @@
   {
    "id": "c56f6af558e3",
    "title": "Tomato Sauce Piquante",
-   "description": "",
+   "description": "This page incorporates text from the public domain cookbook The Cook's Decameron: A Study In Taste, Containing Over Two Hundred Recipes For Italian Dishes by Emily Waters .",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tomato_Sauce_Piquante",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -400721,16 +400824,47 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "30 minutes",
+   "servings": "2",
+   "materials": [
+    "1 ounce ham",
+    "Butter",
+    "½ onion",
+    "½ carrot",
+    "½ stalk celery",
+    "1 bay leaf",
+    "1 sprig thyme",
+    "1 clove",
+    "4 peppercorns",
+    "⅓ cup vinegar",
+    "½ glass Chablis white wine",
+    "1 cup stock",
+    "6 tomatoes , cut up and strained of all their liquid",
+    "Veloute or Espagnole sauce",
+    "1 tsp castor sugar",
+    "Juice of ½ lemon",
+    "1 ounce butter"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Italian recipes",
     "Easy recipes",
-    "Recipes using broth and stock"
+    "Recipes using broth and stock",
+    "Recipes",
+    "Public domain recipes",
+    "Recipes using tomato",
+    "Recipes for sauces and condiments",
+    "Recipes for pasta sauce",
+    "Recipes using ham",
+    "Recipes using bay leaf",
+    "Recipes using superfine sugar",
+    "Recipes using butter",
+    "Recipes using carrot",
+    "Recipes using celery",
+    "Recipes using lemon juice",
+    "Recipes using clove"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -400739,8 +400873,10 @@
     "name": "Italian"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -400811,7 +400947,7 @@
   {
    "id": "8b77adabf17d",
    "title": "Tomato Pizza",
-   "description": "",
+   "description": "Tomato pie is a type of pizza , a food that is popular in Italy and the north east USA. Sometimes mistakenly considered an American dish, it is commonly found in bakeries throughout Italy and other countries, where it is simply called pizza and is often bought and consumed on the spot. It is generally made with canned tomatoes. In the USA, it is usually served at room temperature, but many…",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tomato_Pizza",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -400819,25 +400955,45 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "¾ pound mozzarella cheese , sliced",
+    "3 tablespoons extra-virgin olive oil",
+    "2 cloves garlic",
+    "1 large can crushed tomatoes",
+    "1 teaspoon dried pepper",
+    "1 pound (450 g ) pizza dough",
+    "3 tablespoons grated Pecorino Romano cheese"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
     "Medium Difficulty recipes",
-    "Recipes using pizza dough"
+    "Recipes using pizza dough",
+    "Recipes",
+    "Italian-American recipes",
+    "Recipes using tomato",
+    "Recipes using mozzarella",
+    "Recipes for pizza",
+    "Baked recipes",
+    "Recipes using pecorino",
+    "Recipes using garlic"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "North American",
+    "name": "American"
+   },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "milk",
      "wheat"
     ],
     "may": {},
@@ -400853,7 +401009,7 @@
   {
    "id": "56c724e5667b",
    "title": "Tomato Paste and Ham Sandwiches (Pan Tomaca)",
-   "description": "",
+   "description": "Pa amb tomàquet also called pa amb tomaca , is a sandwich style dish or tapa originating in Catalonia but now enjoyed all over Spain. It means \"bread with tomato\". It is lightly toasted bread, rubbed with fresh tomato and sprinkled with olive oil and salt, with optional rubbed garlic, and served with, for example, slices of cured ham or cheese. Pa amb tomàquet is typically served as a starter or…",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tomato_Paste_and_Ham_Sandwiches_(Pan_Tomaca)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -400863,16 +401019,28 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "servings": "4–6",
+   "materials": [
+    "Pa de pagès (Catalan bread) or 1 loaf French bread , sliced",
+    "2 ripe red tomatoes",
+    "2 tbsp olive oil",
+    "Sea salt",
+    "120 g (¼ lb ) sliced cured ham"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Spanish recipes",
     "Easy recipes",
-    "Recipes using bread"
+    "Recipes using bread",
+    "Recipes",
+    "Recipes for sandwiches",
+    "Recipes using tomato",
+    "Recipes using ham",
+    "Recipes using olive oil",
+    "Recipes using salt"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -400881,7 +401049,7 @@
     "name": "Spanish"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "wheat"
     ],
@@ -400908,22 +401076,36 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Medium",
+   "estimated_time": "1 hour",
+   "servings": "4",
+   "materials": [
+    "3–4 quarts boiling salted water",
+    "8 ounces spaghetti",
+    "3 tablespoons olive oil",
+    "4 slices smoked bacon , diced",
+    "1 medium onion , chopped",
+    "½ teaspoon –1 tablespoon crushed red pepper",
+    "12–16 ounces tomato sauce",
+    "2–4 ounces freshly-grated Parmesan cheese"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Medium Difficulty recipes",
     "Inexpensive recipes",
-    "Recipes using pasta and noodles"
+    "Recipes using pasta and noodles",
+    "Recipes",
+    "Camping recipes",
+    "Recipes using bacon",
+    "Recipes using parmesan",
+    "Recipes using chile flake"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "milk",
      "wheat"
@@ -400951,10 +401133,19 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "20-25 minutes",
+   "servings": "3",
+   "materials": [
+    "300 g (10 oz ) large pasta spirals (dry)",
+    "2 tbsp extra-virgin olive oil , more if you like it",
+    "2 large garlic cloves, crushed and finely chopped , more if you like it",
+    "4 large ripe tomatoes , well-chopped, seeds and skin included (remove the seeds and skin if you like, but it isn't…",
+    "1 handful of well-torn basil leaves",
+    "Salt , to taste",
+    "Pepper , to taste",
+    "4 tbsp freshly, finely grated Parmesan -style cheese ( Parmigiano Reggiano recommended!)"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
@@ -400962,14 +401153,22 @@
     "Kid-friendly recipes",
     "Vegetarian recipes",
     "Easy recipes",
-    "Recipes using pasta and noodles"
+    "Recipes using pasta and noodles",
+    "Recipes",
+    "Recipes for pasta sauce",
+    "Boiled recipes",
+    "Side dish recipes",
+    "Recipes using tomato",
+    "Recipes using basil",
+    "Recipes using garlic"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "milk",
      "wheat"
     ],
     "may": {},
@@ -400988,7 +401187,7 @@
   {
    "id": "44291e1587ac",
    "title": "Tomato Ketchup",
-   "description": "",
+   "description": "This ketchup recipe does not call for something you've never heard of, and does not call to simmer for 3 hours like some other recipes do!",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tomato_Ketchup",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -400998,15 +401197,25 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "24 oz tomato paste",
+    "1 tbsp salt",
+    "¼ cup malt vinegar",
+    "2 tbsp garlic powder",
+    "2 tbsp onion powder"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "American recipes",
-    "Very Easy recipes"
+    "Very Easy recipes",
+    "Recipes",
+    "Recipes using tomato",
+    "Boiled recipes",
+    "Recipes for ketchup"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -401015,8 +401224,10 @@
     "name": "American"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "wheat"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -401087,7 +401298,7 @@
   {
    "id": "57013b3ebcd2",
    "title": "Tomato Curry",
-   "description": "",
+   "description": "This recipe was adapted from Grand Union Cookbook , compiled by Margaret Compton (Grand Union Tea Co., 1902).",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tomato_Curry",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -401097,22 +401308,42 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 apple , grated",
+    "1 onion , chopped",
+    "2 tomatoes , sliced",
+    "2 oz (55 g ) butter",
+    "1 tsp (5 ml ) curry powder",
+    "Milk",
+    "Salt",
+    "Black pepper",
+    "Boiled rice"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes using tomato",
+    "Recipes using apple",
+    "Recipes for curry",
+    "Recipes using rice",
+    "Recipes using butter",
+    "Recipes using curry powder",
+    "Recipes using milk"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -401126,7 +401357,7 @@
   {
    "id": "6576f28a23f1",
    "title": "Tomato Concassé",
-   "description": "",
+   "description": "Tomato concassé (French tomates concassées ) is skinned, de-seeded, and diced tomato.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tomato_Concass%C3%A9",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -401136,22 +401367,27 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
+   "difficulty": "Medium",
+   "estimated_time": "50–60 minutes",
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 lb (450 g) tomatoes"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Recipes with metric units",
-    "Medium Difficulty recipes"
+    "Medium Difficulty recipes",
+    "Recipes",
+    "Recipes using tomato",
+    "Boiled recipes"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -401166,7 +401402,7 @@
   {
    "id": "98048311f6aa",
    "title": "Tomato Bredie",
-   "description": "",
+   "description": "Tomato bredie is a South African meal and it is good during the winter fare. Tomato Bredie is an old Cape name for a dish of meat and vegetables stewed together.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tomato_Bredie",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -401176,15 +401412,36 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "1 tablespoon vegetable oil",
+    "3½ pounds lamb or mutton breast chops, chopped into portions",
+    "2 tablespoons cake flour",
+    "1 large onion , chopped",
+    "2¼ pounds fresh tomatoes , chopped",
+    "1 tablespoon white vinegar",
+    "2 bay leaves",
+    "1 beef bouillon cube",
+    "1 teaspoon salt",
+    "1 teaspoon brown sugar",
+    "6 whole white peppercorns",
+    "½ teaspoon freshly ground black pepper",
+    "1 dash Worcestershire sauce",
+    "2 medium potatoes , quartered (Optional)"
+   ],
+   "tools": [
+    "Saucepan",
+    "Spoon",
+    "Mixing Bowl"
+   ],
    "techniques": [],
    "tags": [
     "South African recipes",
-    "Medium Difficulty recipes"
+    "Medium Difficulty recipes",
+    "Incomplete recipes",
+    "Recipes"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -401193,8 +401450,11 @@
     "name": "South African"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "fish",
+     "wheat"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -401208,7 +401468,7 @@
   {
    "id": "3bc2201bc030",
    "title": "Tomato Basil Soup with Garlic Toasts",
-   "description": "",
+   "description": "This soup is comfort food at its best. You know, get all cozy in the sofa, turn on your favorite flick, that kind of thing.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tomato_Basil_Soup_with_Garlic_Toasts",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -401218,16 +401478,40 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "1 cup tomato paste",
+    "¾ cup heavy cream",
+    "18 oz tomato juice",
+    "½ cup chicken broth",
+    "1 tbsp kosher salt , divided",
+    "1 tbsp freshly-ground black pepper",
+    "2 Roma tomatoes , diced",
+    "Extra-virgin olive oil",
+    "4 ea . ½- inch thick slices either French or Italian crusty white bread , cut on the bias",
+    "½ tsp garlic powder",
+    "2 large bunches fresh basil"
+   ],
+   "tools": [
+    "Immersion blender",
+    "Toaster oven",
+    "Basting brush"
+   ],
    "techniques": [],
    "tags": [
     "Italian recipes",
     "Medium Difficulty recipes",
-    "Recipes using bread"
+    "Recipes using bread",
+    "Recipes",
+    "Recipes using tomato",
+    "Recipes using basil",
+    "Soup recipes",
+    "Recipes using garlic powder",
+    "Recipes using heavy cream",
+    "Recipes using chicken broth and stock",
+    "Recipes using tomato juice"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -401236,8 +401520,9 @@
     "name": "Italian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "milk",
      "wheat"
     ],
     "may": {},
@@ -401253,7 +401538,7 @@
   {
    "id": "d6ef8b73eddf",
    "title": "Tomato Basil Sausage Pasta",
-   "description": "",
+   "description": "This tomato basil sausage pasta recipe is adapted from the YouTube channel Tasty. [ 1 ]",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tomato_Basil_Sausage_Pasta",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -401263,22 +401548,35 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "15 minutes",
+   "servings": "4",
+   "materials": [
+    "225 g (8 oz ) uncooked spaghetti",
+    "450 g (1 lb ) sausage meat",
+    "½ onion , chopped",
+    "1 teaspoon salt",
+    "1 teaspoon pepper",
+    "2 cups (500 g / 1.1 lb) marinara (tomato) sauce",
+    "1 cup (250 ml / 8.5 oz) milk",
+    "½ cup (50 g / 2 oz) fresh basil leaves, chopped"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Easy recipes",
-    "Recipes using pasta and noodles"
+    "Recipes using pasta and noodles",
+    "Recipes",
+    "Recipes using basil",
+    "Recipes using milk"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "milk",
      "wheat"
     ],
     "may": {},
@@ -401304,21 +401602,39 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "6 tomatoes , chopped or diced",
+    "1 red onion , diced",
+    "1 white onion, diced",
+    "Spring onion , chopped finely",
+    "Sliced black olives",
+    "Lebanese cucumber , peeled and diced",
+    "1 tsp vinegar",
+    "1 squirt lemon juice",
+    "Ground black pepper to taste",
+    "Sea salt to taste"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Very Easy recipes",
-    "Recipes for salad"
+    "Recipes for salad",
+    "Recipes",
+    "Recipes using tomato",
+    "Recipes using onion",
+    "Recipes using cucumber",
+    "Recipes using olive",
+    "Recipes using vinegar",
+    "Recipes using lemon juice"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -401343,22 +401659,51 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "30 minutes",
+   "servings": "4",
+   "materials": [
+    "400 grams (about 1 lb ) boneless chicken meat, diced",
+    "3 cups chicken stock",
+    "100 grams (3.5 oz) straw mushrooms , halved",
+    "6 cherry tomatoes",
+    "1 fresh lemongrass stem, cut into short lengths",
+    "2–3 kaffir lime leaves , torn",
+    "3 tbsp Thai fish sauce",
+    "4 tbsp fresh lime juice",
+    "½ tsp sugar",
+    "5–6 hot fresh Thai chilies , just broken with pestle"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes using chicken",
+    "Recipes using straw mushroom",
+    "Boiled recipes",
+    "Thai recipes",
+    "Soup recipes",
+    "Recipes using sugar",
+    "Recipes using Thai chile",
+    "Recipes using lime juice",
+    "Recipes using fish sauce",
+    "Recipes using chicken broth and stock",
+    "Recipes using kaffir lime",
+    "Recipes using lemongrass"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "Asian",
+    "name": "Thai"
+   },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "fish"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -401372,7 +401717,7 @@
   {
    "id": "bf0f5cf23953",
    "title": "Tom Kha Kai",
-   "description": "",
+   "description": "Tom kha kai (or tom kha gai ) is a Thai soup with the distinct, very Thai flavor of galangal , a rhizome somewhat similar to ginger . Kha means \"galangal\" in Thai. This version of the soup is made with chicken ( kai or gai ).",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tom_Kha_Kai",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -401382,23 +401727,56 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "½ hour",
+   "servings": "5",
+   "materials": [
+    "2½ cups (600 ml ) coconut milk",
+    "3¼ cups (775 ml) chicken stock",
+    "4 stalks lemongrass , cut into 1- inch (2.5 cm ) pieces or split lengthwise",
+    "2 x 1-inch (5 x 2.5 cm) cube galangal , sliced thin",
+    "3–4 mini Thai bird chilies , finely chopped",
+    "400 g chicken , cubed",
+    "1 medium onion , quartered",
+    "1 tomato , quartered and peeled",
+    "1 cup (150 g) mushrooms , sliced",
+    "1½ teaspoon sugar",
+    "¼ teaspoon pepper",
+    "3 tablespoons lime juice",
+    "2 tablespoons soy sauce",
+    "4 tablespoons cilantro"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
     "Easy recipes",
-    "Recipes for soup"
+    "Recipes for soup",
+    "Recipes",
+    "Thai recipes",
+    "Recipes using coconut milk",
+    "Recipes using sugar",
+    "Recipes using bird chile",
+    "Recipes using cilantro",
+    "Recipes using lime juice",
+    "Recipes using galangal",
+    "Recipes using chicken broth and stock",
+    "Recipes using lemongrass",
+    "Recipes using chicken",
+    "Recipes using mushroom"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "Asian",
+    "name": "Thai"
+   },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "wheat",
+     "soy"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -401412,7 +401790,7 @@
   {
    "id": "c242e979383c",
    "title": "Tokyo Pancake (Khanom Tokyo)",
-   "description": "",
+   "description": "Tokyo pancake (Thai: khanom Tokyo ) is a Thai street food consisting of a thin pancake that is filled and rolled. It can be savory or sweet, with fillings such as custard cream, sausage, and quail eggs.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tokyo_Pancake_(Khanom_Tokyo)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -401420,26 +401798,56 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 cup (140 grams / 4.9 oz ) wheat flour",
+    "½ tsp baking soda",
+    "2 eggs",
+    "½ cup (110 grams / 3.9 oz) sugar",
+    "½ cup (125 ml / 4.2 oz) fresh milk",
+    "Oil",
+    "50 grams (1.8 oz) minced pork",
+    "1 tsp soy sauce",
+    "1 tsp oil",
+    "Sausage",
+    "Quail egg",
+    "Flavouring, to taste",
+    "Pepper , to taste"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Medium Difficulty recipes",
-    "Recipes using egg"
+    "Recipes using egg",
+    "Recipes",
+    "Thai recipes",
+    "Recipes using ground pork",
+    "Pan fried recipes",
+    "Recipes for pancakes",
+    "Dessert recipes",
+    "Recipes using baking soda",
+    "Recipes using sugar",
+    "Recipes using wheat flour",
+    "Recipes using milk"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "Asian",
+    "name": "Thai"
+   },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
-     "egg"
+     "milk",
+     "egg",
+     "wheat",
+     "soy"
     ],
     "may": {},
     "labelled_free": []
@@ -401929,20 +402337,33 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "½ cup fresh red bell peppers , diced",
+    "½ cup raisins",
+    "1½ cups cubed tofu",
+    "2 cups water",
+    "2 cups instant couscous",
+    "1 tsp olive oil"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes using tofu",
+    "Boiled recipes",
+    "Side dish recipes",
+    "Recipes using red bell pepper",
+    "Recipes using couscous"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "wheat",
      "soy"
@@ -401960,7 +402381,7 @@
   {
    "id": "f3fa0a8a9e76",
    "title": "Tod Mun (Thai Fish Cakes)",
-   "description": "",
+   "description": "Tod mun (Thai fish cakes) can be found sold on the streets of Thailand and are a popular snack. At home they are perfect for an appetizer. There are many different recipes. The most common variant uses both fish and shrimp; this is the basic fish recipe.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tod_Mun_(Thai_Fish_Cakes)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -401970,17 +402391,35 @@
    "category": "cooking-and-baking",
    "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "½ cup (120 ml ) vegetable oil (for frying)",
+    "1 tablespoon (15 ml) sugar",
+    "½ teaspoon (7.5 ml) salt",
+    "120 grams (about ¼ lb ) green beans",
+    "360 grams (about ¾ lb) ground fish or fish paste ( pla kuud)",
+    "1 tablespoon (15 ml) red curry paste",
+    "1 egg",
+    "3 Kaffir lime leaves"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
     "Medium Difficulty recipes",
     "Recipes using egg",
-    "Appetizer recipes"
+    "Appetizer recipes",
+    "Recipes",
+    "Thai recipes",
+    "Recipes for curry",
+    "Recipes using fish",
+    "Deep fried recipes",
+    "Recipes using sugar",
+    "Recipes using vegetable oil",
+    "Recipes using kaffir lime",
+    "Recipes using green bean"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -401989,7 +402428,7 @@
     "name": "Thai"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "egg",
      "fish"
@@ -402009,7 +402448,7 @@
   {
    "id": "5bcff61d2d5c",
    "title": "Toasted Coconut Flakes",
-   "description": "",
+   "description": "These toasted coconut flakes are a crunchy, caramelized snack made from fresh coconut. They are a popular snack in Nigeria.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Toasted_Coconut_Flakes",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402019,15 +402458,27 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "Ripe fresh coconut",
+    "Granulated sugar",
+    "Salt"
+   ],
+   "tools": [
+    "Oven",
+    "Grater",
+    "Bowl",
+    "Baking sheet /tray"
+   ],
    "techniques": [],
    "tags": [
     "Nigerian recipes",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes using coconut",
+    "Recipes using granulated sugar"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -402036,7 +402487,7 @@
     "name": "Nigerian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -402061,26 +402512,45 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "24 ea . ¼- inch (0.5 cm ) French bread baguette slices",
+    "6 tbsp (about 90 ml ) melted butter",
+    "4 oz (140 g ) chopped pecans",
+    "1 tbsp (15 ml) peanut oil",
+    "Salt to taste",
+    "4 oz (140 g) cream cheese , room temperature",
+    "1 apple , cut into 24 slices",
+    "8 oz (280 g) chilled brie cheese, trimmed and sliced into 24 pieces",
+    "24 pecan halves"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
     "Easy recipes",
     "Recipes using bread",
-    "Appetizer recipes"
+    "Appetizer recipes",
+    "Recipes",
+    "Recipes using pecan",
+    "Recipes using cream cheese",
+    "Recipes using apple",
+    "Baking recipes",
+    "Recipes using butter",
+    "Recipes using brie",
+    "Recipes using peanut oil"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "milk",
      "tree-nuts",
+     "peanut",
      "wheat"
     ],
     "may": {},
@@ -402106,21 +402576,25 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "3 slices of bread"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Very Easy recipes",
-    "Recipes using bread"
+    "Recipes using bread",
+    "Recipes",
+    "Recipes for sandwiches"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "wheat"
     ],
@@ -402137,7 +402611,7 @@
   {
    "id": "cf57d3c512f0",
    "title": "Toast",
-   "description": "",
+   "description": "Toast is sliced bread which has been browned, to varying degrees, on each side by exposure to radiated heat. Historically, the bread was placed on a wire toasting fork and held before the red hot charcoal or embers of an open fire, and toasted one side at a time. It can be made by placing the bread slices under a hot grill or broiler, and turning when one side of the bread is browned to taste…",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Toast",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402147,24 +402621,42 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 or more slices of bread , sized to fit your toaster",
+    "1 or more toppings (optional): Butter Cinnamon Honey Jam Jelly Lard Margarine Sugar Peanut butter Avocado Scrambled eggs",
+    "Butter",
+    "Cinnamon",
+    "Honey",
+    "Jam",
+    "Jelly",
+    "Lard",
+    "Margarine",
+    "Sugar",
+    "Peanut butter",
+    "Avocado",
+    "Scrambled eggs"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Very Easy recipes",
     "Recipes using bread",
-    "Breakfast recipes"
+    "Breakfast recipes",
+    "Recipes"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "milk",
+     "egg",
+     "peanut",
      "wheat"
     ],
     "may": {},
@@ -402180,7 +402672,7 @@
   {
    "id": "37197769ba1e",
    "title": "Toad in the Hole",
-   "description": "",
+   "description": "Toad in the hole is a baked Yorkshire pudding or thick pastry round, with sausages or pieces of meat in it. This recipe is for a sausage toad. A further variation is made using fine chopped potatoes in a pudding-basin with a lump of meat in the centre, and then boiling or steaming.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Toad_in_the_Hole",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402188,12 +402680,16 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "60 minutes",
+   "servings": "4",
+   "materials": [
+    "250 g sausage links",
+    "1 recipe Yorkshire pudding batter, uncooked",
+    "1 tbsp oil"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
@@ -402201,7 +402697,10 @@
     "Recipes with metric units",
     "English recipes",
     "Easy recipes",
-    "Main course recipes"
+    "Main course recipes",
+    "Recipes",
+    "Recipes using sausage",
+    "Baked recipes"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -402210,9 +402709,11 @@
     "name": "British"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
-    "may": {},
+    "may": {
+     "wheat": "sausage"
+    },
     "labelled_free": []
    },
    "era": {
@@ -402225,7 +402726,7 @@
   {
    "id": "377d581737fa",
    "title": "Tisane ma Louisa (Algerian Lemon Herb Tea)",
-   "description": "",
+   "description": "Tisane ma Louisa ( شاي ماء لويزة , Louisa's Water Remedy Tea ) is an Algerian herbal remedy tea.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tisane_ma_Louisa_(Algerian_Lemon_Herb_Tea)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402235,16 +402736,25 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
+   "difficulty": "Easy",
+   "estimated_time": "15 minutes",
    "servings": null,
-   "materials": [],
+   "materials": [
+    "2 g (around 3 tsp ) dried verbena leaves",
+    "250 ml water",
+    "½ ea . lemon , juiced",
+    "Sugar to taste (optional)"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
     "Algerian recipes",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes for tea and tisanes",
+    "Recipes using sugar",
+    "Recipes using lemon juice"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -402253,7 +402763,7 @@
     "name": "Algerian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -402268,7 +402778,7 @@
   {
    "id": "7338a8d6e100",
    "title": "Tirana Fërgesë with Veal",
-   "description": "",
+   "description": "Fërgesë of Tirana with veal (Fergesë e Tiranës me Mish Viçi ) is an Albanian dish.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tirana_F%C3%ABrges%C3%AB_with_Veal",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402278,15 +402788,32 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "servings": "4",
+   "materials": [
+    "1 pound veal cutlets, cubed",
+    "½ pound salted cottage cheese or Greek feta cheese",
+    "1 tablespoon flour",
+    "¼ lb (1 stick) butter",
+    "3 tablespoons virgin olive oil",
+    "1 medium-sized onion , diced",
+    "Salt",
+    "Black pepper",
+    "Chili pepper"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Albanian recipes",
-    "Medium Difficulty recipes"
+    "Medium Difficulty recipes",
+    "Recipes",
+    "Recipes using veal",
+    "Recipes using butter",
+    "Recipes using feta",
+    "Recipes using cottage cheese",
+    "Recipes using chile",
+    "Recipes using wheat flour"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -402295,8 +402822,11 @@
     "name": "Balkan"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "wheat"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -402310,7 +402840,7 @@
   {
    "id": "7158eb47a198",
    "title": "Tirana Fërgesë with Peppers",
-   "description": "",
+   "description": "Tirana Fergese with peppers (Fergesë e Tiranës me piperka) , is an Albanian dish of peppers. It is sometimes served as an appetizer.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tirana_F%C3%ABrges%C3%AB_with_Peppers",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402322,12 +402852,30 @@
    "project_type": "recipe",
    "difficulty": null,
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "servings": "4",
+   "materials": [
+    "½ lb green or red bell peppers",
+    "1 lb red tomatoes",
+    "½ lb salted cottage cheese or Greek feta cheese",
+    "1 tablespoon flour",
+    "¼ lb (1 stick) butter",
+    "3 tablespoons virgin olive oil",
+    "Salt to taste",
+    "Black pepper to taste",
+    "Chili pepper to taste"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
-    "Albanian recipes"
+    "Albanian recipes",
+    "Recipes",
+    "Recipes using red bell pepper",
+    "Recipes using green bell pepper",
+    "Recipes using cottage cheese",
+    "Recipes using butter",
+    "Recipes using feta",
+    "Recipes using chile",
+    "Recipes using wheat flour"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -402336,8 +402884,11 @@
     "name": "Balkan"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "wheat"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -402351,7 +402902,7 @@
   {
    "id": "7a08c2a10255",
    "title": "Tiramisù",
-   "description": "",
+   "description": "Tiramisù means \"cheer me up\" in Italian and aptly describes this dessert traditionally made from savoiardi or ladyfingers or sponge cake, espresso coffee, mascarpone cheese, egg whites, yolk and sugar. The biscuits are sprinkled with strong coffee, and then embedded in a thick rich custard.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tiramis%C3%B9",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402361,10 +402912,18 @@
    "category": "cooking-and-baking",
    "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "15 minutes + 1 hour refrigeration",
+   "servings": "6–8",
+   "materials": [
+    "4 egg whites",
+    "2 egg yolks",
+    "100 g (½ cup) white granulated sugar",
+    "500 g (2 ½ cups) mascarpone cheese",
+    "4 small coffee cups espresso coffee",
+    "400 g of lady fingers (savoiardi) (or sponge cake)",
+    "Unsweetened cocoa powder"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
@@ -402373,7 +402932,16 @@
     "Italian recipes",
     "Easy recipes",
     "Recipes using egg",
-    "Recipes for dessert"
+    "Recipes for dessert",
+    "Recipes",
+    "Recipes using mascarpone",
+    "Recipes using Marsala wine",
+    "Recipes using cognac",
+    "Recipes using brandy",
+    "Trifle recipes",
+    "Recipes using cocoa powder",
+    "Recipes using brewed coffee",
+    "Recipes using white sugar"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -402382,9 +402950,11 @@
     "name": "Italian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
-     "egg"
+     "milk",
+     "egg",
+     "wheat"
     ],
     "may": {},
     "labelled_free": []
@@ -402399,7 +402969,7 @@
   {
    "id": "60f38dc0bf99",
    "title": "Tiramisu Paninis",
-   "description": "",
+   "description": "These tiramisu paninis have all the flavors of tiramisu: mascarpone cheese, coffee, and cocoa powder.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tiramisu_Paninis",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402409,22 +402979,36 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "8 slices white bread , toasted",
+    "Mascarpone cheese",
+    "1¼ cups strong coffee or espresso, cooled",
+    "Cocoa powder",
+    "Hazelnut oil"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Easy recipes",
-    "Recipes using bread"
+    "Recipes using bread",
+    "Recipes",
+    "Recipes for paninis",
+    "Recipes using mascarpone",
+    "Recipes using brewed coffee",
+    "Recipes using cocoa powder",
+    "Recipes using hazelnut oil"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "milk",
+     "tree-nuts",
      "wheat"
     ],
     "may": {},
@@ -402440,7 +403024,7 @@
   {
    "id": "69ac7151a543",
    "title": "Tiramisu Mousse",
-   "description": "",
+   "description": "This tiramisu mousse is so-called because its flavor profile matches tiramisu.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tiramisu_Mousse",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402450,16 +403034,32 @@
    "category": "cooking-and-baking",
    "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 cup mascarpone cheese",
+    "¾ cup granulated sugar",
+    "¼ cup espresso , cooled",
+    "2 egg yolks , beaten",
+    "1 cup whipping cream , whipped to soft peaks",
+    "Cocoa powder"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Italian recipes",
     "Easy recipes",
-    "Recipes for dessert"
+    "Recipes for dessert",
+    "Recipes",
+    "Recipes using brewed coffee",
+    "Recipes using mascarpone",
+    "Recipes for mousse",
+    "Recipes using egg yolk",
+    "Recipes using whipped cream",
+    "Recipes using granulated sugar",
+    "Recipes using cocoa powder",
+    "Recipes using whipping cream"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -402468,8 +403068,11 @@
     "name": "Italian"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "egg"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -402493,22 +403096,38 @@
    "category": "cooking-and-baking",
    "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 cup mascarpone cheese",
+    "4 Twinkies, halved",
+    "½ cup granulated sugar",
+    "1 cup espresso , cooled",
+    "Unsweetened cocoa powder as needed",
+    "2 egg yolks , beaten"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Very Easy recipes",
-    "Recipes for dessert"
+    "Recipes for dessert",
+    "Recipes",
+    "Recipes using egg yolk",
+    "Recipes using mascarpone",
+    "Recipes using brewed coffee",
+    "Recipes using granulated sugar",
+    "Recipes using cocoa powder"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "egg"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -402522,7 +403141,7 @@
   {
    "id": "b4bc57c786da",
    "title": "Tipitapa Fish Topped with Salsa (Pescado a la Tipitapa)",
-   "description": "",
+   "description": "Although the tipitapa recipe is a secret, this is the most common substitute to it.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tipitapa_Fish_Topped_with_Salsa_(Pescado_a_la_Tipitapa)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402530,18 +403149,35 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1–2 tbsp virgin olive oil",
+    "½ ea . onion (vidalia onions are okay, purple or white onions are also acceptable), chopped",
+    "3 oz (85 g ) tomato , sliced in rings",
+    "Vinegar",
+    "Brown sugar",
+    "Salt",
+    "Lemon",
+    "5 tbsp virgin olive oil",
+    "½–1 lb (225–450 g) whole fresh carp , fully cleaned and scaled"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Central American recipes",
     "Medium Difficulty recipes",
-    "Main course recipes"
+    "Main course recipes",
+    "Recipes",
+    "Recipes using carp",
+    "Recipes for salsa",
+    "Pan fried recipes",
+    "Baked recipes",
+    "Recipes using brown sugar",
+    "Recipes using lemon"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -402550,7 +403186,7 @@
     "name": "Central American"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "fish"
     ],
@@ -402567,7 +403203,7 @@
   {
    "id": "7abbdb57e519",
    "title": "Timatim Fitfit (Ethiopian Tomato Salad)",
-   "description": "",
+   "description": "Timatim fitfit , also known as Ethiopian tomato salad, is a refreshing and vibrant dish made with ripe tomatoes, onions, and a tangy dressing. This salad is bursting with flavors and is a popular side dish in Ethiopian cuisine.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Timatim_Fitfit_(Ethiopian_Tomato_Salad)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402577,16 +403213,39 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
-   "tools": [],
+   "servings": "Serves 4",
+   "materials": [
+    "4 ripe tomatoes , diced",
+    "1 small onion , finely chopped",
+    "1 jalapeño pepper, seeded and finely chopped (optional, for spice)",
+    "2 tablespoons olive oil",
+    "1 tablespoon freshly squeezed lemon juice",
+    "1 teaspoon Dijon mustard",
+    "1 teaspoon honey or sugar (optional)",
+    "Salt to taste",
+    "Fresh cilantro or parsley , chopped, for garnish"
+   ],
+   "tools": [
+    "Mixing bowl",
+    "Cutting board",
+    "Chef's knife",
+    "Whisk or fork"
+   ],
    "techniques": [],
    "tags": [
     "Ethiopian recipes",
     "Easy recipes",
-    "Recipes for salad"
+    "Recipes for salad",
+    "Recipes",
+    "Recipes using tomato",
+    "Recipes using cilantro",
+    "Recipes using lemon juice",
+    "Recipes using honey",
+    "Recipes using jalapeño chile",
+    "Recipes using sugar",
+    "Recipes using Dijon mustard"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -402595,7 +403254,7 @@
     "name": "Ethiopian and Eritrean"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -402610,7 +403269,7 @@
   {
    "id": "a7366dcb58ac",
    "title": "Tibs (Ethiopian Sauteed Meat and Vegetables)",
-   "description": "",
+   "description": "Tibs is a flavorful Ethiopian dish made with sautéed meat or vegetables. It is a popular and versatile dish that can be made with different types of meat, such as beef, lamb, or chicken, as well as various vegetables. Tibs is known for its rich spices, aromatic flavors, and tender texture. It is often served with injera, the traditional Ethiopian flatbread",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tibs_(Ethiopian_Sauteed_Meat_and_Vegetables)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402620,16 +403279,47 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "2 tablespoons olive oil",
+    "1 large onion , finely chopped",
+    "3 cloves of garlic , minced",
+    "500 grams (1 lb) boneless meat ( beef , lamb , or chicken ), cut into bite-sized pieces",
+    "1 tablespoon berbere spice blend",
+    "1 teaspoon paprika",
+    "½ teaspoon ground cumin",
+    "½ teaspoon salt , or to taste",
+    "¼ teaspoon black pepper",
+    "¼ teaspoon ground cayenne pepper , optional (for extra spiciness)",
+    "¼ cup lemon juice",
+    "2 tablespoons butter",
+    "Fresh parsley or cilantro , chopped, for garnish",
+    "Lemon wedges, for serving"
+   ],
+   "tools": [
+    "Large skillet or frying pan",
+    "Wooden spoon or spatula",
+    "Cutting board",
+    "Chef's knife"
+   ],
    "techniques": [],
    "tags": [
     "Ethiopian recipes",
     "Medium Difficulty recipes",
-    "Recipes using meat"
+    "Recipes using meat",
+    "Recipes",
+    "Recipes using olive oil",
+    "Recipes using onion",
+    "Recipes using garlic",
+    "Recipes using paprika",
+    "Recipes using ground cumin",
+    "Recipes using lemon juice",
+    "Recipes using parsley",
+    "Recipes using butter",
+    "Recipes using cilantro",
+    "Recipes using cayenne"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -402638,8 +403328,10 @@
     "name": "Ethiopian and Eritrean"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -402663,26 +403355,56 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Difficult",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 lb ground or minced chicken , turkey , lamb , or pork",
+    "1 cup finely- chopped onion",
+    "½ cup finely-chopped shallots or spring onions",
+    "½ cup cilantro , chopped",
+    "½ cup diced tomatoes",
+    "1 teaspoon garlic paste",
+    "1 teaspoon ginger paste",
+    "¼ teaspoon turmeric (optional)",
+    "1 teaspoon cumin powder",
+    "1 teaspoon coriander powder",
+    "4 tablespoons ghee or butter",
+    "Salt to taste",
+    "3 cups all-purpose flour",
+    "1 cup water",
+    "1 pinch of salt"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Difficult recipes",
-    "Appetizer recipes"
+    "Appetizer recipes",
+    "Recipes",
+    "Nepali recipes",
+    "Tibetan recipes",
+    "Dumpling recipes",
+    "Steamed recipes",
+    "Recipes using butter",
+    "Recipes using cilantro",
+    "Recipes using coriander",
+    "Recipes using all-purpose flour",
+    "Recipes using ginger paste",
+    "Recipes using ground cumin"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": {
     "region": "Asian",
-    "name": "Tibetan"
+    "name": "Nepalese"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "wheat"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -402696,7 +403418,7 @@
   {
    "id": "4e804c1926cd",
    "title": "Thumbprint Jam Cookies",
-   "description": "",
+   "description": "A tasty cookie with an 'eye' of jam in the middle.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Thumbprint_Jam_Cookies",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402706,29 +403428,45 @@
    "category": "cooking-and-baking",
    "hobby": "food-preservation",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
+   "difficulty": "Easy",
+   "estimated_time": "20–25 minutes",
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 cup (240 g ) soft butter",
+    "1 cup (240 g) white sugar",
+    "1 egg",
+    "2 teaspoons vanilla",
+    "1½ cup (360 g) all-purpose flour",
+    "½ teaspoon baking powder",
+    "½ cup (120 g) jam (raspberry/strawberry)"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
     "Easy recipes",
     "Recipes using egg",
-    "Recipes for dessert"
+    "Recipes for dessert",
+    "Recipes",
+    "Recipes for cookies",
+    "Recipes using fruit preserves",
+    "Baking recipes",
+    "Recipes using butter",
+    "Recipes using baking powder",
+    "Recipes using white sugar",
+    "Recipes using all-purpose flour"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
-     "egg"
+     "milk",
+     "egg",
+     "wheat"
     ],
-    "may": {
-     "wheat": "cookies"
-    },
+    "may": {},
     "labelled_free": []
    },
    "era": {
@@ -402816,7 +403554,7 @@
   {
    "id": "3a31fdd2ef5f",
    "title": "Three Sisters Soup",
-   "description": "",
+   "description": "Three sisters soup is a classic Indigenous recipe steeped in the folklore of the three staples of Indigenous cultures in North America: corn, squash, and beans. This hearty and delicious soup pays homage to the rich heritage and agricultural traditions of Indigenous communities. It is wonderful on its own or served with freshly baked Indigenous bread.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Three_Sisters_Soup",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -402826,16 +403564,35 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "About 45 minutes",
+   "servings": "6",
+   "materials": [
+    "2 cups drained canned white or yellow hominy corn (can be substituted with regular corn)",
+    "2 cups trimmed and snapped fresh green beans",
+    "2 cups peeled and cubed butternut squash",
+    "1½ cups white or yellow potatoes , peeled and diced (for a sweeter variation, you can use sweet potatoes )",
+    "5 cups water",
+    "1½ tablespoons chicken bouillon granules",
+    "2 tablespoons butter , melted",
+    "2 tablespoons all-purpose flour",
+    "¼ teaspoon pepper",
+    "Salt to taste"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Native American recipes",
     "Easy recipes",
-    "Recipes for soup"
+    "Recipes for soup",
+    "Recipes",
+    "Recipes using butter",
+    "Recipes using pepper",
+    "Recipes using potato",
+    "Recipes using butternut squash",
+    "Recipes using hominy",
+    "Recipes using all-purpose flour",
+    "Recipes using green bean"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -402844,8 +403601,11 @@
     "name": "Native American"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "wheat"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -402998,7 +403758,7 @@
   {
    "id": "6897fe26c47b",
    "title": "Thousand Island Dressing",
-   "description": "",
+   "description": "Thousand Island is a salad dressing commonly used with green salads. It can also be used as a sandwich spread, or many other uses.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Thousand_Island_Dressing",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -403008,22 +403768,42 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Very Easy",
+   "estimated_time": "10 minutes",
+   "servings": "6 (1/4 cup each)",
+   "materials": [
+    "1 cup (235 ml ) mayonnaise",
+    "¼ cup (60 ml) ketchup",
+    "2 tablespoons (30 ml) white vinegar",
+    "1 tablespoon (15 ml) granulated sugar",
+    "1 tablespoon (15 ml) sweet pickle relish",
+    "2 teaspoons (10 ml) finely-minced onions",
+    "¼ teaspoon (1 ml) salt",
+    "1 dash of pepper"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
-    "Very Easy recipes"
+    "Very Easy recipes",
+    "Recipes",
+    "Californian recipes",
+    "Recipes for salad dressing",
+    "Mayonnaise recipes",
+    "Recipes using granulated sugar",
+    "Recipes using ketchup"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "North American",
+    "name": "American"
+   },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "egg"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -403037,7 +403817,7 @@
   {
    "id": "21e06488288d",
    "title": "Thong Yib (Thai Candied Egg Yolks)",
-   "description": "",
+   "description": "This sweet and juicy Thai dessert is served in auspicious ceremonies for blessings.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Thong_Yib_(Thai_Candied_Egg_Yolks)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -403045,17 +403825,26 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Difficult",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "15 duck eggs",
+    "7 cups white granulated sugar",
+    "6 cups jasmine water"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
-    "Difficult recipes"
+    "Difficult recipes",
+    "Recipes",
+    "Recipes using duck egg",
+    "Dessert recipes",
+    "Thai recipes",
+    "Recipes using granulated sugar"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -403064,7 +403853,7 @@
     "name": "Thai"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "egg"
     ],
@@ -403081,7 +403870,7 @@
   {
    "id": "bda2fe23ae9e",
    "title": "Thobwa la Mtedza (Malawian Sesame Seed Drink)",
-   "description": "",
+   "description": "Thobwa la mtedza is a traditional Malawian drink made from sesame seeds. This nutritious and refreshing beverage is a popular choice during hot days and is enjoyed by people of all ages.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Thobwa_la_Mtedza_(Malawian_Sesame_Seed_Drink)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -403091,15 +403880,29 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "1 cup sesame seeds",
+    "¼ cup peanuts",
+    "2 tablespoons honey or sugar (or to taste)",
+    "4 cups water"
+   ],
+   "tools": [
+    "Blender",
+    "Nut milk bag or fine mesh strainer",
+    "Frying pan or skillet"
+   ],
    "techniques": [],
    "tags": [
     "Malawian recipes",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes for beverages",
+    "Recipes using peanut",
+    "Recipes using honey",
+    "Recipes using sugar"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -403108,8 +403911,9 @@
     "name": "Other African"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "peanut",
      "sesame"
     ],
     "may": {},
@@ -403125,7 +403929,7 @@
   {
    "id": "fe9123dd1a02",
    "title": "Thin Waffles",
-   "description": "",
+   "description": "These waffles can be served straight away or used to make waffle cake .",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Thin_Waffles",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -403135,23 +403939,37 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "6 eggs",
+    "1 cup white granulated sugar",
+    "1 cup all-purpose flour",
+    "200 g butter , melted"
+   ],
+   "tools": [
+    "Rectangular waffle-iron for making thin waffles"
+   ],
    "techniques": [],
    "tags": [
     "Easy recipes",
-    "Recipes using egg"
+    "Recipes using egg",
+    "Recipes",
+    "Recipes for waffles",
+    "Recipes using butter",
+    "Recipes using granulated sugar",
+    "Recipes using all-purpose flour"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
-     "egg"
+     "milk",
+     "egg",
+     "wheat"
     ],
     "may": {},
     "labelled_free": []
@@ -403233,25 +404051,51 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 can (12 oz ) tuttorosso tomato sauce",
+    "1 teaspoon sugar",
+    "1 teaspoon salt",
+    "¼ teaspoon pepper",
+    "1 teaspoon dried parsley",
+    "1 teaspoon dried basil",
+    "1 tablespoon crushed garlic",
+    "¼ teaspoon dried oregano",
+    "2 packets (14 g / 4½ teaspoon) active dry yeast",
+    "2 ½ cups warm water",
+    "6+ cups all-purpose flour",
+    "2–3 tablespoons vegetable oil",
+    "Mozzarella cheese , shredded",
+    "Various toppings (e.g. pepperoni , onions , peppers )"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Medium Difficulty recipes",
-    "Main course recipes"
+    "Main course recipes",
+    "Recipes",
+    "Recipes for pizza",
+    "Baked recipes",
+    "Recipes using basil",
+    "Recipes using sugar",
+    "Recipes using all-purpose flour",
+    "Recipes using garlic",
+    "Recipes using vegetable oil"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "wheat"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -403265,7 +404109,7 @@
   {
    "id": "abf913baff10",
    "title": "Thalassery Biryani",
-   "description": "",
+   "description": "Thalassery biriyani is a rice dish blended with Chicken and Spices. The recipe has a strong legacy of the Mughlai cuisine. This variant of biryani is an Indian cuisine and has originated from the Malabar region of South India. [ 2 ] The specialty is the difference in the choice of rice (Basmati rice is not used; small-grained Khaima/Jeerakasala rice is used); Chicken is not fried before adding to…",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Thalassery_Biryani",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -403275,23 +404119,85 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Medium",
+   "estimated_time": "~1 hour",
+   "servings": "4",
+   "materials": [
+    "750 g (3 cups ) khaima or jeerakasala rice",
+    "3 tbsp ghee",
+    "1 tsp dalda (vanaspati)",
+    "Cinnamon sticks, as needed",
+    "3–4 whole cloves",
+    "3–4 cardamom pods",
+    "⅔ leaves Malabar leaf (Indian bay leaf)",
+    "¼ tsp kaskas (Indian white poppy seeds )",
+    "¾ pieces star anise (optional)",
+    "⅓ cup coconut oil",
+    "6 ea. (500 g ) finely-chopped onion",
+    "¼ cup (~50 g ) cashew nuts",
+    "¼ cup (~50 g ) kismis (sultana raisins)",
+    "1 pinch yellow/orange artificial food colour",
+    "1 tsp saffron , soaked in milk",
+    "5 ea. medium tomatoes , chopped",
+    "2-inch piece fresh ginger , grated or cut into small pieces",
+    "1–1.5 cloves garlic , or to taste",
+    "6 green chiles , or to taste",
+    "5 shallots , or to taste",
+    "1 tsp fennel seeds",
+    "1 tsp cumin seeds",
+    "½ tsp turmeric powder",
+    "3–4 pieces mace",
+    "1 tsp red chile powder",
+    "1 kg chicken , cut into slightly bigger pieces than usually used for curry, soaked 20 minutes in water and washed",
+    "3 tbsp lime juice",
+    "½ tbsp garam masala powder",
+    "¾–1 cup (~1 bunch) coriander leaves , chopped",
+    "¾–1 cup (~1 bunch) pudina (mint) leaves, chopped",
+    "½ tsp black pepper powder",
+    "Diluted yogurt , to taste",
+    "Table salt to taste",
+    "1 tbsp edible rose water"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Medium Difficulty recipes",
-    "Recipes using food coloring"
+    "Recipes using food coloring",
+    "Recipes",
+    "Recipes using rice",
+    "Indian recipes",
+    "Recipes using chicken",
+    "Recipes using flower water",
+    "Recipes for biryani",
+    "Recipes using bay leaf",
+    "Recipes using cardamom",
+    "Recipes using cashew",
+    "Recipes using chile",
+    "Recipes using cilantro",
+    "Recipes using cinnamon stick",
+    "Recipes using lime juice",
+    "Recipes using clove",
+    "Recipes using coconut oil",
+    "Recipes using fennel seed",
+    "Recipes using garam masala",
+    "Recipes using fresh ginger",
+    "Recipes using whole cumin",
+    "Recipes using milk",
+    "Recipes using mint"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "Asian",
+    "name": "Indian"
+   },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "tree-nuts"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -403315,16 +404221,43 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "¼ cup soy sauce",
+    "2–3 tbsp Thai chili paste",
+    "2 tbsp rice wine vinegar",
+    "1 tbsp sugar",
+    "2 tsp cornstarch",
+    "2 tsp sesame oil",
+    "½ cup chicken broth",
+    "1 tbsp peanut oil",
+    "24 jumbo shrimp , peeled and deveined",
+    "¼ red bell pepper , julienned",
+    "¼ green bell pepper, julienned",
+    "2 tsp minced garlic",
+    "Salt, to taste",
+    "Pepper, to taste",
+    "1 tbsp toasted sesame seeds",
+    "Hot cooked rice or noodles (optional)"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Medium Difficulty recipes",
     "Recipes using pasta and noodles",
-    "Main course recipes"
+    "Main course recipes",
+    "Recipes",
+    "Recipes using shrimp",
+    "Thai recipes",
+    "Recipes using chile paste and sauce",
+    "Recipes using red bell pepper",
+    "Recipes using green bell pepper",
+    "Recipes using sugar",
+    "Recipes using cornstarch",
+    "Recipes using chicken broth and stock",
+    "Recipes using peanut oil"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -403333,10 +404266,13 @@
     "name": "Thai"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "shellfish",
-     "wheat"
+     "peanut",
+     "wheat",
+     "soy",
+     "sesame"
     ],
     "may": {},
     "labelled_free": []
@@ -403361,10 +404297,17 @@
    "category": "cooking-and-baking",
    "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "3 cups (700 g ) glutinous rice flour",
+    "1½ teaspoons pandan essence",
+    "4 cups (950 ml ) coconut cream",
+    "2 cups (480 g) white granulated sugar",
+    "1 teaspoon (5 ml) salt",
+    "3 eggs (optional)"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
@@ -403372,7 +404315,13 @@
     "Vegetarian recipes",
     "Medium Difficulty recipes",
     "Recipes using egg",
-    "Recipes for dessert"
+    "Recipes for dessert",
+    "Recipes",
+    "Thai recipes",
+    "Boiled recipes",
+    "Recipes using coconut cream",
+    "Recipes using granulated sugar",
+    "Recipes using rice flour"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -403381,7 +404330,7 @@
     "name": "Thai"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "egg"
     ],
@@ -403401,7 +404350,7 @@
   {
    "id": "4a10e6cddbbb",
    "title": "Thai Red Curry Paste",
-   "description": "",
+   "description": "Thai red curry paste (Thai: phrik kaeng phet ) is a spicy paste commonly used to make curry dishes.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Thai_Red_Curry_Paste",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -403411,14 +404360,35 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "12 small red Thai chiles , chopped",
+    "1 branch of lemongrass",
+    "3 cloves of garlic , pressed",
+    "1 small onion",
+    "1 tablespoon grated ginger root",
+    "2 tablespoons freshly chopped cilantro , leaves and stems",
+    "1 pinch of ground cumin",
+    "1 tablespoon trassi (shrimp paste)",
+    "2 tablespoons oil"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
-    "Very Easy recipes"
+    "Very Easy recipes",
+    "Recipes",
+    "Thai recipes",
+    "Recipes for curry",
+    "Recipes using Thai chile",
+    "Recipes using cilantro",
+    "Refrigerated recipes",
+    "Recipes using garlic",
+    "Recipes using lemongrass",
+    "Recipes using onion",
+    "Recipes using fresh ginger",
+    "Recipes using ground cumin"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -403427,8 +404397,10 @@
     "name": "Thai"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "shellfish"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -403524,17 +404496,39 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 tbsp soy sauce",
+    "1 tbsp water",
+    "2 tsp golden syrup or corn syrup",
+    "2 tsp peanut butter",
+    "1 tbsp Thai red curry paste",
+    "1 tbsp Chinese black vinegar",
+    "3 tbsp vegetable oil",
+    "2 eggs",
+    "2 cups cooked rice",
+    "1 cup frozen fresh edamame ( soy beans )",
+    "1 large carrot , shredded",
+    "½ cup salted roasted peanuts"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Medium Difficulty recipes",
     "Recipes using egg",
-    "Recipes using nuts and seeds"
+    "Recipes using nuts and seeds",
+    "Recipes",
+    "Recipes using rice",
+    "Recipes for fried rice",
+    "Thai recipes",
+    "Recipes using peanut",
+    "Recipes using carrot",
+    "Recipes using corn syrup",
+    "Recipes using golden syrup",
+    "Recipes using vegetable oil"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -403543,11 +404537,13 @@
     "name": "Thai"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "egg",
      "tree-nuts",
-     "peanut"
+     "peanut",
+     "wheat",
+     "soy"
     ],
     "may": {},
     "labelled_free": []
@@ -403572,14 +404568,29 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "servings": "4",
+   "materials": [
+    "125 ml water",
+    "100 g sugar",
+    "2 stalks lemongrass",
+    "2 cm piece of ginger , peeled and cut into pieces",
+    "1 liter carbonated water",
+    "Lime , sliced , for garnish"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
-    "Very Easy recipes"
+    "Very Easy recipes",
+    "Recipes",
+    "Recipes for lemonade",
+    "Thai recipes",
+    "Recipes using sugar",
+    "Recipes using carbonated water",
+    "Recipes using lime",
+    "Recipes using fresh ginger",
+    "Recipes using lemongrass"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -403588,7 +404599,7 @@
     "name": "Thai"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -403613,14 +404624,28 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "servings": "4",
+   "materials": [
+    "1 ¼ pounds (4 ea .) boneless chicken breast halves",
+    "1 teaspoon minced garlic",
+    "¼ cup soy sauce",
+    "½ teaspoon cayenne pepper flakes",
+    "2 tablespoons honey",
+    "1 tablespoons lime juice"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
-    "Medium Difficulty recipes"
+    "Medium Difficulty recipes",
+    "Recipes",
+    "Recipes using chicken breast",
+    "Recipes using chile flake",
+    "Recipes using lime juice",
+    "Recipes using garlic",
+    "Recipes using honey",
+    "Recipes using cayenne"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -403629,8 +404654,11 @@
     "name": "Thai"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "wheat",
+     "soy"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -403644,7 +404672,7 @@
   {
    "id": "edb55ac46004",
    "title": "Thai Grilled Chicken I",
-   "description": "",
+   "description": "This marinade is also great as a sauce for beef stir-fry, a marinade for pork chops, or just a dipping sauce.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Thai_Grilled_Chicken_I",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -403654,17 +404682,37 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "servings": "4",
+   "materials": [
+    "2 Thai bird chiles , stemmed",
+    "¼ cup (60 ml ) soy sauce",
+    "1 tbsp (15 ml) fish sauce",
+    "1 tsp (5 ml) Thai chile paste (Sriracha recommended)",
+    "2 tbsp (30 ml) minced garlic",
+    "2 tbsp (30 ml) minced ginger",
+    "2 tbsp (30 ml) rice wine vinegar",
+    "4 ea . (24 ounces / 680 g ) boneless skinless chicken breasts",
+    "A flame-resistant towel tied into a roll with twine and soaked in oil"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Featured recipe candidates",
     "Recipes with images",
     "Medium Difficulty recipes",
-    "Main course recipes"
+    "Main course recipes",
+    "Recipes",
+    "Recipes using chicken breast",
+    "Thai recipes",
+    "Recipes using bird chile",
+    "Marinade recipes",
+    "Grilled recipes",
+    "Recipes using chile paste and sauce",
+    "Recipes using fish sauce",
+    "Recipes using fresh ginger",
+    "Recipes using garlic"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -403673,8 +404721,12 @@
     "name": "Thai"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "fish",
+     "wheat",
+     "soy"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -403698,17 +404750,41 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 tbsp vegetable oil",
+    "2 tbsp Thai green curry paste (according to taste)",
+    "1 tbsp soft dark brown sugar",
+    "1–2 thick stalks lemongrass , fat ends bashed with a rolling pin (optional)",
+    "750 g (1½ lb ) skinless, boneless chicken , cut into chunks (use breast and/or leg meat)",
+    "6–8 kaffir lime leaves , torn into pieces (if unavailable, use the grated zest of 1 lime)",
+    "400 ml (14 fl oz) coconut milk",
+    "1 good shake of Thai fish sauce or light soy sauce",
+    "1 small handful of coriander leaves , roughly chopped",
+    "½–1 ea . lime , juiced"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Recipes with metric units",
     "Medium Difficulty recipes",
-    "Main course recipes"
+    "Main course recipes",
+    "Recipes",
+    "Thai recipes",
+    "Recipes for curry",
+    "Recipes using chicken",
+    "Recipes using coconut milk",
+    "Boiled recipes",
+    "Recipes using dark brown sugar",
+    "Recipes using cilantro",
+    "Recipes using lime juice",
+    "Recipes using fish sauce",
+    "Recipes using vegetable oil",
+    "Recipes using kaffir lime",
+    "Recipes using lemongrass"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -403717,8 +404793,12 @@
     "name": "Thai"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "fish",
+     "wheat",
+     "soy"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -403742,14 +404822,37 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "16 green piri-piri chilli-peppers , chopped",
+    "2 branches lemongrass , smashed",
+    "3 cloves garlic , pressed",
+    "3 scallions , chopped",
+    "1 tablespoon grated ginger root",
+    "1 tablespoon coriander seed",
+    "1 tablespoon caraway seed",
+    "4 whole cloves",
+    "1 tablespoon nutmeg",
+    "1 tablespoon trassi",
+    "3 tablespoons oil"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
-    "Very Easy recipes"
+    "Very Easy recipes",
+    "Recipes",
+    "Thai recipes",
+    "Recipes for curry",
+    "Recipes using caraway",
+    "Recipes using clove",
+    "Recipes using coriander",
+    "Recipes using garlic",
+    "Recipes using nutmeg",
+    "Recipes using fresh ginger",
+    "Recipes using green onion",
+    "Recipes using lemongrass"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -403758,7 +404861,7 @@
     "name": "Thai"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -404922,7 +406025,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "10 minutes",
@@ -405385,7 +406488,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "breadmaking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": null,
@@ -405622,7 +406725,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Very Easy",
    "estimated_time": "5–10 minutes",
@@ -405810,7 +406913,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Difficult",
    "estimated_time": "About 3 weeks",
@@ -406854,7 +407957,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": null,
@@ -407268,7 +408371,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "60 minutes",
@@ -407874,7 +408977,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "Prep: 12 minutes Cooking: 20 minutes",
@@ -408371,7 +409474,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": "Prep: 30 minutes Cooking: 70 minutes",
@@ -408729,7 +409832,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "breadmaking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": "About 2 hours",
@@ -409391,7 +410494,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "1–2 hours",
@@ -409947,7 +411050,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "food-preservation",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": null,
@@ -413630,7 +414733,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -414082,7 +415185,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Very Easy",
    "estimated_time": "5 minutes",
@@ -426411,7 +427514,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "breadmaking",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": null,
@@ -427603,7 +428706,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -429479,7 +430582,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -456075,7 +457178,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -466253,7 +467356,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -467016,7 +468119,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "15 minutes",
@@ -473656,7 +474759,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "60 minutes",
@@ -480672,7 +481775,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "food-preservation",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -490755,7 +491858,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "50 minutes",
@@ -545573,7 +546676,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -568128,7 +569231,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "breadmaking",
    "project_type": "recipe",
    "difficulty": "Difficult",
    "estimated_time": null,
@@ -576765,7 +577868,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Very Easy",
    "estimated_time": null,
@@ -581414,7 +582517,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -582655,7 +583758,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -591953,7 +593056,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "90 minutes",
@@ -601308,7 +602411,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "breadmaking",
+   "hobby": "food-preservation",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": null,
