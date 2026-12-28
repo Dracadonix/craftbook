@@ -136,16 +136,18 @@ class BuildTests(unittest.TestCase):
         store = DataStore(data_dir)
         store.save_items(config, {
             "old": item("old", "Camry Filter", source="adafruit-learn", url="https://x.org/guide/2025+2026+Camry/245",
-                        last_checked="2026-12-01"),
+                        first_seen="2026-11-01", last_checked="2026-12-01"),
             "new": item("new", "Camry Filter", source="adafruit-learn", url="https://x.org/guide/2025-Present+Camry/245",
-                        last_checked="2026-12-20"),
+                        first_seen="2026-12-20", last_checked="2026-12-20"),
             "other": item("other", "Other", source="adafruit-learn", url="https://x.org/guide/Other/246"),
             "plain": item("plain", "No number", source="adafruit-learn", url="https://x.org/about"),
         })
         out = data_dir / "site"
         build_site_data(store, out)
-        ids = sorted(i["id"] for i in json.loads((out / "catalog.json").read_text())["items"])
-        self.assertEqual(ids, ["new", "other", "plain"])
+        shown = {i["id"]: i for i in json.loads((out / "catalog.json").read_text())["items"]}
+        # The first-seen id stays (saved lists keep working), with the newest link.
+        self.assertEqual(sorted(shown), ["old", "other", "plain"])
+        self.assertEqual(shown["old"]["url"], "https://x.org/guide/2025-Present+Camry/245")
 
     def test_run_skips_excluded_new_entries(self):
         config = source_config("adafruit-learn")

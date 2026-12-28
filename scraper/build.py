@@ -24,20 +24,30 @@ SECTIONS = {"craftbook": "catalog.json", "fixitbook": "fixitbook.json"}
 
 
 def _drop_renamed_copies(items, same_page):
-    newest = {}
+    """Show one entry per page when a source renamed its URL.
+
+    The shown entry keeps the id of the copy seen first, so a visitor's saved
+    list (which stores ids) doesn't lose it when the source renames the page
+    again, but it takes the title, link and details of the most recently
+    checked copy.
+    """
+    groups = {}
     for item in items:
         pattern = same_page.get(item["source"])
         match = re.search(pattern, item.get("url") or "") if pattern else None
-        if not match:
+        if match:
+            groups.setdefault((item["source"], match.group(1)), []).append(item)
+    drop = set()
+    for copies in groups.values():
+        if len(copies) < 2:
             continue
-        key = (item["source"], match.group(1))
-        best = newest.get(key)
-        if best is None or (item.get("last_checked") or "", item.get("first_seen") or "") > \
-                (best.get("last_checked") or "", best.get("first_seen") or ""):
-            newest[key] = item
-    keep = {id(i) for i in newest.values()}
-    return [i for i in items if not (same_page.get(i["source"]) and re.search(same_page[i["source"]], i.get("url") or "")
-                                     and id(i) not in keep)]
+        oldest = min(copies, key=lambda i: (i.get("first_seen") or "", i["id"]))
+        newest = max(copies, key=lambda i: (i.get("last_checked") or "", i.get("first_seen") or "", i["id"]))
+        if newest is not oldest:
+            fresh = {k: v for k, v in newest.items() if k not in ("id", "first_seen")}
+            oldest.update(fresh)
+        drop.update(id(i) for i in copies if i is not oldest)
+    return [i for i in items if id(i) not in drop]
 
 
 def build_site_data(store=None, out_dir=SITE_DATA_DIR):
