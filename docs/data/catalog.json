@@ -1,5 +1,5 @@
 {
- "count": 14661,
+ "count": 14662,
  "sources": {
   "wikibooks-cookbook": {
    "name": "Wikibooks Cookbook",
@@ -354,6 +354,58 @@
   }
  ],
  "items": [
+  {
+   "id": "d2fb5add1c56",
+   "title": "Fried Olive Bread",
+   "description": "Fried olive bread is a savory pan-fried or skillet bread studded with olives, most famously seen in Greek and Cypriot kitchens. Notable examples include elaipsomo and Cretan fried olive bread. Fried olive bread is renowned for its crisp, golden crust and soft, salty interior.",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Fried_Olive_Bread",
+   "source": "wikibooks-cookbook",
+   "creator": {
+    "name": "Wikibooks contributors",
+    "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
+   },
+   "category": "cooking-and-baking",
+   "hobby": "breadmaking",
+   "project_type": "recipe",
+   "difficulty": "Medium",
+   "estimated_time": null,
+   "servings": null,
+   "materials": [
+    "1 cup lukewarm water",
+    "½ tablespoon rapid-rise dried yeast",
+    "2 tablespoons honey",
+    "2 tablespoons olive oil",
+    "1 cup (120 grams / 4 oz.) Kalamata olives, pitted (stoned) and finely chopped",
+    "3 cups all-purpose flour"
+   ],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Medium Difficulty recipes",
+    "Recipes",
+    "Recipes for bread",
+    "Baking recipes",
+    "Recipes using honey",
+    "Recipes using all-purpose flour"
+   ],
+   "image_url": null,
+   "first_seen": "2026-12-28T17:21:13Z",
+   "cuisine": null,
+   "allergens": {
+    "checked": true,
+    "found": [
+     "wheat"
+    ],
+    "may": {},
+    "labelled_free": []
+   },
+   "era": {
+    "year": null,
+    "decade": "Modern (2000s to today)",
+    "themes": []
+   },
+   "nutrition": null
+  },
   {
    "id": "ab461d4b2de7",
    "title": "Illuminated Fairy Wings with n00ds",
@@ -242738,43 +242790,6 @@
    "nutrition": null
   },
   {
-   "id": "2c68b060206c",
-   "title": "An Anglican study in Christian symbolism [microform]",
-   "description": "Microfilm",
-   "url": "https://archive.org/details/MN40291ucmf_6",
-   "source": "internet-archive",
-   "creator": {
-    "name": "Neff, Elizabeth Clifford, 1851-",
-    "url": null
-   },
-   "category": "fiber-arts",
-   "hobby": "embroidery",
-   "project_type": "book",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
-   "tools": [],
-   "techniques": [],
-   "tags": [
-    "Church vestments",
-    "Embroidery",
-    "Christian art and symbolism"
-   ],
-   "image_url": "https://archive.org/services/img/MN40291ucmf_6",
-   "first_seen": "2026-12-10T08:47:34Z",
-   "cuisine": null,
-   "allergens": null,
-   "era": {
-    "year": 1898,
-    "decade": "1890s",
-    "themes": [
-     "victorian"
-    ]
-   },
-   "nutrition": null
-  },
-  {
    "id": "1c4ae6825dc4",
    "title": "An Anglican study in Christian symbolism",
    "description": "238p. 20cm",
@@ -242799,6 +242814,43 @@
     "Christian art and symbolism"
    ],
    "image_url": "https://archive.org/services/img/anglicanstudyinc00neff",
+   "first_seen": "2026-12-10T08:47:34Z",
+   "cuisine": null,
+   "allergens": null,
+   "era": {
+    "year": 1898,
+    "decade": "1890s",
+    "themes": [
+     "victorian"
+    ]
+   },
+   "nutrition": null
+  },
+  {
+   "id": "2c68b060206c",
+   "title": "An Anglican study in Christian symbolism",
+   "description": "Microfilm 238 p. 20 cm Microfilm. Chicago : University of Chicago Library, 1 microfilm reel ; 35 mm",
+   "url": "https://archive.org/details/MN40291ucmf_6",
+   "source": "internet-archive",
+   "creator": {
+    "name": "Neff, Elizabeth Clifford, 1851-",
+    "url": null
+   },
+   "category": "fiber-arts",
+   "hobby": "embroidery",
+   "project_type": "book",
+   "difficulty": null,
+   "estimated_time": null,
+   "servings": null,
+   "materials": [],
+   "tools": [],
+   "techniques": [],
+   "tags": [
+    "Church vestments",
+    "Embroidery",
+    "Christian art and symbolism"
+   ],
+   "image_url": "https://archive.org/services/img/MN40291ucmf_6",
    "first_seen": "2026-12-10T08:47:34Z",
    "cuisine": null,
    "allergens": null,
@@ -397568,7 +397620,7 @@
   {
    "id": "f045a47eeba0",
    "title": "Tyropita (Greek Cheese Pie)",
-   "description": "",
+   "description": "Tyropita (Pronounced: tee- ro -pee-ta) is a Greek layered pastry appetizer, made with layers of buttered filo dough, stuffed with cheese and usually shaped like a triangle. It is sold in bakeries throughout Greece, where it is a very popular breakfast and snack.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tyropita_(Greek_Cheese_Pie)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397578,10 +397630,20 @@
    "category": "cooking-and-baking",
    "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1½ pounds (675 g ) feta cheese",
+    "5 tablespoons butter",
+    "8 tablespoons flour",
+    "2 cups (480 ml ) scalded milk",
+    "7 eggs , lightly beaten",
+    "¾ pound (330 g) phyllo pastry",
+    "Butter, melted",
+    "Salt to taste",
+    "Pepper to taste"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
@@ -397590,7 +397652,14 @@
     "Medium Difficulty recipes",
     "Recipes using egg",
     "Recipes using phyllo",
-    "Appetizer recipes"
+    "Appetizer recipes",
+    "Recipes",
+    "Recipes for pastries",
+    "Baking recipes",
+    "Recipes using butter",
+    "Recipes using feta",
+    "Recipes using wheat flour",
+    "Recipes using milk"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397599,7 +397668,7 @@
     "name": "Greek"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "milk",
      "egg",
@@ -397618,7 +397687,7 @@
   {
    "id": "2efc5eb98b6b",
    "title": "Two-Ingredient Brownies",
-   "description": "",
+   "description": "2-ingredient brownies is a dessert that only contains 2 ingredients: eggs and Nutella (or other chocolate hazelnut spread). It is adapted from a recipe from the YouTube channel Tasty. [ 1 ]",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Two-Ingredient_Brownies",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397628,25 +397697,32 @@
    "category": "cooking-and-baking",
    "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Very Easy",
+   "estimated_time": "35 minutes",
+   "servings": "16",
+   "materials": [
+    "4 eggs",
+    "1 cup (300 g / 10.5 oz ) Nutella (or any chocolate hazelnut spread), plus extra for topping"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Very Easy recipes",
     "Recipes using chocolate",
     "Recipes using egg",
-    "Recipes for dessert"
+    "Recipes for dessert",
+    "Recipes",
+    "Recipes for brownies",
+    "Recipes for bars"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
-     "egg"
+     "egg",
+     "tree-nuts"
     ],
     "may": {},
     "labelled_free": []
@@ -397812,17 +397888,25 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "food-preservation",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 part cultured buttermilk",
+    "2 parts milk"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Russian recipes",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes using cheese",
+    "Recipes using milk",
+    "Fermented recipes",
+    "Recipes using buttermilk"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397831,7 +397915,7 @@
     "name": "Russian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "milk"
     ],
@@ -397848,7 +397932,7 @@
   {
    "id": "2ecb3eb8c0ed",
    "title": "Tuwon Dawa (Nigerian Sorghum Swallow)",
-   "description": "",
+   "description": "Tuwon dawa is a traditional Nigerian swallow dish made from sorghum flour. Common in the northern regions of Nigeria, it has a distinctive brown color and is rich in nutrients. It pairs especially well with draw soups like miyan kuka or okra soup, but it can also be served with other types of Nigerian soups.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tuwon_Dawa_(Nigerian_Sorghum_Swallow)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397858,15 +397942,29 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "2 cups whole guinea corn (sorghum) or 1½ cups sorghum flour",
+    "½ teaspoon potash (kaun; optional)",
+    "4–5 cups water (as needed)"
+   ],
+   "tools": [
+    "Pot",
+    "Wooden spoon or turmi (local wooden spatula)",
+    "Sieve (if using whole sorghum)",
+    "mortar and pestle (for whole grains)",
+    "Measuring cups and spoons"
+   ],
    "techniques": [],
    "tags": [
     "Recipes with images",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Hausa recipes",
+    "Recipes for swallows",
+    "Recipes using sorghum"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397875,7 +397973,7 @@
     "name": "Nigerian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -397890,7 +397988,7 @@
   {
    "id": "01a4640a09fa",
    "title": "Tuwo Shinkafa (Nigerian Mashed Rice)",
-   "description": "",
+   "description": "Tuwo shinkafa is a type of Nigerian swallow made from mashed non-parboiled rice or corn . It is mostly eaten by the Hausa in the northern part of the country. Tuwo shinkafa is usually prepared from scratch with short grain rice, but it can also be prepared with rice flour . It is easy to prepare and usually serves as an accompaniment for soups and stews.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tuwo_Shinkafa_(Nigerian_Mashed_Rice)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397900,15 +397998,26 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
-   "tools": [],
+   "servings": "3–6",
+   "materials": [
+    "500 g (2 milk tin cups ) short-grain non-parboiled rice",
+    "Water (about twice the volume of the rice)"
+   ],
+   "tools": [
+    "Pot",
+    "Potato masher or wooden spatula",
+    "Small container or wrapping nylon"
+   ],
    "techniques": [],
    "tags": [
     "Recipes with images",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes for swallows",
+    "Hausa recipes",
+    "Recipes using rice"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397917,8 +398026,10 @@
     "name": "Nigerian"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -397932,7 +398043,7 @@
   {
    "id": "1455dc172c27",
    "title": "Tuwo Masara (Nigerian Corn Fufu)",
-   "description": "",
+   "description": "Tuwo Masara is a swallow food made from corn popular amongst the hausa and Fulani people. it is also known as Corn Fufu .",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tuwo_Masara_(Nigerian_Corn_Fufu)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397942,15 +398053,25 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "Corn flour",
+    "Water"
+   ],
+   "tools": [
+    "Sieve",
+    "Pot"
+   ],
    "techniques": [],
    "tags": [
     "Recipes with images",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes for swallows",
+    "Hausa recipes",
+    "Recipes using corn flour"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397959,7 +398080,7 @@
     "name": "Nigerian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -397984,14 +398105,21 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
+   "difficulty": "Easy",
+   "estimated_time": "60 minutes",
+   "servings": "4-6",
    "materials": [],
-   "tools": [],
+   "tools": [
+    "Cooking pot",
+    "Wooden spatula or stirring stick",
+    "Bowl",
+    "Stove or heat source"
+   ],
    "techniques": [],
    "tags": [
-    "Easy recipes"
+    "Easy recipes",
+    "Incomplete recipes",
+    "Recipes"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -398012,7 +398140,7 @@
   {
    "id": "d3349d8852f9",
    "title": "Tuwo Alkama (Wheat Swallow)",
-   "description": "",
+   "description": "Tuwo alkama is a swallow made from wheat flour and water . It is commonly eaten in the northern part of Nigeria",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tuwo_Alkama_(Wheat_Swallow)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -398022,20 +398150,34 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "Whole wheat flour",
+    "Water"
+   ],
+   "tools": [
+    "Saucepan",
+    "Sieve",
+    "Turning stick"
+   ],
    "techniques": [],
    "tags": [
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes for swallows",
+    "Hausa recipes",
+    "Recipes using whole-wheat flour"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "African",
+    "name": "Nigerian"
+   },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "wheat"
     ],
@@ -398052,7 +398194,7 @@
   {
    "id": "7bd9fc768134",
    "title": "Tuwo Alabo (Nigerian Cassava Swallow)",
-   "description": "",
+   "description": "Tuwo alabo or tuwon taiba is a Nigerian swallow made from cassava flour, locally called garin kwaki, which is gotten by sun-drying and milling fermented peeled cassava. It is a substitute for tuwo masara and is the Hausa version of lafun . It is a common dish in Northern Nigeria and is usually paired with soups such as miyan kuɓewa , or Miyan Taushe (Pumpkin Soup) .",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tuwo_Alabo_(Nigerian_Cassava_Swallow)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -398062,14 +398204,25 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
-   "tools": [],
+   "difficulty": "Easy",
+   "estimated_time": "20 minutes",
+   "servings": "2 servings",
+   "materials": [
+    "Cassava flour",
+    "Water"
+   ],
+   "tools": [
+    "Sieve",
+    "Turning stick ( mu iya )",
+    "Mixing bowl"
+   ],
    "techniques": [],
    "tags": [
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes for swallows",
+    "Recipes using cassava flour",
+    "Hausa recipes"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -398078,7 +398231,7 @@
     "name": "Nigerian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -398103,17 +398256,38 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Medium",
+   "estimated_time": "1 hour",
+   "servings": "4",
+   "materials": [
+    "1 small onion , chopped",
+    "1 small carrot , sliced",
+    "1 tablespoon olive oil",
+    "2 cans (29 ounces ) chicken broth",
+    "1 cup water",
+    "¼ teaspoon salt",
+    "¼ teaspoon pepper",
+    "1 can (15–16 ounces) kidney beans or great northern beans , rinsed and drained",
+    "⅔ cup uncooked small spiral pasta",
+    "3 cups thinly-sliced fresh escarole or spinach"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Italian recipes",
     "Vegetarian recipes",
     "Medium Difficulty recipes",
-    "Inexpensive recipes"
+    "Inexpensive recipes",
+    "Recipes",
+    "Soup recipes",
+    "Camping recipes",
+    "Recipes using chicken",
+    "Recipes using kidney bean",
+    "Recipes using spinach",
+    "Recipes using carrot",
+    "Recipes using chicory",
+    "Recipes using white bean",
+    "Recipes using chicken broth and stock"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -398122,8 +398296,10 @@
     "name": "Italian"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "wheat"
+    ],
     "may": {},
     "labelled_free": [
      "fish",
@@ -398140,7 +398316,7 @@
   {
    "id": "59194934fb19",
    "title": "Tuscan Roast Potatoes",
-   "description": "",
+   "description": "This is great served with grilled steak, roast chicken, or vegetable sauté.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tuscan_Roast_Potatoes",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -398148,18 +398324,30 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 pound (450 g ) each Russet potatoes and redskin potatoes, cut into 2- inch (5 cm ) cubes",
+    "1 tbsp salt",
+    "1 tbsp freshly ground black pepper",
+    "½ cup olive oil",
+    "1 ½ tsp each dried parsley , rosemary , thyme , basil and oregano"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
     "Italian recipes",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes using potato",
+    "Side dish recipes",
+    "Boiled recipes",
+    "Baked recipes",
+    "Roasted recipes"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -398168,7 +398356,7 @@
     "name": "Italian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -398193,16 +398381,44 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "1 hour",
+   "servings": "4",
+   "materials": [
+    "¼ cup unsalted butter",
+    "2 garlic cloves , chopped",
+    "2 tablespoons shallots , chopped",
+    "~½ cup dry porcini mushrooms",
+    "1 cup white mushrooms , diced",
+    "1½ cups risotto rice",
+    "½ cup white wine",
+    "5 cups chicken broth or vegetable broth",
+    "¼ cup heavy cream",
+    "1 cup choice of Parmesan , Romano cheese, or Asiago cheese",
+    "Salt and freshly ground pepper to taste",
+    "1 tablespoon parsley , chopped"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Italian recipes",
     "Vegetarian recipes",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes using parmesan",
+    "Recipes using porcini",
+    "Recipes using rice",
+    "Boiled recipes",
+    "Side dish recipes",
+    "Recipes for risotto",
+    "Recipes using butter",
+    "Recipes using heavy cream",
+    "Recipes using garlic",
+    "Recipes using pecorino",
+    "Recipes using asiago",
+    "Recipes using chicken broth and stock",
+    "Recipes using vegetable broth and stock",
+    "Recipes using common mushroom"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -398211,8 +398427,10 @@
     "name": "Italian"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk"
+    ],
     "may": {},
     "labelled_free": [
      "fish",
@@ -398239,16 +398457,44 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "Soak: overnight Prep: 15–20 minutes Cooking time: 1½ hours",
+   "servings": "4–6",
+   "materials": [
+    "3 cups cranberry or pinto beans",
+    "1 cup spelt or wheat berries (available at gourmet-food shops)",
+    "¼ cup extra-virgin olive oil , plus more for drizzling",
+    "½ pound sweet Italian sausage , casings removed",
+    "1 pound kale , preferably Tuscan, coarse stems removed, cut into thick ribbons",
+    "1 medium-large onion , diced",
+    "1 large carrot , peeled and diced",
+    "1 large rib celery , trimmed and diced",
+    "3 cloves garlic , thinly sliced",
+    "5 cups homemade chicken stock , or canned low-sodium stock, plus more if needed",
+    "1 cup peeled, seeded, and diced tomatoes , or drained canned diced tomatoes",
+    "1 sprig fresh rosemary",
+    "1 sprig fresh sage",
+    "Sea salt and freshly ground pepper",
+    "½ cup freshly grated Parmigiano-Reggiano cheese"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Italian recipes",
     "Easy recipes",
-    "Inexpensive recipes"
+    "Inexpensive recipes",
+    "Recipes",
+    "Soup recipes",
+    "Recipes using pinto bean",
+    "Recipes using carrot",
+    "Recipes using celery",
+    "Recipes using onion",
+    "Recipes using sausage",
+    "Recipes using tomato",
+    "Recipes using parmesan",
+    "Recipes using cargamanto bean",
+    "Recipes using chicken broth and stock",
+    "Recipes using kale"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -398257,8 +398503,11 @@
     "name": "Italian"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "wheat"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -398272,7 +398521,7 @@
   {
    "id": "6bcc3f467d41",
    "title": "Turon (Filipino Plantain Spring Rolls)",
-   "description": "",
+   "description": "Turon are crispy deep-fried rolls containing plantains and ripe jackfruit.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Turon_(Filipino_Plantain_Spring_Rolls)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -398282,16 +398531,28 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "2 saba plantains , cut into 10 3-inch pieces",
+    "Jackfruit (optional), sliced",
+    "10 lumpia/spring roll wrappers",
+    "Oil for frying",
+    "½ cup brown sugar"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Medium Difficulty recipes",
-    "Recipes using oil and fat"
+    "Recipes using oil and fat",
+    "Recipes",
+    "Filipino recipes",
+    "Recipes using plantain",
+    "Recipes using jackfruit",
+    "Fried recipes",
+    "Recipes using brown sugar"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -398300,7 +398561,7 @@
     "name": "Filipino"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -398315,7 +398576,7 @@
   {
    "id": "c627ff6b3b01",
    "title": "Turmeric Chicken and Asparagus Stir-Fry",
-   "description": "",
+   "description": "This recipe, adapted from the New York Times, [ 1 ] comes together relatively quickly. The ingredients can be prepared in advance to save time, picking up at the first steps of the procedure.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Turmeric_Chicken_and_Asparagus_Stir-Fry",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -398325,22 +398586,48 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "servings": "2–4",
+   "materials": [
+    "¼ cup water",
+    "3 tbsp honey",
+    "¾ tsp ground black pepper",
+    "½ tsp kosher salt",
+    "2 tbsp all-purpose flour",
+    "1½ tsp powdered turmeric",
+    "1 tsp kosher salt",
+    "1 lb boneless skinless chicken thigh, cut in 1 inch (2–3 cm) pieces",
+    "1–3 tbsp coconut or neutral oil",
+    "1 lb asparagus , trimmed and thinly sliced on the bias",
+    "Kosher salt",
+    "1 tsp rice vinegar",
+    "1 ea. lime , juiced"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Medium Difficulty recipes",
-    "Recipes using oil and fat"
+    "Recipes using oil and fat",
+    "Recipes",
+    "Recipes using honey",
+    "Recipes using vinegar",
+    "Recipes using all-purpose flour",
+    "Recipes using turmeric",
+    "Recipes using chicken thigh",
+    "Recipes using salt",
+    "Recipes using pepper",
+    "Recipes using asparagus",
+    "Recipes using lime"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "wheat"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -398354,7 +398641,7 @@
   {
    "id": "4adf4725352c",
    "title": "Turkish Dolma Pilav",
-   "description": "",
+   "description": "Turkish dolma pilav also called iç pilav is a spiced pilav -style rice dish that can be used to make stuffed grape leaves , cabbage rolls, or to stuff vegetables like green peppers or zucchini . It can also be served as a side dish, usually with poultry or lamb , or as a main course with liver .",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Turkish_Dolma_Pilav",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -398364,15 +398651,33 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Easy",
+   "estimated_time": "20 minutes",
+   "servings": "2",
+   "materials": [
+    "1 cup basmati rice",
+    "1 medium onion , finely chopped",
+    "1–2 cups water",
+    "Pine nuts",
+    "Dried currants",
+    "2 tsp cinnamon",
+    "1–2 tsp dried mint",
+    "1–2 tsp white sugar",
+    "Salt",
+    "Black pepper",
+    "Butter"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Turkish recipes",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes using rice",
+    "Recipes using white sugar",
+    "Recipes using butter",
+    "Recipes using ground cinnamon",
+    "Recipes using mint"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -398381,8 +398686,11 @@
     "name": "Turkish"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "tree-nuts"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -398396,7 +398704,7 @@
   {
    "id": "429e875d25ff",
    "title": "Turkish Delight",
-   "description": "",
+   "description": "Turkish delight , or lokum (also loukoum), is a confection made from starch and sugar. It is often flavored with rosewater or lemon, the former giving it a characteristic pale pink color. It has a soft, sticky consistency, and is often packaged and eaten in small cubes that are dusted with sugar to prevent sticking. Some recipes include small nut pieces, usually pistachio, hazelnut or walnuts.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Turkish_Delight",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -398406,10 +398714,19 @@
    "category": "cooking-and-baking",
    "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
+   "difficulty": "Easy",
+   "estimated_time": "30 minutes + cooling",
    "servings": null,
-   "materials": [],
+   "materials": [
+    "2 cups white granulated sugar",
+    "½ cup cornstarch",
+    "1½ cup water",
+    "½ tsp cream of tartar",
+    "2 tbsp rosewater",
+    "Food coloring",
+    "½ cup chopped toasted pistachios or almonds (optional)",
+    "Icing sugar , granulated sugar, or desiccated coconut for dusting"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
@@ -398417,7 +398734,16 @@
     "Turkish recipes",
     "Easy recipes",
     "Recipes using food coloring",
-    "Recipes for dessert"
+    "Recipes for dessert",
+    "Recipes",
+    "Recipes for confections",
+    "Recipes using flower water",
+    "Recipes using almond",
+    "Recipes using white sugar",
+    "Recipes using cornstarch",
+    "Recipes using cooking spray",
+    "Recipes using cream of tartar",
+    "Recipes using creme de menthe"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -398426,8 +398752,10 @@
     "name": "Turkish"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "tree-nuts"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -398441,7 +398769,7 @@
   {
    "id": "a46491defe19",
    "title": "Turkey Wrap",
-   "description": "",
+   "description": "The turkey wrap works well as a meal for an ordinary day. Chicken may be used in place of turkey, but is not as nice and often costs more per pound.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Turkey_Wrap",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -398449,24 +398777,39 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "8 large ( burrito -size, about 12- inch ) flour tortillas .",
+    "1 can (6 ounces ) tomato paste",
+    "6 ounces (net drained weight) black olives",
+    "Several cups of cooked turkey"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes using turkey",
+    "Recipes using tortilla",
+    "Recipes using olive",
+    "Recipes using tomato",
+    "Baked recipes",
+    "Recipes for burritos",
+    "Recipes for sandwiches"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "wheat"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -398554,7 +398897,7 @@
   {
    "id": "a33bd98d6f87",
    "title": "Turkey Biscuit",
-   "description": "",
+   "description": "This recipe is designed for using the leftover turkey after a holiday meal, such as Thanksgiving or Christmas dinner.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Turkey_Biscuit",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -398564,22 +398907,43 @@
    "category": "cooking-and-baking",
    "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "4 cups cooked turkey meat, chopped",
+    "1 large onion , chopped",
+    "1 can cream of chicken soup",
+    "2 tablespoons ranch dressing",
+    "½ cup milk",
+    "¾ cup shredded cheddar cheese",
+    "1 package frozen biscuit dough"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Easy recipes",
-    "Main course recipes"
+    "Main course recipes",
+    "Recipes",
+    "United States recipes",
+    "Recipes for pot pie",
+    "Recipes using turkey",
+    "Recipes using milk",
+    "Baked recipes",
+    "Christmas recipes",
+    "Thanksgiving recipes",
+    "Recipes using cheddar"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "North American",
+    "name": "American"
+   },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "milk",
      "wheat"
     ],
     "may": {},
@@ -398658,7 +399022,7 @@
   {
    "id": "6098cdf1c190",
    "title": "Turkey and Bacon Salad",
-   "description": "",
+   "description": "A tasty salad for any meat-eating salad lover. Salad consists of bacon, olive, carrot, and turkey piled on a bed of lettuce.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Turkey_and_Bacon_Salad",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -398668,21 +399032,32 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
+   "difficulty": "Medium",
+   "estimated_time": "30 minutes",
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 head of lettuce",
+    "2 cups of shredded carrots",
+    "1 cup of sliced olives",
+    "4 to 5 slices of deli turkey",
+    "4 to 5 slices of cooked bacon"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Medium Difficulty recipes",
-    "Recipes for salad"
+    "Recipes for salad",
+    "Recipes",
+    "Recipes using turkey",
+    "Recipes using bacon",
+    "Recipes using carrot",
+    "Recipes using lettuce"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -398707,23 +399082,48 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Medium",
+   "estimated_time": "Prep: 25 minutes Cooking: 1 hour 15 minutes",
+   "servings": "4–6",
+   "materials": [
+    "½ cup pearl barley",
+    "1½ cups vegetable or chicken broth",
+    "1 medium green cabbage",
+    "1 lb (450 g) lean ground turkey",
+    "1 small onion , finely chopped",
+    "2 cloves garlic , minced (or ½ tsp garlic powder)",
+    "1 egg (optional, helps bind filling)",
+    "¼ cup chopped fresh dill , loosely packed (plus extra for garnish)",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 can (796 mL) no-salt-added crushed or diced tomatoes",
+    "1 tbsp tomato paste (optional, for richness)",
+    "1 tbsp canola oil (optional, for sautéing)",
+    "1 tbsp apple cider vinegar",
+    "1 tsp paprika",
+    "1 tsp maple syrup or brown sugar (optional)"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Medium Difficulty recipes",
-    "Main course recipes"
+    "Main course recipes",
+    "Recipes",
+    "Baked recipes",
+    "Recipes using barley",
+    "Recipes using green cabbage",
+    "Recipes using turkey",
+    "Recipes using dill",
+    "Recipes using brown sugar"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "egg",
      "wheat"
     ],
     "may": {},
@@ -398739,7 +399139,7 @@
   {
    "id": "f424e1a12e81",
    "title": "Tuna Salad (1940)",
-   "description": "",
+   "description": "This classic tuna salad recipe is from the 1940's U.S.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tuna_Salad_(1940)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -398749,23 +399149,45 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 can (6–9½­ oz / ~170–270 g) tuna",
+    "¼ apple , finely chopped",
+    "½ stalk celery , finely chopped",
+    "¼ cup mayonnaise (low fat can work)",
+    "1 tsp lemon juice",
+    "½ ea . chopped green onion or ½ tsp dried chopped white or yellow onion",
+    "1 hard boiled egg , chopped (or two hard boiled egg whites and a bit of oil olive oil to make up the difference)",
+    "Ground black pepper to taste",
+    "Paprika (optional)",
+    "Lettuce (optional)"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
     "Very Easy recipes",
-    "Recipes for salad"
+    "Recipes for salad",
+    "Recipes",
+    "Recipes using tuna",
+    "Refrigerated recipes",
+    "Recipes using apple",
+    "Recipes using celery",
+    "Recipes using lemon juice",
+    "Recipes using hard-cooked egg",
+    "Recipes using green onion",
+    "Recipes using lettuce",
+    "Recipes using mayonnaise"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "egg",
      "fish"
     ],
     "may": {},
@@ -398791,23 +399213,58 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "servings": "2–4",
+   "materials": [
+    "1 large can (12 oz ) tuna",
+    "1 can water chestnuts , drained and chopped",
+    "½ small onion , chopped",
+    "1–2 stalks celery , chopped",
+    "½ cup carrot , shredded",
+    "½ cup mayonnaise",
+    "1 tablespoon Dijon mustard",
+    "1 teaspoon soy sauce",
+    "Salt to taste",
+    "Pepper to taste",
+    "1 can tuna , drained",
+    "2 tablespoons mayonnaise",
+    "¼ small onion , chopped",
+    "1 large can (12 oz) tuna",
+    "2 cups mayonnaise",
+    "1 large bag shredded cheddar cheese",
+    "3 grapes , chopped",
+    "4/3 hot dogs , roughly chopped",
+    "4 bags tater-tots, just barely defrosted"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Very Easy recipes",
-    "Recipes for salad"
+    "Recipes for salad",
+    "Recipes",
+    "Recipes using tuna",
+    "Refrigerated recipes",
+    "Recipes for sandwiches",
+    "Recipes using carrot",
+    "Recipes using celery",
+    "Recipes using cheddar",
+    "Recipes using grape",
+    "Recipes using hot dog",
+    "Recipes using mayonnaise",
+    "Recipes using Dijon mustard"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
-     "fish"
+     "milk",
+     "egg",
+     "fish",
+     "wheat",
+     "soy"
     ],
     "may": {},
     "labelled_free": []
@@ -398830,7 +399287,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Very Easy",
    "estimated_time": "40 minutes",
@@ -399528,7 +399985,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": "50–55 minutes",
@@ -400024,7 +400481,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "80 minutes",
@@ -400355,7 +400812,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "Active time: 30 minutes Fermentation: 4 days",
