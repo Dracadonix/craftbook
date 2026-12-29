@@ -396706,31 +396706,60 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cake-decorating",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "difficulty": "Medium",
+   "estimated_time": "1½ hours",
+   "servings": "24",
+   "materials": [
+    "1 bag dark chocolate hearts",
+    "3 cups (450 g ) flour",
+    "2½ teaspoons baking powder",
+    "½ teaspoon soda",
+    "1 teaspoon salt",
+    "¾ cup (180 g) vegetable shortening",
+    "1⅔ cups (400 g) white granulated sugar",
+    "1 teaspoon orange zest",
+    "3 eggs",
+    "1 cup (240 ml ) milk",
+    "½ cup (120 ml) sour cream",
+    "¼ cup (60 g) light corn syrup",
+    "½ cup (120 ml) heavy cream"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
     "Vegetarian recipes",
     "Medium Difficulty recipes",
-    "Recipes using egg"
+    "Recipes using egg",
+    "Recipes",
+    "Dessert recipes",
+    "Recipes for cake",
+    "Recipes for frosting and icing",
+    "Recipes using dark chocolate",
+    "Baking recipes",
+    "Holiday recipes",
+    "Recipes using baking powder",
+    "Recipes using baking soda",
+    "Recipes using white sugar",
+    "Recipes using orange",
+    "Recipes using corn syrup",
+    "Recipes using heavy cream",
+    "Recipes using wheat flour",
+    "Recipes using cow milk"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
-     "egg"
+     "milk",
+     "egg",
+     "wheat"
     ],
-    "may": {
-     "wheat": "cake"
-    },
+    "may": {},
     "labelled_free": [
      "fish",
      "shellfish"
@@ -396746,7 +396775,7 @@
   {
    "id": "fc3e05a292d5",
    "title": "Valencian-Inspired Paella",
-   "description": "",
+   "description": "This is not a traditional Spanish paella recipe, however it is inspired by paella valenciana because it includes chicken, rabbit, duck and beans (the major ingredients of that dish).",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Valencian-Inspired_Paella",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -396756,11 +396785,40 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
-   "tools": [],
+   "difficulty": "Difficult",
+   "estimated_time": "5 hours",
+   "servings": "6",
+   "materials": [
+    "500 g (1 pound ) boneless, skinless chicken , diced",
+    "1 large whole rabbit (or additional pound of chicken breast as a substitute)",
+    "1 large whole duck",
+    "Salt to taste",
+    "8 tablespoons olive oil",
+    "3 large red bell peppers , one cut into strips and the remaining diced",
+    "1 large green bell pepper, quartered",
+    "1 large onion, quartered",
+    "28 g (1 ounce) garlic",
+    "1 tablespoon sweet paprika",
+    "500 g (1 pound) diced or grated tomatoes",
+    "500 g (1 pound) canned cannellini beans in water, thoroughly rinsed",
+    "8–10 threads of saffron and/or 1.5 teaspoons yellow food coloring",
+    "3 cups short-grain white rice (also called Valencian rice or pearl rice)",
+    "3–4 branches of fresh rosemary"
+   ],
+   "tools": [
+    "38-centimeter (15-inch) paellera",
+    "7.6-liter (two-gallon) pot",
+    "Rice skimmer",
+    "Sharp chopping knife",
+    "Large serving spoon",
+    "Clean, white towel large enough to cover the paellera",
+    "Wide heating source such as: A stove large enough to accommodate the size of the paellera A gas burner designed…",
+    "A stove large enough to accommodate the size of the paellera",
+    "A gas burner designed specifically for paelleras",
+    "A charcoal barbecue",
+    "A low, forged steel tripod to support the paellera over a wood or charcoal fire",
+    "Cinder blocks or heat-resistant bricks to support the paellera over a wood or charcoal fire"
+   ],
    "techniques": [],
    "tags": [
     "Mediterranean recipes",
@@ -396768,7 +396826,14 @@
     "Spanish recipes",
     "Difficult recipes",
     "Recipes using food coloring",
-    "Main course recipes"
+    "Main course recipes",
+    "Recipes",
+    "Recipes using rice",
+    "Recipes using chicken",
+    "Recipes using duck",
+    "Pan fried recipes",
+    "Recipes using green bell pepper",
+    "Recipes using cannellini bean"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -396777,7 +396842,7 @@
     "name": "Other Mediterranean"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -396792,7 +396857,7 @@
   {
    "id": "43bf5280f95f",
    "title": "Uturu Oka",
-   "description": "",
+   "description": "Uturu Oka is a traditional Igbo dish made from fermented maize (corn). The maize is soaked, allowed to ferment, and then cooked into a thick porridge. It is commonly eaten as a breakfast or light meal and is often served with milk, sugar, or sometimes palm oil depending on preference.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Uturu_Oka",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -396802,14 +396867,22 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
+   "difficulty": "Easy",
+   "estimated_time": "1-2 days including fermentation",
+   "servings": "6",
    "materials": [],
-   "tools": [],
+   "tools": [
+    "Bowl or container (for soaking maize)",
+    "Pot",
+    "Wooden spoon",
+    "Sieve",
+    "Stove or heat source"
+   ],
    "techniques": [],
    "tags": [
-    "Easy recipes"
+    "Easy recipes",
+    "Incomplete recipes",
+    "Recipes"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -396830,7 +396903,7 @@
   {
    "id": "89a3d421588c",
    "title": "Uppittu (Indian Semolina Porridge)",
-   "description": "",
+   "description": "Upma or uppittu as it is referred to in Karnataka is a wholesome Indian dish made of rava ( cream of wheat ). There are many ways it is prepared but typically includes a healthy amount of vegetables added during preparation. The rava used for this must be the large-grained variety, as upma prepared with fine rava tends to become soggy.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Uppittu_(Indian_Semolina_Porridge)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -396840,14 +396913,33 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "4 tbsp oil",
+    "1 cup upma rava (common in India and also found in Indian stores in other countries)",
+    "1 tsp mustard seeds",
+    "1 tsp finely- chopped ginger",
+    "1 tsp finely-chopped garlic",
+    "1 medium-sized onion , finely chopped (more onions may also be added to give extra flavour)",
+    "1 medium-sized tomato , chopped",
+    "4–5 finely-chopped green chilli peppers",
+    "Salt (to taste)",
+    "2 cups water",
+    "1 tbsp lemon juice"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
-    "Medium Difficulty recipes"
+    "Medium Difficulty recipes",
+    "Recipes",
+    "Indian recipes",
+    "Recipes using lemon juice",
+    "Recipes using tomato",
+    "Recipes using garlic",
+    "Recipes using fresh ginger",
+    "Recipes using mustard seed"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -396856,7 +396948,7 @@
     "name": "Indian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "wheat"
     ],
@@ -396873,7 +396965,7 @@
   {
    "id": "4180b80ced54",
    "title": "Upma (Indian Semolina Porridge)",
-   "description": "",
+   "description": "Upma is a popular South Indian dish made from semolina . Several variations of the dish exist including the use of different varieties of ground wheat, rice and even bread. A simple upma or uppittu takes just about 10 minutes to prepare. It uses very little oil/butter, making it one of the most popular, healthy and filling breakfasts in South India.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Upma_(Indian_Semolina_Porridge)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -396883,15 +396975,43 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1 cup semolina",
+    "1 cup mixed finely- chopped vegetables such as onion , carrots , lima beans , potatoes , capsicum , tomatoes , peas …",
+    "2–3 small green chillies , chopped",
+    "¼- inch piece fresh ginger , chopped",
+    "1 sprig fresh coriander , finely-chopped",
+    "2 tbsp freshly- grated coconut",
+    "Salt to taste",
+    "½ tsp sugar",
+    "1 tbsp oil/ ghee",
+    "1 tsp mustard seeds",
+    "1 tsp cumin seeds",
+    "1 tsp urad bean",
+    "1 tbsp peanuts",
+    "1 tbsp cashew halves",
+    "1 pinch asafoetida",
+    "4–5 curry leaves"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Vegetarian recipes",
-    "Medium Difficulty recipes"
+    "Medium Difficulty recipes",
+    "Recipes",
+    "Recipes using asafoetida",
+    "Recipes using sugar",
+    "Recipes using cashew",
+    "Recipes using cilantro",
+    "Recipes using coconut",
+    "Recipes using curry leaf",
+    "Recipes using fresh ginger",
+    "Recipes using whole cumin",
+    "Recipes using mustard seed",
+    "South Indian recipes"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -396900,8 +397020,11 @@
     "name": "Indian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "milk",
+     "tree-nuts",
+     "peanut",
      "wheat"
     ],
     "may": {},
@@ -396995,7 +397118,7 @@
   {
    "id": "9aad50b19e37",
    "title": "Umm Ali (Egyptian Bread Pudding)",
-   "description": "",
+   "description": "Umm ali is a luscious and indulgent Egyptian dessert that is loved for its rich flavors and creamy texture. Made with layers of soaked bread, nuts, and a sweet milk mixture, this dessert is often enjoyed during festive occasions and family gatherings.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Umm_Ali_(Egyptian_Bread_Pudding)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397005,11 +397128,19 @@
    "category": "cooking-and-baking",
    "hobby": "breadmaking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
    "materials": [],
-   "tools": [],
+   "tools": [
+    "Oven",
+    "Baking sheet",
+    "Baking dish",
+    "Mixing bowl",
+    "Saucepan",
+    "Knife for chopping",
+    "Measuring cups and spoons"
+   ],
    "techniques": [],
    "tags": [
     "African recipes",
@@ -397017,7 +397148,13 @@
     "Medium Difficulty recipes",
     "Recipes using bread",
     "Recipes using puff pastry",
-    "Recipes for dessert"
+    "Recipes for dessert",
+    "Recipes",
+    "Recipes using almond",
+    "Recipes using sugar",
+    "Recipes using ground cinnamon",
+    "Recipes using coconut",
+    "Recipes using heavy cream"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397028,6 +397165,8 @@
    "allergens": {
     "checked": false,
     "found": [
+     "milk",
+     "tree-nuts",
      "wheat"
     ],
     "may": {},
@@ -397043,7 +397182,7 @@
   {
    "id": "8165cd0b058b",
    "title": "Ume-shu (Japanese Plum Juice)",
-   "description": "",
+   "description": "Ume juice is extracted by preserving the fruits in sugar. It tastes sweet, smooth, and acidic, and is a refreshing drink, often enjoyed in the summer. The taste and aroma of ume-shu can appeal to even those people who normally dislike the taste of alcohol .",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Ume-shu_(Japanese_Plum_Juice)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397053,15 +397192,29 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "1 kg raw Japanese ume plums",
+    "1 kg rock sugar",
+    "Honey to taste",
+    "White liquor to taste"
+   ],
+   "tools": [
+    "A container (preferably a sealable glassware)"
+   ],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Japanese recipes",
+    "Recipes using ume",
+    "Recipes for alcoholic beverages",
+    "Recipes using sugar",
+    "Recipes using honey",
+    "Recipes for juice"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397070,7 +397223,7 @@
     "name": "Japanese"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -397085,7 +397238,7 @@
   {
    "id": "1794dfe5abec",
    "title": "Ultimate Kahlua Brownies",
-   "description": "",
+   "description": "The original contributor left the following anecdote about this recipe:",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Ultimate_Kahlua_Brownies",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397095,23 +397248,42 @@
    "category": "cooking-and-baking",
    "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "4 brownie squares, 6 x 6 x 1¼ inches",
+    "½ cup coffee liqueur",
+    "Warm hot fudge topping, poured into a squirt bottle",
+    "4 scoops vanilla ice cream",
+    "Mixed nut topping (optional)",
+    "Mint sprigs, for garnish",
+    "Sweetened whipped cream"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Very Easy recipes",
     "Recipes using chocolate",
-    "Recipes for dessert"
+    "Recipes for dessert",
+    "Recipes",
+    "Recipes for brownies",
+    "Baking recipes",
+    "Recipes using ice cream",
+    "Recipes for bars",
+    "Recipes using coffee liqueur",
+    "Recipes using whipped cream",
+    "Recipes using mint"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": null,
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "tree-nuts"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -397125,7 +397297,7 @@
   {
    "id": "0c0b21d9529c",
    "title": "Ukwa",
-   "description": "",
+   "description": "Ukwa is a traditional Igbo meal prepared from African breadfruit seeds. It may be cooked plain or enriched with palm oil and seasonings. Ukwa is commonly cooked with potash, bitter leaf, dry fish, pepper, and spices. It is considered a good source of vitamins and minerals, especially protein.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Ukwa",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397138,19 +397310,39 @@
    "difficulty": null,
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "4 cups African breadfruit seeds",
+    "2 medium pieces of dry fish",
+    "2 small stock cubes",
+    "7g edible potash",
+    "Palm oil (sufficient for coloring)",
+    "Pepper and Salt (to taste)",
+    "Seasoning cubes",
+    "5-6 fresh bitter leaves",
+    "Water"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
-    "Main course recipes"
+    "Main course recipes",
+    "Incomplete recipes",
+    "Recipes",
+    "African cuisines"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "African",
+    "name": "Other African"
+   },
    "allergens": {
-    "checked": false,
-    "found": [],
-    "may": {},
+    "checked": true,
+    "found": [
+     "fish"
+    ],
+    "may": {
+     "wheat": "stock cubes"
+    },
     "labelled_free": []
    },
    "era": {
@@ -397163,7 +397355,7 @@
   {
    "id": "8bca42f7ab21",
    "title": "Ukrainian Cornmeal Stuffing (Nachynka)",
-   "description": "",
+   "description": "Nachynka in Ukrainian literally means stuffing. This dish is usually not stuffed inside anything, but served as a side dish.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Ukrainian_Cornmeal_Stuffing_(Nachynka)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397171,19 +397363,37 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "baking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "½ cup (125 g / 4.4 oz ) butter",
+    "1 cup (140 g / 4.9 oz) cornmeal",
+    "3 cups (750 ml / 1.6 pints ) homogenized milk",
+    "2 large eggs",
+    "1 tsp salt",
+    "½ tsp sugar",
+    "1 tsp baking powder",
+    "Butter"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with metric units",
     "Ukrainian recipes",
     "Medium Difficulty recipes",
-    "Recipes using egg"
+    "Recipes using egg",
+    "Recipes",
+    "Side dish recipes",
+    "Recipes using milk",
+    "Recipes for stuffing and dressing",
+    "Baked recipes",
+    "Recipes using butter",
+    "Recipes using baking powder",
+    "Recipes using sugar",
+    "Recipes using cornmeal"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397192,8 +397402,9 @@
     "name": "Ukrainian"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
+     "milk",
      "egg",
      "wheat"
     ],
@@ -397210,7 +397421,7 @@
   {
    "id": "f0f76986785d",
    "title": "Ukrainian Cabbage Soup (Kapusniak)",
-   "description": "",
+   "description": "Kapustnik is a hearty Central and Eastern European raw cabbage soup . It must be not confused with Kapusniak which is made of sauerkraut.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Ukrainian_Cabbage_Soup_(Kapusniak)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397220,15 +397431,49 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "servings": "5",
+   "materials": [
+    "Olive oil",
+    "2 medium-size onions , peeled and chopped",
+    "2–5 cloves of garlic , peeled and minced",
+    "1 litre or more chicken broth",
+    "1–2 potatoes , peeled and cut into bite-sized pieces",
+    "4–6 carrots , peeled and cut into bite-sized pieces",
+    "4–5 sticks of celery , sliced into bite-sized pieces",
+    "Pickling spices",
+    "Sage",
+    "Thyme",
+    "Oregano",
+    "Bay leaves ,",
+    "Rosemary",
+    "Salt",
+    "Pepper",
+    "Worcestershire sauce",
+    "Soy sauce",
+    "Seasoning salt",
+    "Garlic salt",
+    "Celery salt",
+    "1 large can of diced tomatoes",
+    "1 head of cabbage , sliced",
+    "Fresh dill , chopped",
+    "Sour cream or yoghurt"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Ukrainian recipes",
-    "Medium Difficulty recipes"
+    "Medium Difficulty recipes",
+    "Recipes",
+    "Recipes using cabbage",
+    "Soup recipes",
+    "Boiled recipes",
+    "Recipes using carrot",
+    "Recipes using celery",
+    "Recipes using dill",
+    "Recipes using garlic",
+    "Recipes using chicken broth and stock"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397237,8 +397482,13 @@
     "name": "Ukrainian"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk",
+     "fish",
+     "wheat",
+     "soy"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -397252,7 +397502,7 @@
   {
    "id": "78e168f0d67a",
    "title": "Ukrainian Borscht",
-   "description": "",
+   "description": "Ukrainian borshch is a vegetable soup with beetroots as its characteristic ingredient. It is an everyday and ritual dish, known since at least the early Kyiv Rus times. Borshch is very nourishing, especially if you cook it with meat, so it is normally eaten for dinner. Ukrainians are known for eating this hearty vegetable soup with pork as a morning pick-me-up and then again three times…",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Ukrainian_Borscht",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397262,27 +397512,61 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Medium",
    "estimated_time": null,
-   "servings": null,
-   "materials": [],
+   "servings": "6",
+   "materials": [
+    "½ cup dried beans , soaked in water overnight",
+    "2–3 pounds pork or beef",
+    "3 cups water",
+    "1 large or 2 medium beets , peeled and julienne",
+    "2 tbsp vegetable oil",
+    "1 onion , peeled and diced",
+    "3 carrots , peeled and diced",
+    "Green bell pepper , diced",
+    "Tomatoes , diced",
+    "2 potatoes , cut into thick slices",
+    "Herbs and spices: salt , bay leaf , black pepper , red pepper flakes , thyme",
+    "½ small cabbage , thinly sliced",
+    "3 ounces salted pork fat or bacon",
+    "2 cloves garlic",
+    "2 tbsp chopped dill",
+    "½ cup plain yoghurt",
+    "⅓ cup of tomato paste",
+    "Sour cream"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Ukrainian recipes",
     "Medium Difficulty recipes",
-    "Main course recipes"
+    "Main course recipes",
+    "Recipes",
+    "Recipes using beef",
+    "Recipes using beet",
+    "Soup recipes",
+    "Recipes for borscht",
+    "Boiled recipes",
+    "Recipes using bacon",
+    "Recipes using green bell pepper",
+    "Recipes using cabbage",
+    "Recipes using carrot",
+    "Recipes using dill",
+    "Recipes using garlic",
+    "Recipes using vegetable oil"
    ],
-   "image_url": null,
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bowl_of_Ukrainian_Borscht.jpg?utm_source=en.wikibooks.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
    "first_seen": "2026-12-10T07:56:49Z",
    "cuisine": {
     "region": "European",
     "name": "Ukrainian"
    },
    "allergens": {
-    "checked": false,
-    "found": [],
+    "checked": true,
+    "found": [
+     "milk"
+    ],
     "may": {},
     "labelled_free": []
    },
@@ -397358,7 +397642,7 @@
   {
    "id": "cc86e8fede6f",
    "title": "Ukazi Soup",
-   "description": "",
+   "description": "Ukazi soup is an Igbo soup made from okazi and water leaf. It is similar to afang soup, but okazi soup is thicker.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Ukazi_Soup",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397368,23 +397652,57 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
-   "materials": [],
-   "tools": [],
+   "difficulty": "Very Easy",
+   "estimated_time": "10-15 minutes",
+   "servings": "3-4",
+   "materials": [
+    "6 pieces meat (optional)",
+    "Periwinkles or snail meat (optional)",
+    "4 dryfish , cleaned",
+    "3 stock cubes",
+    "¾ cup palm oil",
+    "2 ea. \"cameroon peppers\" or yellow habanero chiles , chopped",
+    "60 g achara (optional)",
+    "6 ground crayfish",
+    "1 teaspoon salt",
+    "40 g okazi leaf"
+   ],
+   "tools": [
+    "Pot",
+    "Bowl",
+    "Stove",
+    "Stirring spoon",
+    "Kitchen knife and chopping board"
+   ],
    "techniques": [],
    "tags": [
     "Very Easy recipes",
-    "Recipes using meat"
+    "Recipes using meat",
+    "Recipes",
+    "Soup recipes",
+    "Igbo recipes",
+    "Recipes using afang",
+    "Recipes using ground crayfish",
+    "Recipes using elephant grass",
+    "Recipes using dryfish",
+    "Recipes using palm oil",
+    "Recipes using habanero chile",
+    "Recipes using salt"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "African",
+    "name": "Nigerian"
+   },
    "allergens": {
-    "checked": false,
-    "found": [],
-    "may": {},
+    "checked": true,
+    "found": [
+     "shellfish"
+    ],
+    "may": {
+     "wheat": "stock cubes"
+    },
     "labelled_free": []
    },
    "era": {
@@ -397397,7 +397715,7 @@
   {
    "id": "85783cbb0fa1",
    "title": "Ugba Stew",
-   "description": "",
+   "description": "The recipe is a modern spin on the traditional ugba stew , and the use of parsley gives it a fresh taste.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Ugba_Stew",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397405,24 +397723,57 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cooking",
+   "hobby": "food-preservation",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "2–3 dried stockfish or panla pieces",
+    "1 tablespoon ground dried pepper",
+    "2 tablespoons ground crayfish",
+    "Salt",
+    "2 seasoning cubes (preferably Maggi or Knorr brand)",
+    "1 cup ukpaka",
+    "½ tablespoon food-grade potash (akanwu)",
+    "⅔ cup palm oil",
+    "Ogiri",
+    "¼ teaspoon fermented locust beans",
+    "1 medium onion , chopped"
+   ],
+   "tools": [
+    "Pot",
+    "Knife",
+    "Stove",
+    "Bowl /plate"
+   ],
    "techniques": [],
    "tags": [
-    "Easy recipes"
+    "Easy recipes",
+    "Recipes",
+    "Recipes for stew",
+    "Recipes using ground crayfish",
+    "Igbo recipes",
+    "Recipes using dehydrated broth",
+    "Recipes using onion",
+    "Recipes using fish",
+    "Recipes using iru"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
-   "cuisine": null,
+   "cuisine": {
+    "region": "African",
+    "name": "Nigerian"
+   },
    "allergens": {
-    "checked": false,
-    "found": [],
-    "may": {},
+    "checked": true,
+    "found": [
+     "fish",
+     "shellfish"
+    ],
+    "may": {
+     "wheat": "maggi"
+    },
     "labelled_free": []
    },
    "era": {
@@ -397435,7 +397786,7 @@
   {
    "id": "8267d0ba2715",
    "title": "Ugba na Ukpaka",
-   "description": "",
+   "description": "Ugba na Ukpaka is a traditional Igbo dish made from fermented oil bean seeds (ugba or ukpaka). It is commonly prepared as a salad-like side dish and is often eaten with yam, cassava (garri), or other staple foods. It is rich in flavour, slightly spicy, and commonly served at gatherings and festive occasions in southeastern Nigeria.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Ugba_na_Ukpaka",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397445,14 +397796,22 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
-   "estimated_time": null,
-   "servings": null,
+   "difficulty": "Very Easy",
+   "estimated_time": "30 minutes",
+   "servings": "10",
    "materials": [],
-   "tools": [],
+   "tools": [
+    "Mixing bowl",
+    "Wooden spoon",
+    "Knife",
+    "Cutting board",
+    "Small pot (if fish or stockfish is used)"
+   ],
    "techniques": [],
    "tags": [
-    "Very Easy recipes"
+    "Very Easy recipes",
+    "Incomplete recipes",
+    "Recipes"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397473,7 +397832,7 @@
   {
    "id": "165df9de2620",
    "title": "Ugali (Rwandan Cornmeal Porridge)",
-   "description": "",
+   "description": "Ugali is a staple food in Rwanda and many other African countries. It is a simple and versatile dish made from cornmeal and water, cooked to a thick and smooth consistency. Ugali is often enjoyed alongside various stews, curries, or sautéed vegetables. Follow this detailed recipe to create a delicious and comforting bowl of Ugali in your own kitchen.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Ugali_(Rwandan_Cornmeal_Porridge)",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397483,16 +397842,27 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Very Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
-   "tools": [],
+   "materials": [
+    "4 cups water",
+    "2 cups cornmeal",
+    "Salt , to taste"
+   ],
+   "tools": [
+    "Large pot",
+    "Wooden spoon",
+    "Measuring cup"
+   ],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Rwandan recipes",
-    "Very Easy recipes"
+    "Very Easy recipes",
+    "Recipes",
+    "Recipes for porridge",
+    "Recipes using cornmeal"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397501,7 +397871,7 @@
     "name": "Other African"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [],
     "may": {},
     "labelled_free": []
@@ -397574,7 +397944,7 @@
   {
    "id": "092cfa402574",
    "title": "Tzatziki",
-   "description": "",
+   "description": "Tzatziki is a yogurt sauce that's great over gyros, pitas, salads, lamb, as a dip, or for anything you'd like a cool tasty sauce on.",
    "url": "https://en.wikibooks.org/wiki/Cookbook:Tzatziki",
    "source": "wikibooks-cookbook",
    "creator": {
@@ -397584,17 +397954,34 @@
    "category": "cooking-and-baking",
    "hobby": "cooking",
    "project_type": "recipe",
-   "difficulty": null,
+   "difficulty": "Easy",
    "estimated_time": null,
    "servings": null,
-   "materials": [],
+   "materials": [
+    "1½ cups yogurt",
+    "4 cloves garlic , minced",
+    "1 tablespoon dill (sub. ¼ tablespoon of tarragon if no dill is available)",
+    "2 tablespoons olive oil",
+    "4 tablespoons lemon juice (optional)",
+    "2 small cucumbers , diced",
+    "Salt",
+    "White pepper , to taste (optional)"
+   ],
    "tools": [],
    "techniques": [],
    "tags": [
     "Recipes with images",
     "Greek recipes",
     "Easy recipes",
-    "Appetizer recipes"
+    "Appetizer recipes",
+    "Recipes",
+    "Recipes for sauces and condiments",
+    "Recipes using yogurt",
+    "Recipes using garlic",
+    "Recipes using cucumber",
+    "Recipes using dill",
+    "Refrigerated recipes",
+    "Recipes using lemon juice"
    ],
    "image_url": null,
    "first_seen": "2026-12-10T07:56:49Z",
@@ -397603,7 +397990,7 @@
     "name": "Greek"
    },
    "allergens": {
-    "checked": false,
+    "checked": true,
     "found": [
      "milk"
     ],
@@ -397888,7 +398275,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -398324,7 +398711,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -398777,7 +399164,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -412168,7 +412555,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": null,
@@ -449123,7 +449510,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": null,
@@ -469664,7 +470051,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -482893,7 +483280,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -528484,7 +528871,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": null,
@@ -535174,7 +535561,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "Prep: 10 minutes Cooking: 5 minutes per skillet",
@@ -560471,7 +560858,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "20 minutes",
@@ -566637,7 +567024,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "food-preservation",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": null,
@@ -568513,7 +568900,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "cake-decorating",
+   "hobby": "baking",
    "project_type": "recipe",
    "difficulty": "Medium",
    "estimated_time": null,
@@ -594174,7 +594561,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "90 minutes",
@@ -605836,7 +606223,7 @@
     "url": "https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents"
    },
    "category": "cooking-and-baking",
-   "hobby": "baking",
+   "hobby": "cooking",
    "project_type": "recipe",
    "difficulty": "Easy",
    "estimated_time": "1 hour",
